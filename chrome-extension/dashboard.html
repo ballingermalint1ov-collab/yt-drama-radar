@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YouTube 横屏短剧云端情报雷达</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-area">
+        <img src="icons/icon48.png" alt="Logo" class="brand-logo" />
+        <div>
+          <h1 class="app-title">
+            YouTube 横屏短剧雷达
+            <span class="ver-tag">云端免配额 v1.0</span>
+          </h1>
+          <p class="app-subtitle">全频道公开扫盘 · 横屏 ≥ 10 分钟 · 近 3 天 / 近 7 天 Top 30 · 红果 / 河马 / 抖音 45 部欧美改造</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <select id="dateSelect" class="ctrl-select" title="切换历史日报"></select>
+        <span id="syncPill" class="sync-pill">内置快照</span>
+        <button id="btnSyncCloud" class="btn btn-primary" title="从已绑定的云端 URL 拉取最新日报">↻ 同步云端最新日报</button>
+        <button id="btnTriggerCloud" class="btn btn-amber" title="通过 GitHub API 立即触发云端 Actions 重抓">⚡ 触发云端抓取</button>
+        <button id="btnExportCsv" class="btn btn-sec">导出 Excel (CSV)</button>
+        <button id="btnExportMd" class="btn btn-sec">导出 Markdown</button>
+      </div>
+    </header>
+
+    <div id="statusBanner" class="banner hidden"></div>
+
+    <section class="kpi-grid">
+      <div class="kpi-card highlight-rose">
+        <div class="kpi-label">近 3 天 Top 30 总播放</div>
+        <div id="kpi3dViews" class="kpi-val">—</div>
+        <div id="kpi3dSub" class="kpi-sub">≤ 72 小时横屏 ≥ 10m</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">近 7 天 Top 30 总播放</div>
+        <div id="kpi7dViews" class="kpi-val">—</div>
+        <div id="kpi7dSub" class="kpi-sub">≤ 168 小时横屏 ≥ 10m</div>
+      </div>
+      <div class="kpi-card highlight-gold">
+        <div class="kpi-label">霸榜 Top 1 题材</div>
+        <div id="kpiTop1" class="kpi-val">—</div>
+        <div id="kpiTop1Sub" class="kpi-sub">7天 / 3天双标注</div>
+      </div>
+      <div class="kpi-card highlight-cyan">
+        <div class="kpi-label">近 3 天后起之秀</div>
+        <div id="kpiRising" class="kpi-val">—</div>
+        <div id="kpiRisingSub" class="kpi-sub">对比近 7 天榜单</div>
+      </div>
+      <div class="kpi-card highlight-emerald">
+        <div class="kpi-label">国内同题材欧美改造库</div>
+        <div id="kpiDomestic" class="kpi-val">—</div>
+        <div id="kpiDomesticSub" class="kpi-sub">红果 / 河马 / 抖音</div>
+      </div>
+    </section>
+
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-tab="top30">1. YouTube 横屏 Top 30</button>
+      <button class="tab-btn" data-tab="genres">2. 题材分类 &amp; Top 3 总结</button>
+      <button class="tab-btn" data-tab="trend">3. 近 3 天 vs 近 7 天趋势</button>
+      <button class="tab-btn" data-tab="domestic">4. 国内 45 部 &amp; 欧美改造</button>
+      <button class="tab-btn" data-tab="settings">5. 云端部署 &amp; 扩展设置</button>
+    </nav>
+
+    <main class="main-content">
+      <!-- TAB 1: TOP 30 -->
+      <section id="tab-top30" class="tab-panel active">
+        <div class="filter-bar">
+          <div class="seg-group">
+            <button id="seg3d" class="seg-btn active" data-window="3d">🔥 近 3 天 Top 30</button>
+            <button id="seg7d" class="seg-btn" data-window="7d">📅 近 7 天 Top 30</button>
+          </div>
+          <input id="searchTop30" type="search" class="ctrl-input" placeholder="搜索剧名、频道名或题材标签..." />
+          <select id="filterLang" class="ctrl-select">
+            <option value="">全部语种</option>
+          </select>
+          <select id="filterGenre" class="ctrl-select">
+            <option value="">全部题材标签</option>
+          </select>
+          <select id="sortTop30" class="ctrl-select">
+            <option value="rank">按播放量排名</option>
+            <option value="views">按精确播放量倒序</option>
+            <option value="publish_date">按发布时间（最新优先）</option>
+            <option value="duration_sec">按视频时长（最长优先）</option>
+          </select>
+          <span id="top30CountBadge" class="count-badge">30 部</span>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="col-rk">#</th>
+                <th class="col-title">剧名 / 频道 / 横屏画质</th>
+                <th class="col-dur">时长</th>
+                <th class="col-date">发布时间</th>
+                <th class="col-lang">语种</th>
+                <th class="col-views">播放量</th>
+                <th class="col-genres">题材标签（多标签）</th>
+              </tr>
+            </thead>
+            <tbody id="top30Body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 2: GENRES & TOP 3 SUMMARIES -->
+      <section id="tab-genres" class="tab-panel">
+        <div class="panel-header">
+          <h2>题材多标签分类 &amp; 近 3 天 / 近 7 天最爆火前三总结</h2>
+          <p id="genreOverallSummary" class="lead-text">—</p>
+        </div>
+
+        <div class="subsection-title">🔥 近 3 天最爆火题材 Top 1 / Top 2 / Top 3 总结</div>
+        <div id="top3Cards3d" class="top3-grid"></div>
+
+        <div class="subsection-title">📅 近 7 天最爆火题材 Top 1 / Top 2 / Top 3 总结</div>
+        <div id="top3Cards7d" class="top3-grid"></div>
+
+        <div class="split-layout">
+          <div class="card-box">
+            <div class="box-title-row">
+              <span class="box-title">全题材频次分布（多标签重复计入）</span>
+              <div class="seg-group mini">
+                <button id="chartSeg3d" class="seg-btn active" data-chart="3d">近 3 天</button>
+                <button id="chartSeg7d" class="seg-btn" data-chart="7d">近 7 天</button>
+              </div>
+            </div>
+            <div id="genreBarChart" class="bar-chart"></div>
+          </div>
+          <div class="card-box">
+            <div class="box-title">点击左侧题材查看对应上榜剧目</div>
+            <div id="genreDramaDrill" class="drill-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: 3D vs 7D TREND -->
+      <section id="tab-trend" class="tab-panel">
+        <div class="verdict-card">
+          <div class="verdict-head">
+            <span id="trendBatchBadge" class="verdict-badge">—</span>
+            <h2 class="verdict-title">近 3 天爆火题材 vs 近 7 天爆火题材：是否为同一批？</h2>
+          </div>
+          <p id="trendVerdictText" class="lead-text">—</p>
+          <p id="aiBriefingBox" class="ai-brief hidden"></p>
+        </div>
+
+        <div class="subsection-title">🚀 后起之秀（Rising Stars）专项标注</div>
+        <div id="risingStarsGrid" class="rising-grid"></div>
+
+        <div class="compare-grid">
+          <div class="card-box">
+            <div class="box-title">📅 近 7 天周度爆火 Top 8（主盘）</div>
+            <div id="trend7dList" class="rank-list"></div>
+          </div>
+          <div class="card-box">
+            <div class="box-title">🔥 近 3 天实时爆火 Top 8（风向）</div>
+            <div id="trend3dList" class="rank-list"></div>
+          </div>
+        </div>
+
+        <div id="coolingBox" class="card-box mt16 hidden">
+          <div class="box-title">📉 相对降温题材（7天主榜前三 → 跌出近3天前三）</div>
+          <div id="coolingList" class="cooling-chips"></div>
+        </div>
+      </section>
+
+      <!-- TAB 4: DOMESTIC 45 & US ADAPTATION -->
+      <section id="tab-domestic" class="tab-panel">
+        <div class="panel-header">
+          <h2>国内三大平台同题材爆剧 45 部（每个爆火题材 15 部：红果 5 + 河马 5 + 抖音 5）</h2>
+          <p id="domesticBasis" class="lead-text">—</p>
+        </div>
+
+        <div class="filter-bar">
+          <select id="domGenreFilter" class="ctrl-select">
+            <option value="">全部爆火 Top 3 题材</option>
+          </select>
+          <select id="domPlatformFilter" class="ctrl-select">
+            <option value="">全部国内平台</option>
+            <option value="红果短剧">红果短剧</option>
+            <option value="河马剧场">河马剧场</option>
+            <option value="抖音">抖音</option>
+          </select>
+          <input id="domSearch" type="search" class="ctrl-input" placeholder="搜索剧名、看点或欧美改造方案..." />
+          <span id="domCountBadge" class="count-badge">45 部</span>
+        </div>
+
+        <div id="domesticContainer"></div>
+      </section>
+
+      <!-- TAB 5: CLOUD DEPLOY & SETTINGS -->
+      <section id="tab-settings" class="tab-panel">
+        <div class="settings-grid">
+          <div class="card-box">
+            <div class="box-title">☁️ 云端数据源绑定（推荐 GitHub Pages / 零服务器成本）</div>
+            <p class="helper-text">
+              绑定后扩展每天早上按你设定的时间自动从云端拉取最新抓取数据，无需开电脑挂脚本。
+            </p>
+            <label class="field-label" for="inpCloudUrl">云端数据目录 URL（不含末尾 <code>latest_report.json</code>）</label>
+            <input id="inpCloudUrl" type="url" class="ctrl-input full" placeholder="https://你的用户名.github.io/yt-drama-radar/data" />
+
+            <label class="field-label" for="inpNotifyTime">每日早上提醒时间（本地时间）</label>
+            <input id="inpNotifyTime" type="time" class="ctrl-input" value="08:30" />
+
+            <div class="divider"></div>
+            <div class="box-title">⚡ 可选：扩展内一键触发云端 GitHub Actions 抓取</div>
+            <p class="helper-text">填写后点击顶部「触发云端抓取」即可让云端服务器立刻重跑一次，无需等次日早晨。</p>
+            <div class="two-col">
+              <div>
+                <label class="field-label" for="inpGhOwner">GitHub 用户名 / Owner</label>
+                <input id="inpGhOwner" type="text" class="ctrl-input full" placeholder="your-github-username" />
+              </div>
+              <div>
+                <label class="field-label" for="inpGhRepo">仓库名 / Repo</label>
+                <input id="inpGhRepo" type="text" class="ctrl-input full" placeholder="yt-drama-radar" />
+              </div>
+            </div>
+            <label class="field-label" for="inpGhToken">Fine-grained Token（仅需 Actions: Read &amp; Write）</label>
+            <input id="inpGhToken" type="password" class="ctrl-input full" placeholder="github_pat_...（仅保存在本地浏览器存储）" />
+
+            <div class="btn-row">
+              <button id="btnSaveSettings" class="btn btn-primary">保存设置并测试连接</button>
+              <button id="btnClearCache" class="btn btn-sec">恢复内置快照</button>
+            </div>
+            <div id="settingsMsg" class="settings-msg"></div>
+          </div>
+
+          <div class="card-box">
+            <div class="box-title">📡 本次抓取引擎状态 &amp; 滚雪球频道雷达</div>
+            <div id="metaDiagnostics" class="diag-list"></div>
+
+            <div class="divider"></div>
+            <div class="box-title">🚀 3 分钟免费云端部署步骤（GitHub Actions + Pages）</div>
+            <ol class="guide-steps">
+              <li>在 GitHub 新建一个公开仓库（例如 <code>yt-drama-radar</code>），把本项目文件夹全部上传进去。</li>
+              <li>打开仓库 <strong>Settings → Pages</strong>，将 <strong>Build and deployment / Source</strong> 设为 <strong>GitHub Actions</strong>。</li>
+              <li>打开仓库 <strong>Actions</strong> 页，启用 <code>YouTube Horizontal Short Drama Daily Radar</code>，点一次 <strong>Run workflow</strong>；跑完后把 <code>https://&lt;你的用户名&gt;.github.io/yt-drama-radar/data</code> 填到左侧保存即可！</li>
+            </ol>
+            <p class="helper-text">
+              💡 定时时间已预设为每天 <strong>06:00（北京时间 / UTC 22:00）</strong> 自动全网抓取，早上打开浏览器即看最新榜单。
+              可选：在 GitHub Secrets 添加 <code>LLM_API_KEY</code> / <code>LLM_BASE_URL</code> / <code>LLM_MODEL</code> 即可自动生成 AI 总监晨间简报。
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

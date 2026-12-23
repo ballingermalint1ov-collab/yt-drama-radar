@@ -1,0 +1,1141 @@
+{
+    "updated_at":  "2026-12-23 14:38:42",
+    "channels":  [
+                     {
+                         "channel_id":  "UCt32Xk67e4xTbpBU7eAcBxg",
+                         "channel_name":  "DramaSnack ละครพากย์ไทย",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  7
+                     },
+                     {
+                         "channel_id":  "UCixjLki-rGrBz1U8OQ5CSDw",
+                         "channel_name":  "宇宙剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  4
+                     },
+                     {
+                         "channel_id":  "UCKAH7rpdqhprfzvv4cB5CJA",
+                         "channel_name":  "阿满讲故事Drama",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  3
+                     },
+                     {
+                         "channel_id":  "UCafcFGE2TouCsJd-D1zLHtw",
+                         "channel_name":  "戀愛劇情社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  3
+                     },
+                     {
+                         "channel_id":  "UCeVGTaM417oTdkuUhUOt_DQ",
+                         "channel_name":  "縱橫追劇社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  3
+                     },
+                     {
+                         "channel_id":  "UCgeDlz42V0zoy1Y00zlYd8Q",
+                         "channel_name":  "汐棠剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  3
+                     },
+                     {
+                         "channel_id":  "UCOeh6aHqAM94YybH58qfytw",
+                         "channel_name":  "HerDramaVerse",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  3
+                     },
+                     {
+                         "channel_id":  "UCAIQA8ILXn-hQQJoXLdxQsQ",
+                         "channel_name":  "爽劇夢工廠",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  3
+                     },
+                     {
+                         "channel_id":  "UC1tCZ9H_CbTelmpjFm8amHQ",
+                         "channel_name":  "恋物語チャンネル",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCPmi_wA43KBzvaUcKt5MJ9g",
+                         "channel_name":  "ดราม่าเร้าอารมณ์",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCQF_OX6ISwaMbxLJEklyk-g",
+                         "channel_name":  "清欢剧场ShortTV",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCbzXOgs3ZGxKS0JQA6BaajQ",
+                         "channel_name":  "恋愛ドラマ劇場",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCcLlE6KOastwwHbPvkEUJfA",
+                         "channel_name":  "月下短劇社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCE0mmYCVLXt4Ve-ECweIWAg",
+                         "channel_name":  "心動蜜語 Sweet Whispers",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCnDwOsdRF7hsK6IQF4U9WAg",
+                         "channel_name":  "B1GfOot",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCtKZSqQMrT3gXdioPqDNTYg",
+                         "channel_name":  "GingerGeorgeProduction",
+                         "language":  "TL",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCVhzwawOpbEvgYv9I__aHtA",
+                         "channel_name":  "洛洛短剧DramaClub",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCBRC7b_IuXLWGxvYm82tEgA",
+                         "channel_name":  "風月短劇社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UC0_wi1ES6Z7d6DQZzmjAj3g",
+                         "channel_name":  "PeachShine Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCp_ecFZS6mK5C2lQaqpuYDA",
+                         "channel_name":  "Boss Drama PH",
+                         "language":  "TL",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UChxv_85pqV63eLx63MaP9Zw",
+                         "channel_name":  "Lumina Romance Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCkcFQqyO5-QvYfFcuVJ7iPA",
+                         "channel_name":  "红果果追剧",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCcZfLhJTerfUc8tYZeWZftQ",
+                         "channel_name":  "糖花短剧社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  2
+                     },
+                     {
+                         "channel_id":  "UCmngf6pRqf_FL0Ei1oBg9tQ",
+                         "channel_name":  "TEDDYKWAPS",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCLNgU0urLdjeO1SBIvRMVWQ",
+                         "channel_name":  "戰瀾劇坊",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCcGR7W4MYK0bg-LHmS-PuWw",
+                         "channel_name":  "Honey Crush",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCaBYAvHKxiBBQCeSLjHIcNw",
+                         "channel_name":  "AI SweetDrama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC23wOTsr0ZZrZoyU2jWk6Kw",
+                         "channel_name":  "DramaBox - Stream Drama Shorts",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCTgy2v7Iwr2AKIFMvojqP8w",
+                         "channel_name":  "硬核漫剧",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCrfPz-4edY50AdIcc3a_mIg",
+                         "channel_name":  "偏宠甜剧屋",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCRQgI_fzG73OzzkiM4gM-Yg",
+                         "channel_name":  "荼靡剧场ShortTV",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCI-aEmXnmgu-891bf7UyudA",
+                         "channel_name":  "Flash Drama TV",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC-pMoISTTm8mmNtu17l9oIg",
+                         "channel_name":  "月落剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCZQ3u5-RAOcjQ7b-e0um7Xg",
+                         "channel_name":  "Today ละครสั้น",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCC9ohxmM1VXXG7otVehI0sg",
+                         "channel_name":  "擎蒼小劇場",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCD7YYq8wsQoxTjH9afS-prw",
+                         "channel_name":  "樱花剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC1GuV2jjnrEezjWegdBrgvg",
+                         "channel_name":  "Secret Stories of Love",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCwTLzNbXq1xN4zEJiUd8jDA",
+                         "channel_name":  "感情ドラマ劇場",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UClDeCZVv0w_yN_kYA6lht7A",
+                         "channel_name":  "Drama Brite ละครสั้นพากย์ไทย",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCz4-orY-g4U6gn9KMlB8bcw",
+                         "channel_name":  "Fated Queen Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCuyV6cKjSUkPkKOCi0MWqzQ",
+                         "channel_name":  "閃耀劇場",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCkHXShXLFdKd3FnK11-_i2Q",
+                         "channel_name":  "Bliss Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCQVvE9wLrLDoIH-snm6prLQ",
+                         "channel_name":  "Drama Between Hearts",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCiHFtF8VC2UFHjYdHLNNsPg",
+                         "channel_name":  "問鼎劇社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC-VNSbK1y6DC6VwGOCjsMKQ",
+                         "channel_name":  "海星剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCDcBT1mhfPOtW3Obfu42pGg",
+                         "channel_name":  "BUMPドラマ【公式】",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCW8LWf7fBK017Pkmjz_WlyA",
+                         "channel_name":  "スイカ劇場",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCYANeI_-jbGRXoZQrFBVY9w",
+                         "channel_name":  "甜梦剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCPxWUK-cuw_xEATns2zrBUg",
+                         "channel_name":  "紅豆追劇",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCkC9egU1uinbuz9QlOxaliA",
+                         "channel_name":  "Voice Of Monika",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCzINAtQQppxMA5O5Mm0-p7Q",
+                         "channel_name":  "Underdog Empire",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCdtOFTQ1GVPKzvOYsi1ApIw",
+                         "channel_name":  "Pocket Movie",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC_gYeNwenl9XqI2lPU3zPOw",
+                         "channel_name":  "星图短剧社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCSY8MEFXjYiicDXnJJmNi5A",
+                         "channel_name":  "Mr.Dev, Entertainment world",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCF7bU3Bx5WqANi1GWeAmmPw",
+                         "channel_name":  "HerVengeReel",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCd8ZNMCyp0B5pZhVUu9AmeQ",
+                         "channel_name":  "青い月ドラマ",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC0Zd_w_2eeXGFN83O7JH01A",
+                         "channel_name":  "桜の短編ドラマ",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCdu7TiaTzZmydj6kQMVlxTA",
+                         "channel_name":  "Kilig Stories",
+                         "language":  "TL",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCWx81n-zBptsrwm0fnVNJYg",
+                         "channel_name":  "Emotional Story Theater",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCHZ7EBzBTNxEOCqKZA2kHOA",
+                         "channel_name":  "知月短剧社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCHMu4h6o8mR0p4KUGg3sw1g",
+                         "channel_name":  "NetFox Dramas",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCPuYLKSejch0IbsMFjYOIUQ",
+                         "channel_name":  "Pinoy Love drama",
+                         "language":  "TL",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC2EvB9g_gMz8WKxN8_bEIog",
+                         "channel_name":  "流年萬象",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCFo1TprP6IKRyLt3ten8FTA",
+                         "channel_name":  "HavenTV",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCV5vyNVeDZ5lD4Har6XqQUg",
+                         "channel_name":  "Stunning Beauty",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC6TPMdWJSu_fCGyHORDOqIA",
+                         "channel_name":  "西瓜剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC5iWrl8QCeyi3912UTNq8HA",
+                         "channel_name":  "Girl\u0027s Heart Short Drama Hall",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCrU81V_CDkNjklKuOkLrwZg",
+                         "channel_name":  "PinkPetal Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCLkrYGDKg_B81riUHNFWcPA",
+                         "channel_name":  "Hello หนังสั้น",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCrr4WUCL-rnrmmUhTCKj8ZQ",
+                         "channel_name":  "巅峰剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCFuUAf2r-USwFtuRFWkejeQ",
+                         "channel_name":  "Mateir Drama Tales",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCB3kbB7vWryWpQVDx9vKjwg",
+                         "channel_name":  "Sweet Stories",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCMXcGaAvsOzUabIrngXq7kw",
+                         "channel_name":  "วังวนรัก",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCHyyK9g1u6XIBtN-gDLkhZw",
+                         "channel_name":  "サクラのショート恋ドラ",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC8MeJ647-K_bYXtG10FUFDw",
+                         "channel_name":  "风雪短剧屋",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCBVhwqmyqMNWJLvEGGX1BxA",
+                         "channel_name":  "Alice Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCciqusWEjV__gDnIJbm2i8w",
+                         "channel_name":  "KISSA KAAL",
+                         "language":  "HI",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCRwV9BGGb4frFHVAUFUAmPA",
+                         "channel_name":  "โรงหนังจีน CCAP",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCyNO3Rupzp7bgTZxIvLu0dw",
+                         "channel_name":  "Cuentos de Destino",
+                         "language":  "ES",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCypb46Ei2HR9hIA7dpvL6ZQ",
+                         "channel_name":  "Lovely Explain",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCO-eK4zS0IMCetcyOT1XyiA",
+                         "channel_name":  "Wow ละคร",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCl0IDJS3HJSD6Q-dNoHep0g",
+                         "channel_name":  "Fleek Short Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCvzOg4jiO0KzQWV2q7YiA0w",
+                         "channel_name":  "BingeBitesDramas",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCe6jYNDddvi1rcPUTSortbQ",
+                         "channel_name":  "欣欣看剧",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCtkUhM2VZjvoQEhOLmSzaNg",
+                         "channel_name":  "Full Movies in English HD",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC25NveMAh331KbeQDv9GQ3A",
+                         "channel_name":  "图拉研究所",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC3FKjBI0UCXHjx36iH0pNsQ",
+                         "channel_name":  "Honey Love Sugar Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCVZnsRn-kD-WygJcm0X-2cA",
+                         "channel_name":  "Heartbeat Studio",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCQMSLVWK11s3s2XRJxehlgw",
+                         "channel_name":  "Tales By Ewa",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCx3T12woymMX7z7-d3Q5LIw",
+                         "channel_name":  "FrenzyLove Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCBWz-Q6Lg6QjtUqnKZI01DQ",
+                         "channel_name":  "Kuku TV",
+                         "language":  "HI",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCPphlc_cYZiFxs69Fg6YJYw",
+                         "channel_name":  "HeartBeat Dramas",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCgNPcS4Vuf7WHDEpGwn7fTQ",
+                         "channel_name":  "福星剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCTulLmMC7ErDZ-TxH6-q23A",
+                         "channel_name":  "青梔劇場shortTV",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCM3nIVaXEYW4I_Lfo3C_5-g",
+                         "channel_name":  "Happiness Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCAPBbDCL6BKFyrvcZZdjOlQ",
+                         "channel_name":  "ม่านละคร Ai",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCiqyVJEk4xkPi0XP1ua-Xtg",
+                         "channel_name":  "わびさび雨の劇場",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC3M4KnLbOr3anwDVfZztdsA",
+                         "channel_name":  "ラッキー劇場",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCBAMQFKwcw00Nl61fCUjuBw",
+                         "channel_name":  "ละครธรรม ละครสั้น",
+                         "language":  "TH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCBuv32LViehYpi4jOxCPmXw",
+                         "channel_name":  "Queen\u0027s Reel",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCTxr063pC-KhCquTru1v2oA",
+                         "channel_name":  "花间短剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCId9NI_h3K3eSLLjZ_ng-mg",
+                         "channel_name":  "DeepMellow",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UClSmhm-svlrDXmKBSzse8Fw",
+                         "channel_name":  "爆劇社",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCYAnf9aFrPb3IgPRuGZEvPA",
+                         "channel_name":  "Spectacular Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCQ5NLXEwfEG1DSsEScc-rtw",
+                         "channel_name":  "Drama Hearts",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCKxJGxLZmr-JREW3r8TOIVw",
+                         "channel_name":  "KIKI SHORTDRAMA",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCSVnq9grNq6Hs1lLvDQuP6w",
+                         "channel_name":  "Her Love Secret",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC-kmu30CQLTuOCT3k2SmLkA",
+                         "channel_name":  "桃李爽剧ShortTV",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCiKI40jaB6LpuOqPTLZC9zQ",
+                         "channel_name":  "花開有戲",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCULj7QoIWm4nHHZIUrvsqpw",
+                         "channel_name":  "LihimTales",
+                         "language":  "TL",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCZ76D6faDfrn8FBDHlVpOaA",
+                         "channel_name":  "Mary\u0027s Tale",
+                         "language":  "ES",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCivasC6PNdAuwoU1gnRoUZw",
+                         "channel_name":  "C-Drama Dub Hub",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCwV8cCjK3Z1Yv3QbIpdvNRg",
+                         "channel_name":  "Sick 4 Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCZxR0YCQLqBCl5SspkXJRuw",
+                         "channel_name":  "スキマ時間ドラマ館【全話】",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCGlWuIwnXTJJmybg7Zo6KrA",
+                         "channel_name":  "Lakas ng Puso Drama",
+                         "language":  "TL",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCGX1Btyklx37hgGTK8HGbRQ",
+                         "channel_name":  "辰星剧场",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCEAeK_yX-iOURirieDr0Luw",
+                         "channel_name":  "虚实剧场ShortTV",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC2PypD7I7MEpsgmNhtIxMbw",
+                         "channel_name":  "甜心影院",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCFkaLUd4Kb4ZBmza0UKNg1A",
+                         "channel_name":  "恋と劇場",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC6uWpYqIudcv_-6Sj6aG65w",
+                         "channel_name":  "LuminaReel-1591",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCRlZ3pLvpD1xj2xE2uFalBw",
+                         "channel_name":  "KikiDrama🌈",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCYqHX3W_T00U7RbfJzDE4eQ",
+                         "channel_name":  "Boxoffice | TEENS | Full Movies",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCbdSyTZoOily6pmH57iysQg",
+                         "channel_name":  "Camellia Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCCTFJzHKRCJm2SJOy6fiLOg",
+                         "channel_name":  "CJM Drama हिंदी",
+                         "language":  "HI",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCb7Fhois2k6hqCfbk4qrFeA",
+                         "channel_name":  "The Fate Prism",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC5g-F4_aGOz6KzeJI-8TQ9g",
+                         "channel_name":  "覚醒劇場",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCTP044C5E93eiI0xFM6eVUQ",
+                         "channel_name":  "ReelShort",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCQsb6yNiVroyN3nZoM7KiOQ",
+                         "channel_name":  "破空漫剧",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCrWyDh_K3Xy38MZC4nLpqFA",
+                         "channel_name":  "Cream Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC7RNeajVkX0EzTm7E589Dsw",
+                         "channel_name":  "Roselle Dramas",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCAw9M5p9u3wFGwzY6PcAajg",
+                         "channel_name":  "ManhwaGo",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCLT-BWHzTFqQxRjS0BtRhrg",
+                         "channel_name":  "Beer cap story",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCr6lVe99INJDFYRUumJ5iWA",
+                         "channel_name":  "繁星華語劇場",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCJ3Wl79qGCO8UFTStkVlNPA",
+                         "channel_name":  "最強成り上がりAI",
+                         "language":  "JA",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCTuOZf4rCl4KRQTuLttJk1Q",
+                         "channel_name":  "DIAMOND STAR STUDIO\u0027S AI",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCjuXwufuKFcbUkZE5b9hFRA",
+                         "channel_name":  "Ivy Glow",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCn_Mns6i2Ol_KDYeq5c7r_Q",
+                         "channel_name":  "Jade Drama",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCMMAAvj996nf9epmuxG2Q-g",
+                         "channel_name":  "乘風劇場",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC_gY8n5exYrp-qzccy6vfmg",
+                         "channel_name":  "緋色心事TV",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCGXYuqBd4dJGxQaH4CrmHQQ",
+                         "channel_name":  "好看漫剧铺",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UCt1u7rjH-OUR6aPpDdZxBKA",
+                         "channel_name":  "Abhi World",
+                         "language":  "EN",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     },
+                     {
+                         "channel_id":  "UC2kCF_5M8k6AYdagLze7pCw",
+                         "channel_name":  "一顆糖劇場",
+                         "language":  "ZH",
+                         "discovered_at":  "2026-12-23",
+                         "last_seen":  "2026-12-23",
+                         "hits":  1
+                     }
+                 ]
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YouTube 横屏短剧云端情报雷达 · 数据中心</title>
+  <style>
+    body {
+      margin: 0; padding: 48px 24px;
+      background: #070b14; color: #e2e8f0;
+      font-family: "Microsoft YaHei", system-ui, sans-serif;
+    }
+    .card {
+      max-width: 720px; margin: 0 auto;
+      background: #0f172a; border: 1px solid #1e293b;
+      border-radius: 16px; padding: 28px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+    }
+    h1 { margin: 0 0 8px; font-size: 22px; color: #f8fafc; }
+    .sub { color: #94a3b8; font-size: 13px; margin-bottom: 20px; }
+    .links a {
+      display: inline-block; margin: 6px 8px 6px 0; padding: 9px 14px;
+      border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600;
+      background: rgba(244,63,94,0.16); color: #fda4af; border: 1px solid rgba(244,63,94,0.35);
+    }
+    .links a:hover { background: rgba(244,63,94,0.28); color: #fff; }
+    pre {
+      background: #020617; border: 1px solid #1e293b; border-radius: 10px;
+      padding: 14px; overflow: auto; font-size: 12px; color: #7dd3fc;
+    }
+    .hint { font-size: 12px; color: #94a3b8; margin-top: 16px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>YouTube 横屏短剧云端情报雷达</h1>
+    <div class="sub">GitHub Actions 每日自动抓取 · 无 API 配额限制 · 供 Chrome 扩展同步读取</div>
+    <div class="links">
+      <a href="./data/latest_report.json">latest_report.json</a>
+      <a href="./data/history_index.json">history_index.json</a>
+      <a href="./data/channels_pool.json">channels_pool.json</a>
+      <a href="./data/latest_report.md">latest_report.md</a>
+    </div>
+    <pre id="status">正在读取最新报告元数据...</pre>
+    <div class="hint">
+      在 Chrome 扩展「5. 云端部署 &amp; 扩展设置」中填入本页面的 <code>./data</code> 目录 URL（例如 <code>https://&lt;你的用户名&gt;.github.io/&lt;仓库名&gt;/data</code>），即可每天早上自动同步最新数据。
+    </div>
+  </div>
+  <script>
+    fetch('./data/latest_report.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(d => {
+        const m = d.meta || {};
+        document.getElementById('status').textContent = JSON.stringify({
+          report_date: m.date,
+          generated_at: m.generated_at,
+          top30_3d_count: (d.yt_top30_3d || []).length,
+          top30_7d_count: (d.yt_top30_7d || []).length,
+          top3_3d: ((d.genre_analysis || {}).top3_3d || []).map(x => x.genre),
+          top3_7d: ((d.genre_analysis || {}).top3_7d || []).map(x => x.genre),
+          is_same_batch: (d.trend_comparison || {}).is_same_batch
+        }, null, 2);
+      })
+      .catch(e => {
+        document.getElementById('status').textContent = '读取失败: ' + e.message;
+      });
+  </script>
+</body>
+</html>
