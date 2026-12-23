@@ -634,6 +634,7 @@ def fetch_video_details(
 def detect_language(title: str, description: str, channel_name: str, lang_hint: str = "EN") -> str:
     text = f"{title} {channel_name}"
     full = f"{title} {description[:300]} {channel_name}"
+    # Hard non-Latin script checks (title + channel + start of description)
     if re.search(r"[\u0900-\u097f]", text):
         return "HI"
     if re.search(r"[\u3040-\u30ff]", text):
@@ -646,19 +647,26 @@ def detect_language(title: str, description: str, channel_name: str, lang_hint: 
         return "AR"
     if re.search(r"[\u4e00-\u9fff]", text):
         return "ZH"
+    if re.search(r"[\u0400-\u04ff]", text):
+        return "RU"
+    # Latin-script non-EN/ES languages (check strictly before EN/ES)
     if re.search(r"[ăâđêôơưĂÂĐÊÔƠƯ]|phim\s*ngắn|thuyết\s*minh|vietsub", full, re.I):
         return "VI"
-    if re.search(r"\b(tagalog|pinagtabuyan|tinulak|bilyonaryo|mayaman|kasal|anak|asawa|kwento|mahirap|dalaga|estranghero|pinili|dukha|tagapagmana|pala|siya|nila|alam)\b", full, re.I):
+    if re.search(r"\b(tagalog|pinagtabuyan|tinulak|bilyonaryo|mayaman|kasal|anak|asawa|kwento|mahirap|dalaga|estranghero|pinili|dukha|tagapagmana|pala|siya|nila|alam|hindi|nagpakasal|pangalan|dahil|kanyang|babae|lalaki|ngayon|buhay)\b", full, re.I):
         return "TL"
-    if re.search(r"\b(drama\s*corto|miniserie|español|millonario|esposa|venganza|capitulo|película)\b|[ñáéíóú¿¡]", full, re.I):
-        return "ES"
-    if re.search(r"\b(novela|bilionário|português|dublado|vingança|capítulo|completo)\b|[ãõç]", full, re.I):
-        return "PT"
-    if re.search(r"\b(sub\s*indo|drama\s*pendek|bos|miliarder|suami|istri|menikah|balas\s*dendam)\b", full, re.I):
+    if re.search(r"\b(sub\s*indo|drama\s*pendek|miliarder|suami|istri|menikah|balas\s*dendam|diremehkan|dipecat|ternyata|bukan|orang|biasa|perusahaan|cinta|kisah|buruh)\b", full, re.I):
         return "ID"
-    if lang_hint in {"EN", "ZH", "ES", "PT", "ID", "TH", "JA", "KO", "VI", "TL"}:
-        # Check if title looks ASCII/English before honoring non-English hint
-        if lang_hint != "EN" and re.search(r"\b(the|her|his|she|he|billionaire|ceo|wife|husband|revenge|drama|full)\b", title, re.I):
+    if re.search(r"\b(novela|bilionário|português|dublado|vingança|capítulo|completo|esposa\s+falsa|casamento|traição|história|família|não|você|está)\b|[ãõç]", full, re.I):
+        return "PT"
+    if re.search(r"\b(drame\s*court|film\s*complet|français|milliardaire|histoire\s*d'amour|vengeance|femme|mariage)\b|[èêëîïôùûç]", full, re.I):
+        return "FR"
+    # Spanish detection
+    if re.search(r"\b(drama\s*corto|miniserie|serie\s*corta|español|espanol|millonario|multimillonario|esposa|venganza|capitulo|capítulo|película|pelicula|contrato|heredera|marido|boda|traición|traicion|embarazada|amor\s+prohibido|doblada|completa|completo)\b|[ñ¿¡]", full, re.I):
+        return "ES"
+    if re.search(r"[áéíóúÁÉÍÓÚ]", title):
+        return "ES"
+    if lang_hint in {"EN", "ES"}:
+        if lang_hint == "ES" and re.search(r"\b(the|her|his|she|he|billionaire|ceo|wife|husband|revenge|drama|full\s+movie|eng\s+sub)\b", title, re.I):
             return "EN"
         return lang_hint
     return "EN"
@@ -1164,7 +1172,8 @@ def main() -> int:
             time.sleep(0.08)
         return found
 
-    print(f"[1/5] Scanning {len(queries)} multilingual queries via YouTube InnerTube (4 workers)...", flush=True)
+    allowed_langs = set(seed_cfg.get("allowed_languages") or ["EN", "ES"])
+    print(f"[1/5] Scanning {len(queries)} EN/ES queries via YouTube InnerTube (allowed={sorted(allowed_langs)}, 4 workers)...", flush=True)
     with ThreadPoolExecutor(max_workers=4) as ex:
         futs = [ex.submit(run_query_task, qobj) for qobj in queries]
         for done_idx, fut in enumerate(as_completed(futs), start=1):
@@ -1176,8 +1185,11 @@ def main() -> int:
             if done_idx % 5 == 0 or done_idx == len(queries):
                 print(f"  search progress: {done_idx}/{len(queries)} -> {len(candidates)} unique candidates", flush=True)
 
-    ch_list = [c for c in (channels_pool.get("channels") or []) if c.get("channel_id")][:30]
-    print(f"[2/5] Scanning known channel pool ({len(ch_list)} channels, 4 workers)...", flush=True)
+    ch_list = [
+        c for c in (channels_pool.get("channels") or [])
+        if c.get("channel_id") and c.get("language", "EN") in allowed_langs
+    ][:30]
+    print(f"[2/5] Scanning known EN/ES channel pool ({len(ch_list)} channels, 4 workers)...", flush=True)
 
     def run_channel_task(ch: dict[str, Any]) -> list[dict[str, Any]]:
         sess = get_thread_session()
@@ -1194,9 +1206,25 @@ def main() -> int:
                             candidates[vid] = r
     print(f"  total unique candidates after channel pool: {len(candidates)}", flush=True)
 
-    # Verify top 200 candidates concurrently using fast cached RSS + oEmbed + pub_text
-    ordered = sorted(candidates.values(), key=lambda x: -int(x.get("views_hint") or 0))[:200]
-    print(f"[3/5] Verifying horizontal + >=10m + publishDate for {len(ordered)} candidates (8 workers)...", flush=True)
+    # Balanced candidate selection: guarantee rich 3-day (<=75h) AND 7-day pools
+    all_cands_sorted = sorted(candidates.values(), key=lambda x: -int(x.get("views_hint") or 0))
+    recent_3d_cands = []
+    for c in all_cands_sorted:
+        rh = parse_relative_hours(c.get("pub_text"))
+        if rh is not None and rh <= 75.0:
+            recent_3d_cands.append(c)
+            if len(recent_3d_cands) >= 120:
+                break
+    ordered_map: dict[str, dict[str, Any]] = {}
+    for c in recent_3d_cands:
+        ordered_map[c["video_id"]] = c
+    for c in all_cands_sorted:
+        if len(ordered_map) >= 240:
+            break
+        if c["video_id"] not in ordered_map:
+            ordered_map[c["video_id"]] = c
+    ordered = list(ordered_map.values())
+    print(f"[3/5] Verifying horizontal + >=10m + EN/ES + publishDate for {len(ordered)} candidates ({len(recent_3d_cands)} recent <=75h, 8 workers)...", flush=True)
     verified: list[dict[str, Any]] = []
     rss_cache: dict[str, dict[str, dict[str, Any]]] = {}
     rss_lock = threading.Lock()
@@ -1214,10 +1242,12 @@ def main() -> int:
         hours_ago = (now_utc - pub_dt).total_seconds() / 3600.0
         if hours_ago < -2 or hours_ago > 168.5:
             return None
-        ok, score = is_short_drama_candidate(detail, seed_cfg, cand.get("lang_hint", "EN"))
+        lang = detect_language(detail["title"], detail["description"], detail["channel_name"], cand.get("lang_hint", "EN"))
+        if lang not in allowed_langs:
+            return None
+        ok, score = is_short_drama_candidate(detail, seed_cfg, lang)
         if not ok:
             return None
-        lang = detect_language(detail["title"], detail["description"], detail["channel_name"], cand.get("lang_hint", "EN"))
         genres = classify_genres(detail, seed_cfg)
         w = int(detail.get("width") or 1280)
         h = int(detail.get("height") or 720)
@@ -1297,11 +1327,12 @@ def main() -> int:
             "data_mode": "cloud_live",
             "engine": "YouTube InnerTube Keyless (No API Quota)",
             "min_duration_sec": 600,
+            "allowed_languages": sorted(allowed_langs),
             "orientation": "horizontal (width > height)",
             "candidates_scanned": len(candidates),
             "verified_total": len(verified),
             "channel_pool_size": len(updated_pool["channels"]),
-            "source_summary": f"面向 YouTube 全网公开频道 {len(queries)} 组多语种关键词矩阵 + {len(channels_pool.get('channels') or [])} 个历史滚雪球追踪频道采集，严格过滤 >=10 分钟横屏（width>height）短剧。",
+            "source_summary": f"面向 YouTube 全网公开频道 {len(queries)} 组英语/西班牙语关键词矩阵 + {len(ch_list)} 个历史追踪频道采集，仅保留英语 (EN) / 西班牙语 (ES)、>=10 分钟、横屏（width>height）短剧。",
         },
         "yt_top30_3d": top30_3d,
         "yt_top30_7d": top30_7d,
