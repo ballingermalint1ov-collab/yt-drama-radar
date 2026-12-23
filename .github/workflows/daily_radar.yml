@@ -1,0 +1,84 @@
+name: YouTube Horizontal Short Drama Daily Radar
+
+on:
+  schedule:
+    # 每天 UTC 22:00 = 北京时间 次日 06:00 自动运行（确保早上上班前完成更新）
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+    inputs:
+      max_queries:
+        description: '本次抓取关键词数量（默认全量）'
+        required: false
+        default: '0'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: yt-drama-radar-daily
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install scraper dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r cloud/scraper/requirements.txt
+
+      - name: Run keyless YouTube horizontal short drama pipeline
+        env:
+          PYTHONUTF8: '1'
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          MAX_QUERIES: ${{ github.event.inputs.max_queries || '0' }}
+        run: python cloud/scraper/yt_radar_pipeline.py
+
+      - name: Commit & push updated radar data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ chrome-extension/fallback_report.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            DATE_STR=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+            git commit -m "chore(radar): daily YouTube horizontal short drama update ${DATE_STR}"
+            git push
+          fi
+
+      - name: Prepare GitHub Pages bundle
+        run: |
+          mkdir -p _site/data
+          cp cloud/pages/index.html _site/index.html
+          cp -r data/* _site/data/
+          touch _site/.nojekyll
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy-pages:
+    needs: scrape-and-analyze
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
