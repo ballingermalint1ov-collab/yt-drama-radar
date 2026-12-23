@@ -18,6 +18,7 @@ import shutil
 import subprocess
 import sys
 import time
+import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
@@ -239,6 +240,11 @@ def search_youtube_innertube(
                 .get("browseEndpoint", {})
                 .get("browseId", "")
             )
+        snippet_parts: list[str] = []
+        for sn in v.get("detailedMetadataSnippets") or []:
+            runs = (sn.get("snippetText") or {}).get("runs") or []
+            snippet_parts.append("".join(r.get("text", "") for r in runs))
+        snippet = " ".join(snippet_parts).strip()[:500]
         results.append(
             {
                 "video_id": vid,
@@ -248,6 +254,7 @@ def search_youtube_innertube(
                 "duration_sec": duration_sec,
                 "views_hint": views,
                 "pub_text": pub_text,
+                "snippet": snippet,
                 "lang_hint": lang_hint,
                 "discovery": "search",
             }
@@ -364,66 +371,277 @@ def fetch_video_details_ytdlp(video_id: str) -> dict[str, Any] | None:
         return None
 
 
-def fetch_video_details(session: requests.Session, video_id: str) -> dict[str, Any] | None:
-    clients = [
-        {"clientName": "WEB", "clientVersion": "2.20260101.00.00", "hl": "en", "gl": "US"},
-        {
-            "clientName": "TVHTML5_SIMPLY_EMBEDDED_PLAYER",
-            "clientVersion": "2.0",
-            "hl": "en",
-            "gl": "US",
-        },
-    ]
-    detail: dict[str, Any] | None = None
-    for client in clients:
-        try:
-            payload = {"context": {"client": client}, "videoId": video_id}
-            data = innertube_post(session, "player", payload, timeout=14)
-            vd = data.get("videoDetails") or {}
-            mf = (data.get("microformat") or {}).get("playerMicroformatRenderer") or {}
-            embed = mf.get("embed") or {}
-            pub_iso = mf.get("publishDate") or mf.get("uploadDate") or ""
-            views = int(vd.get("viewCount") or mf.get("viewCount") or 0)
-            dur = int(vd.get("lengthSeconds") or mf.get("lengthSeconds") or 0)
-            width = int(embed.get("width") or 0)
-            height = int(embed.get("height") or 0)
-            if vd.get("videoId") and (pub_iso or views > 0):
-                detail = {
-                    "video_id": video_id,
-                    "title": (vd.get("title") or "").strip(),
-                    "channel_id": (vd.get("channelId") or mf.get("externalChannelId") or "").strip(),
-                    "channel_name": (vd.get("author") or mf.get("ownerChannelName") or "").strip(),
-                    "publish_iso": pub_iso,
+def parse_relative_hours(pub_text: str | None) -> float | None:
+    """Parse multilingual YouTube relative time strings into approximate hours ago."""
+    if not pub_text:
+        return None
+    low = pub_text.lower().strip()
+    m = re.search(r"(\d+)", low)
+    if not m:
+        if any(k in low for k in ["just now", "moments ago", "刚刚", "たった今", "방금"]):
+            return 0.1
+        return None
+    n = float(m.group(1))
+    if any(k in low for k in ["second", "秒", "segundo", "detik", "วินาที", "초", "giây"]):
+        return max(0.05, n / 3600.0)
+    if any(k in low for k in ["minute", "min", "分钟", "分前", "minuto", "menit", "นาที", "분", "phút"]):
+        return max(0.1, n / 60.0)
+    if any(k in low for k in ["hour", "hr", "小时", "小時", "hora", "jam", "ชั่วโมง", "時間", "시간", "giờ"]):
+        return n
+    if any(k in low for k in ["day", "天", "día", "dia", "hari", "วัน", "日", "일", "ngày"]):
+        return n * 24.0
+    if any(k in low for k in ["week", "周", "週", "semana", "minggu", "สัปดาห์", "週間", "주", "tuần"]):
+        return n * 168.0
+    return None
+
+
+def fetch_channel_rss_cache(
+    session: requests.Session,
+    channel_id: str,
+    rss_cache: dict[str, dict[str, dict[str, Any]]],
+) -> dict[str, dict[str, Any]]:
+    """Fetch public YouTube channel Atom RSS feed (works reliably on cloud datacenter IPs)."""
+    if not channel_id:
+        return {}
+    if channel_id in rss_cache:
+        return rss_cache[channel_id]
+    entries_map: dict[str, dict[str, Any]] = {}
+    try:
+        r = session.get(
+            f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}",
+            headers=WEB_HEADERS,
+            timeout=10,
+        )
+        if r.ok and r.text:
+            root = ET.fromstring(r.text)
+            ns = {
+                "atom": "http://www.w3.org/2005/Atom",
+                "yt": "http://www.youtube.com/xml/schemas/2015",
+                "media": "http://search.yahoo.com/mrss/",
+            }
+            for entry in root.findall("atom:entry", ns):
+                vid_el = entry.find("yt:videoId", ns)
+                if vid_el is None or not vid_el.text:
+                    continue
+                vid = vid_el.text.strip()
+                pub_el = entry.find("atom:published", ns)
+                title_el = entry.find("atom:title", ns)
+                group = entry.find("media:group", ns)
+                desc_text = ""
+                views = 0
+                if group is not None:
+                    d_el = group.find("media:description", ns)
+                    if d_el is not None and d_el.text:
+                        desc_text = d_el.text[:1200]
+                    comm = group.find("media:community", ns)
+                    if comm is not None:
+                        stat = comm.find("media:statistics", ns)
+                        if stat is not None and stat.attrib.get("views"):
+                            try:
+                                views = int(stat.attrib["views"])
+                            except ValueError:
+                                views = 0
+                entries_map[vid] = {
+                    "title": (title_el.text or "").strip() if title_el is not None else "",
+                    "publish_iso": (pub_el.text or "").strip() if pub_el is not None else "",
                     "view_count": views,
-                    "duration_sec": dur,
-                    "width": width,
-                    "height": height,
-                    "description": (vd.get("shortDescription") or "")[:1200],
-                    "keywords": vd.get("keywords") or [],
-                    "category": (mf.get("category") or "").strip(),
+                    "description": desc_text,
                 }
-                break
-        except Exception:
-            continue
+    except Exception:
+        pass
+    rss_cache[channel_id] = entries_map
+    return entries_map
 
-    if detail and (detail["width"] == 0 or detail["height"] == 0):
-        try:
-            r = session.get(
-                f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={video_id}&format=json",
-                headers=WEB_HEADERS,
-                timeout=10,
-            )
-            if r.ok:
-                oe = r.json()
-                detail["width"] = int(oe.get("width") or 0)
-                detail["height"] = int(oe.get("height") or 0)
-        except Exception:
-            pass
 
-    if not detail or not detail.get("publish_iso") or detail.get("duration_sec", 0) == 0:
-        fallback = fetch_video_details_ytdlp(video_id)
-        if fallback:
-            return fallback
+def fetch_oembed(session: requests.Session, video_id: str) -> dict[str, Any]:
+    """Fetch public YouTube oEmbed metadata for aspect ratio (width/height)."""
+    try:
+        r = session.get(
+            f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={video_id}&format=json",
+            headers=WEB_HEADERS,
+            timeout=8,
+        )
+        if r.ok:
+            oe = r.json()
+            return {
+                "width": int(oe.get("width") or 0),
+                "height": int(oe.get("height") or 0),
+                "author_name": (oe.get("author_name") or "").strip(),
+                "title": (oe.get("title") or "").strip(),
+            }
+    except Exception:
+        pass
+    return {}
+
+
+def fetch_innertube_next(session: requests.Session, video_id: str) -> dict[str, Any]:
+    """Non-playback watch metadata endpoint; avoids player bot-gate on datacenter IPs."""
+    out: dict[str, Any] = {}
+    try:
+        payload = {
+            "context": {
+                "client": {
+                    "clientName": "WEB",
+                    "clientVersion": "2.20260101.00.00",
+                    "hl": "en",
+                    "gl": "US",
+                }
+            },
+            "videoId": video_id,
+        }
+        data = innertube_post(session, "next", payload, timeout=12)
+        raw = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+        m_date = re.search(r'"dateText":\{"simpleText":"([^"]+)"\}', raw)
+        if m_date:
+            date_str = m_date.group(1).strip()
+            for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %b %Y"):
+                try:
+                    d = dt.datetime.strptime(date_str, fmt).replace(tzinfo=dt.timezone.utc)
+                    out["publish_iso"] = d.isoformat()
+                    break
+                except ValueError:
+                    continue
+        m_views = re.search(
+            r'"viewCount":\{"videoViewCountRenderer":\{"viewCount":\{"simpleText":"([^"]+)"\}',
+            raw,
+        )
+        if m_views:
+            out["view_count"] = parse_view_count_text(m_views.group(1))
+        m_cid = re.search(r'"channelId":"(UC[A-Za-z0-9_-]+)"', raw)
+        if m_cid:
+            out["channel_id"] = m_cid.group(1)
+        m_desc = re.search(r'"attributedDescription":\{"content":"((?:\\.|[^"\\]){0,800})', raw)
+        if m_desc:
+            try:
+                out["description"] = json.loads(f'"{m_desc.group(1)}"')
+            except Exception:
+                pass
+    except Exception:
+        pass
+    return out
+
+
+def fetch_video_details(
+    session: requests.Session,
+    cand: dict[str, Any],
+    rss_cache: dict[str, dict[str, dict[str, Any]]],
+    now_utc: dt.datetime,
+) -> dict[str, Any] | None:
+    """Datacenter-resilient metadata verifier: RSS -> oEmbed -> next -> player -> relative fallback."""
+    video_id = cand["video_id"]
+    detail: dict[str, Any] = {
+        "video_id": video_id,
+        "title": (cand.get("title") or "").strip(),
+        "channel_id": (cand.get("channel_id") or "").strip(),
+        "channel_name": (cand.get("channel_name") or "").strip(),
+        "publish_iso": "",
+        "view_count": int(cand.get("views_hint") or 0),
+        "duration_sec": int(cand.get("duration_sec") or 0),
+        "width": 0,
+        "height": 0,
+        "description": (cand.get("snippet") or "").strip(),
+        "keywords": [],
+        "category": "",
+    }
+
+    # 1) Public channel Atom RSS (fast, cached, zero bot gate)
+    if detail["channel_id"]:
+        rss_entries = fetch_channel_rss_cache(session, detail["channel_id"], rss_cache)
+        rss_item = rss_entries.get(video_id)
+        if rss_item:
+            if rss_item.get("publish_iso"):
+                detail["publish_iso"] = rss_item["publish_iso"]
+            if int(rss_item.get("view_count") or 0) > detail["view_count"]:
+                detail["view_count"] = int(rss_item["view_count"])
+            if rss_item.get("description"):
+                detail["description"] = rss_item["description"]
+            if rss_item.get("title"):
+                detail["title"] = rss_item["title"]
+
+    # 2) Public oEmbed for exact horizontal aspect ratio (width > height)
+    oe = fetch_oembed(session, video_id)
+    if oe:
+        detail["width"] = int(oe.get("width") or 0)
+        detail["height"] = int(oe.get("height") or 0)
+        if not detail["channel_name"] and oe.get("author_name"):
+            detail["channel_name"] = oe["author_name"]
+        if not detail["title"] and oe.get("title"):
+            detail["title"] = oe["title"]
+
+    # 3) Non-playback watch metadata via InnerTube /next if publish_iso or views still missing
+    if not detail["publish_iso"] or detail["view_count"] <= 0:
+        nxt = fetch_innertube_next(session, video_id)
+        if not detail["publish_iso"] and nxt.get("publish_iso"):
+            detail["publish_iso"] = nxt["publish_iso"]
+        if int(nxt.get("view_count") or 0) > detail["view_count"]:
+            detail["view_count"] = int(nxt["view_count"])
+        if not detail["channel_id"] and nxt.get("channel_id"):
+            detail["channel_id"] = nxt["channel_id"]
+        if not detail["description"] and nxt.get("description"):
+            detail["description"] = nxt["description"]
+
+    # 4) Try InnerTube /player only if publish_iso or aspect ratio is still missing
+    if not detail["publish_iso"] or detail["width"] == 0 or detail["height"] == 0:
+        clients = [
+            {"clientName": "WEB", "clientVersion": "2.20260101.00.00", "hl": "en", "gl": "US"},
+            {"clientName": "TVHTML5_SIMPLY_EMBEDDED_PLAYER", "clientVersion": "2.0", "hl": "en", "gl": "US"},
+        ]
+        for client in clients:
+            try:
+                payload = {"context": {"client": client}, "videoId": video_id}
+                data = innertube_post(session, "player", payload, timeout=10)
+                vd = data.get("videoDetails") or {}
+                mf = (data.get("microformat") or {}).get("playerMicroformatRenderer") or {}
+                embed = mf.get("embed") or {}
+                if vd.get("videoId"):
+                    p_iso = mf.get("publishDate") or mf.get("uploadDate") or ""
+                    if not detail["publish_iso"] and p_iso:
+                        detail["publish_iso"] = p_iso
+                    v_cnt = int(vd.get("viewCount") or mf.get("viewCount") or 0)
+                    if v_cnt > detail["view_count"]:
+                        detail["view_count"] = v_cnt
+                    if not detail["duration_sec"]:
+                        detail["duration_sec"] = int(vd.get("lengthSeconds") or mf.get("lengthSeconds") or 0)
+                    if detail["width"] == 0 and embed.get("width"):
+                        detail["width"] = int(embed["width"])
+                    if detail["height"] == 0 and embed.get("height"):
+                        detail["height"] = int(embed["height"])
+                    if vd.get("shortDescription"):
+                        detail["description"] = vd["shortDescription"][:1200]
+                    if vd.get("keywords"):
+                        detail["keywords"] = vd["keywords"]
+                    break
+            except Exception:
+                continue
+
+    # 5) Optional yt-dlp fallback if still missing duration or publish_iso
+    if not detail["publish_iso"] or detail["duration_sec"] < 600:
+        fb = fetch_video_details_ytdlp(video_id)
+        if fb:
+            for k in ("publish_iso", "title", "channel_id", "channel_name", "description"):
+                if not detail[k] and fb.get(k):
+                    detail[k] = fb[k]
+            if int(fb.get("view_count") or 0) > detail["view_count"]:
+                detail["view_count"] = int(fb["view_count"])
+            if not detail["duration_sec"] and fb.get("duration_sec"):
+                detail["duration_sec"] = int(fb["duration_sec"])
+            if detail["width"] == 0 and fb.get("width"):
+                detail["width"] = int(fb["width"])
+            if detail["height"] == 0 and fb.get("height"):
+                detail["height"] = int(fb["height"])
+            if not detail["keywords"] and fb.get("keywords"):
+                detail["keywords"] = fb["keywords"]
+
+    # 6) Final resilient publish timestamp fallback from search relative text (e.g. "2 days ago")
+    if not detail["publish_iso"]:
+        rel_h = parse_relative_hours(cand.get("pub_text"))
+        if rel_h is not None and 0.0 <= rel_h <= 168.5:
+            approx_dt = now_utc - dt.timedelta(hours=rel_h)
+            detail["publish_iso"] = approx_dt.isoformat()
+            detail["publish_approx"] = True
+
+    if not detail["publish_iso"] or detail["duration_sec"] < 600:
+        return None
     return detail
 
 
@@ -969,13 +1187,14 @@ def main() -> int:
         if vid not in candidates or r["views_hint"] > candidates[vid]["views_hint"]:
             candidates[vid] = r
 
-    # Verify top candidates by views_hint first (up to 160 to stay fast and polite)
-    ordered = sorted(candidates.values(), key=lambda x: -int(x.get("views_hint") or 0))[:180]
+    # Verify top candidates by views_hint first (up to 220 with fast cached RSS + oEmbed)
+    ordered = sorted(candidates.values(), key=lambda x: -int(x.get("views_hint") or 0))[:220]
     print(f"[3/5] Verifying horizontal + >=10m + exact publishDate for {len(ordered)} candidates...")
     verified: list[dict[str, Any]] = []
+    rss_cache: dict[str, dict[str, dict[str, Any]]] = {}
     for i, cand in enumerate(ordered, start=1):
         vid = cand["video_id"]
-        detail = fetch_video_details(session, vid)
+        detail = fetch_video_details(session, cand, rss_cache, now_utc)
         if not detail:
             continue
         detail["discovery"] = cand.get("discovery", "search")
@@ -1023,7 +1242,9 @@ def main() -> int:
                 "synopsis": re.sub(r"\s+", " ", (detail.get("description") or "")[:180]).strip(),
             }
         )
-        time.sleep(0.12)
+        if i % 40 == 0:
+            print(f"  verified progress: {i}/{len(ordered)} -> kept {len(verified)}")
+        time.sleep(0.05)
 
     verified.sort(key=lambda x: -x["views"])
     top30_7d = []
@@ -1039,6 +1260,13 @@ def main() -> int:
         row = dict(it)
         row["rank"] = idx
         top30_3d.append(row)
+
+    if len(top30_7d) == 0:
+        print(
+            f"[ERROR] Verification produced 0 valid 7-day dramas from {len(candidates)} candidates. "
+            "Aborting write to preserve the previous valid latest_report.json."
+        )
+        return 1
 
     print(f"[4/5] Analyzing genres, 3d vs 7d rising stars, and domestic top-3 adaptations (3d={len(top30_3d)}, 7d={len(top30_7d)})...")
     genre_analysis, trend_comparison = analyze_genres_and_trends(top30_3d, top30_7d)
