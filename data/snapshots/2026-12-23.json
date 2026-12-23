@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-23",
-    "generated_at": "2026-12-23 21:30:46",
+    "generated_at": "2026-12-23 22:39:52",
     "timezone": "Asia/Shanghai",
     "data_mode": "cloud_live",
     "engine": "YouTube InnerTube Keyless (No API Quota)",
@@ -11,10 +11,11 @@
       "ES"
     ],
     "orientation": "horizontal (width > height)",
-    "candidates_scanned": 560,
-    "verified_total": 130,
-    "channel_pool_size": 230,
-    "source_summary": "面向 YouTube 全网公开频道 25 组英语/西班牙语关键词矩阵 + 30 个历史追踪频道采集，仅保留英语 (EN) / 西班牙语 (ES)、>=10 分钟、横屏（width>height）短剧。"
+    "candidates_scanned": 556,
+    "verified_total": 131,
+    "seed_channels_count": 54,
+    "channel_pool_size": 235,
+    "source_summary": "置顶 54 个英/西头部大号 + 25 组英语/西班牙语关键词全网扫盘，仅保留 EN/ES、>=10 分钟、横屏（width>height）短剧，并对黑马剧实时反查红果/抖音最相似爆剧。"
   },
   "yt_top30_3d": [
     {
@@ -26,10 +27,10 @@
       "channel_name": "HerDramaVerse",
       "publish_date": "2026-12-22 12:00",
       "publish_iso": "2026-12-22T04:00:34+00:00",
-      "hours_ago": 33.5,
+      "hours_ago": 34.7,
       "language": "EN",
-      "views": 160617,
-      "views_display": "16.1万",
+      "views": 163609,
+      "views_display": "16.4万",
       "duration_sec": 7955,
       "duration_display": "2:12:35",
       "width": 200,
@@ -54,10 +55,10 @@
       "channel_name": "Historias que Mamá Calló",
       "publish_date": "2026-12-22 03:26",
       "publish_iso": "2026-12-21T19:26:04+00:00",
-      "hours_ago": 42.1,
+      "hours_ago": 43.2,
       "language": "ES",
-      "views": 151583,
-      "views_display": "15.2万",
+      "views": 153538,
+      "views_display": "15.4万",
       "duration_sec": 2904,
       "duration_display": "48:24",
       "width": 200,
@@ -83,10 +84,10 @@
       "channel_name": "PeachShine Drama",
       "publish_date": "2026-12-21 18:08",
       "publish_iso": "2026-12-21T10:08:24+00:00",
-      "hours_ago": 51.4,
+      "hours_ago": 52.5,
       "language": "EN",
-      "views": 116295,
-      "views_display": "11.6万",
+      "views": 118018,
+      "views_display": "11.8万",
       "duration_sec": 9946,
       "duration_display": "2:45:46",
       "width": 200,
@@ -104,34 +105,6 @@
       "rank": 3
     },
     {
-      "video_id": "Gqi3RPNTnCI",
-      "url": "https://www.youtube.com/watch?v=Gqi3RPNTnCI",
-      "thumbnail": "https://i.ytimg.com/vi/Gqi3RPNTnCI/hqdefault.jpg",
-      "title": "[ENG SUB] He Found Her Abandoned as a Baby — He Decided Right Then to Protect Her Forever #minidrama",
-      "channel_id": "UC5iWrl8QCeyi3912UTNq8HA",
-      "channel_name": "Girl's Heart Short Drama Hall",
-      "publish_date": "2026-12-21 21:30",
-      "publish_iso": "2026-12-21T13:30:46.212184+00:00",
-      "hours_ago": 48.0,
-      "language": "EN",
-      "views": 113196,
-      "views_display": "11.3万",
-      "duration_sec": 9275,
-      "duration_display": "2:34:35",
-      "width": 200,
-      "height": 113,
-      "is_horizontal": true,
-      "aspect_label": "200x113",
-      "genres": [
-        "萌宝",
-        "虐恋"
-      ],
-      "match_score": 11,
-      "discovery": "search",
-      "synopsis": "Welcome to Half Sugar Theater Let me share with you all kinds of wonderful female short dramas, Sweet pets, sadomasochism, ...",
-      "rank": 4
-    },
-    {
       "video_id": "MdKNoGYjcF8",
       "url": "https://www.youtube.com/watch?v=MdKNoGYjcF8",
       "thumbnail": "https://i.ytimg.com/vi/MdKNoGYjcF8/hqdefault.jpg",
@@ -140,10 +113,10 @@
       "channel_name": "Fleek Short Drama",
       "publish_date": "2026-12-21 07:10",
       "publish_iso": "2026-12-20T23:10:42+00:00",
-      "hours_ago": 62.3,
+      "hours_ago": 63.5,
       "language": "EN",
-      "views": 95205,
-      "views_display": "9.5万",
+      "views": 96046,
+      "views_display": "9.6万",
       "duration_sec": 4687,
       "duration_display": "1:18:07",
       "width": 200,
@@ -158,7 +131,7 @@
       "match_score": 8,
       "discovery": "search",
       "synopsis": "THE NIGHT I SLEPT WITH HIS FATHER One unexpected night changes everything. What begins as a moment of passion turns into a complicated situation filled with secrets, emotions and",
-      "rank": 5
+      "rank": 4
     },
     {
       "video_id": "SVfsvAplbgM",
@@ -169,10 +142,10 @@
       "channel_name": "LuminaReel-1591",
       "publish_date": "2026-12-21 00:00",
       "publish_iso": "2026-12-20T16:00:13+00:00",
-      "hours_ago": 69.5,
+      "hours_ago": 70.7,
       "language": "EN",
-      "views": 62026,
-      "views_display": "6.2万",
+      "views": 62955,
+      "views_display": "6.3万",
       "duration_sec": 4512,
       "duration_display": "1:15:12",
       "width": 200,
@@ -187,7 +160,7 @@
       "match_score": 8,
       "discovery": "search",
       "synopsis": "🐺🔥【Full Movie】Fake Luna, Fated Mate | Contract Marriage, Werewolf Alpha & Secret Identity! Raised as a human laundress's daughter and forced into a treaty marriage under a borrowe",
-      "rank": 6
+      "rank": 5
     },
     {
       "video_id": "NuEFdU4fNzY",
@@ -198,9 +171,9 @@
       "channel_name": "Amor y Drama TV  -  Película Completa",
       "publish_date": "2026-12-22 03:00",
       "publish_iso": "2026-12-21T19:00:32+00:00",
-      "hours_ago": 42.5,
+      "hours_ago": 43.7,
       "language": "ES",
-      "views": 61098,
+      "views": 61410,
       "views_display": "6.1万",
       "duration_sec": 7631,
       "duration_display": "2:07:11",
@@ -215,7 +188,7 @@
       "match_score": 6,
       "discovery": "search",
       "synopsis": "María Isabel, una humilde niñera que siempre ha soñado con ser madre, descubre que su prometido no solo la engaña con otra mujer, sino que durante años le ha dado anticonceptivos a",
-      "rank": 7
+      "rank": 6
     },
     {
       "video_id": "u6KHARIQ9n0",
@@ -226,10 +199,10 @@
       "channel_name": "KikiDrama🌈",
       "publish_date": "2026-12-23 10:15",
       "publish_iso": "2026-12-23T02:15:02+00:00",
-      "hours_ago": 11.3,
+      "hours_ago": 12.4,
       "language": "EN",
-      "views": 47389,
-      "views_display": "4.7万",
+      "views": 52111,
+      "views_display": "5.2万",
       "duration_sec": 7823,
       "duration_display": "2:10:23",
       "width": 200,
@@ -244,7 +217,7 @@
       "match_score": 7,
       "discovery": "search",
       "synopsis": "https://dramabox.onelink.me/dqUm/szi45ohc Hello drama-lovers, this is KikiDrama✨, updating the most popular short drama on the Internet everyday! 🌟If you like it, don’t forget to s",
-      "rank": 8
+      "rank": 7
     },
     {
       "video_id": "h_YFuhnBoWI",
@@ -255,10 +228,10 @@
       "channel_name": "Caramelo Dulce Drama",
       "publish_date": "2026-12-22 05:00",
       "publish_iso": "2026-12-21T21:00:24+00:00",
-      "hours_ago": 40.5,
+      "hours_ago": 41.7,
       "language": "ES",
-      "views": 45483,
-      "views_display": "4.5万",
+      "views": 45853,
+      "views_display": "4.6万",
       "duration_sec": 8235,
       "duration_display": "2:17:15",
       "width": 200,
@@ -272,7 +245,7 @@
       "match_score": 6,
       "discovery": "search",
       "synopsis": "Al Borde del Abismo | Peliculas Completas en Español Latino | Películas Románticas Chinas ► Suscríbete al canal: https://bit.ly/caramelodulcedrama Género: dramas chinos en español",
-      "rank": 9
+      "rank": 8
     },
     {
       "video_id": "GSABitBQA-s",
@@ -283,10 +256,10 @@
       "channel_name": "Twinkle Verse",
       "publish_date": "2026-12-22 08:13",
       "publish_iso": "2026-12-22T00:13:34+00:00",
-      "hours_ago": 37.3,
+      "hours_ago": 38.4,
       "language": "EN",
-      "views": 45308,
-      "views_display": "4.5万",
+      "views": 45728,
+      "views_display": "4.6万",
       "duration_sec": 13369,
       "duration_display": "3:42:49",
       "width": 200,
@@ -301,7 +274,7 @@
       "match_score": 4,
       "discovery": "search",
       "synopsis": "📺Casting: Wang Yiran & Wang Haimin I Married a Billionaire in My Sister’s Place… But Now He’s Obsessed With Me! 😮💋#WangYiran #cdrama 💕Welcome to Twinkle Verse ✨🌙 – Where Every S",
-      "rank": 10
+      "rank": 9
     },
     {
       "video_id": "GCBwhttq3pI",
@@ -312,10 +285,10 @@
       "channel_name": "Amorvela Cine y Novelas",
       "publish_date": "2026-12-23 01:01",
       "publish_iso": "2026-12-22T17:01:33+00:00",
-      "hours_ago": 20.5,
+      "hours_ago": 21.6,
       "language": "ES",
-      "views": 44431,
-      "views_display": "4.4万",
+      "views": 45224,
+      "views_display": "4.5万",
       "duration_sec": 2381,
       "duration_display": "39:41",
       "width": 200,
@@ -329,7 +302,7 @@
       "match_score": 6,
       "discovery": "search",
       "synopsis": "❤️ **No eres de mi mundo | Película romántica completa en español** ¿Qué pasaría si dos millonarios se enamoraran mientras ambos fingen ser pobres? Dos personas, dos grandes secr",
-      "rank": 11
+      "rank": 10
     },
     {
       "video_id": "kBs9LbSj4VM",
@@ -338,12 +311,12 @@
       "title": "You Dare Mess With The Mafia Princess! (ENGSUB) FULL DRAMA",
       "channel_id": "",
       "channel_name": "B1GfOot and Raven Gone",
-      "publish_date": "2026-12-20 21:30",
-      "publish_iso": "2026-12-20T13:30:46.212184+00:00",
+      "publish_date": "2026-12-20 22:39",
+      "publish_iso": "2026-12-20T14:39:52.922706+00:00",
       "hours_ago": 72.0,
       "language": "EN",
-      "views": 37750,
-      "views_display": "3.8万",
+      "views": 38588,
+      "views_display": "3.9万",
       "duration_sec": 3563,
       "duration_display": "59:23",
       "width": 200,
@@ -357,7 +330,7 @@
       "match_score": 10,
       "discovery": "search",
       "synopsis": "Movie: You Dare Mess With The Mafia Princess! Plot: Thinking she was just a quiet, powerless outsider, arrogant bullies, toxic ...",
-      "rank": 12
+      "rank": 11
     },
     {
       "video_id": "5a1NxmO6kH8",
@@ -368,10 +341,10 @@
       "channel_name": "Pulso de Reina",
       "publish_date": "2026-12-22 07:46",
       "publish_iso": "2026-12-21T23:46:43+00:00",
-      "hours_ago": 37.7,
+      "hours_ago": 38.9,
       "language": "ES",
-      "views": 34202,
-      "views_display": "3.4万",
+      "views": 34840,
+      "views_display": "3.5万",
       "duration_sec": 10178,
       "duration_display": "2:49:38",
       "width": 200,
@@ -386,7 +359,7 @@
       "match_score": 9,
       "discovery": "search",
       "synopsis": "Un Matrimonio por Contrato de 3 Meses… ¡Pero el CEO Quería Tenerla para Siempre! 😮💍｜Drama Chino Actores: Zhang Xuan & Huang Yunyun 📱 ¡Hola, Reina! 👑 ¿Cansada de la misma rutina?",
-      "rank": 13
+      "rank": 12
     },
     {
       "video_id": "yewC2zPVa5U",
@@ -397,10 +370,10 @@
       "channel_name": "PinkPetal Drama",
       "publish_date": "2026-12-20 23:00",
       "publish_iso": "2026-12-20T15:00:22+00:00",
-      "hours_ago": 70.5,
+      "hours_ago": 71.7,
       "language": "EN",
-      "views": 32478,
-      "views_display": "3.2万",
+      "views": 32771,
+      "views_display": "3.3万",
       "duration_sec": 9662,
       "duration_display": "2:41:02",
       "width": 200,
@@ -414,6 +387,34 @@
       "match_score": 3,
       "discovery": "search",
       "synopsis": "🔔Hello, this is PinkPetal Drama🌸 💗Here, you can find the latest, hottest, and sweetest short drama~ 💗 🌸Regular updates every day, don't forget to subscribe us if you like it! 😊 For",
+      "rank": 13
+    },
+    {
+      "video_id": "7UTwIFSYSGs",
+      "url": "https://www.youtube.com/watch?v=7UTwIFSYSGs",
+      "thumbnail": "https://i.ytimg.com/vi/7UTwIFSYSGs/hqdefault.jpg",
+      "title": "🔥 The Cruel Way He Loved Me ❤️ | Full Movie & Complete Drama Episode | English Dubbed | Must Watch!",
+      "channel_id": "UCkRDZKcwYfhfNMLKtWKhmzQ",
+      "channel_name": "Sk Sarkari Yojana",
+      "publish_date": "2026-12-23 00:22",
+      "publish_iso": "2026-12-22T16:22:45+00:00",
+      "hours_ago": 22.3,
+      "language": "EN",
+      "views": 31920,
+      "views_display": "3.2万",
+      "duration_sec": 9136,
+      "duration_display": "2:32:16",
+      "width": 200,
+      "height": 113,
+      "is_horizontal": true,
+      "aspect_label": "200x113",
+      "genres": [
+        "虐恋",
+        "豪门"
+      ],
+      "match_score": 6,
+      "discovery": "search",
+      "synopsis": "The Cruel Way He Loved Me Full Movie | Full Episode Drama English Dub The Cruel Way He Loved Me, The Cruel Way He Loved Me drama, The Cruel Way He Loved Me full episodes, The Cru",
       "rank": 14
     },
     {
@@ -423,11 +424,11 @@
       "title": "Her Fiancé Humiliated Her, So She Married a Homeless Man… Who Turned Out to Be a Billionaire!",
       "channel_id": "UCTP044C5E93eiI0xFM6eVUQ",
       "channel_name": "ReelShort",
-      "publish_date": "2026-12-21 21:30",
-      "publish_iso": "2026-12-21T13:30:46.212184+00:00",
-      "hours_ago": 48.0,
+      "publish_date": "2026-12-20 22:39",
+      "publish_iso": "2026-12-20T14:39:52.922706+00:00",
+      "hours_ago": 72.0,
       "language": "ES",
-      "views": 30617,
+      "views": 30730,
       "views_display": "3.1万",
       "duration_sec": 1130,
       "duration_display": "18:50",
@@ -446,63 +447,6 @@
       "rank": 15
     },
     {
-      "video_id": "7UTwIFSYSGs",
-      "url": "https://www.youtube.com/watch?v=7UTwIFSYSGs",
-      "thumbnail": "https://i.ytimg.com/vi/7UTwIFSYSGs/hqdefault.jpg",
-      "title": "🔥 The Cruel Way He Loved Me ❤️ | Full Movie & Complete Drama Episode | English Dubbed | Must Watch!",
-      "channel_id": "UCkRDZKcwYfhfNMLKtWKhmzQ",
-      "channel_name": "Sk Sarkari Yojana",
-      "publish_date": "2026-12-23 00:22",
-      "publish_iso": "2026-12-22T16:22:45+00:00",
-      "hours_ago": 21.1,
-      "language": "EN",
-      "views": 30205,
-      "views_display": "3.0万",
-      "duration_sec": 9136,
-      "duration_display": "2:32:16",
-      "width": 200,
-      "height": 113,
-      "is_horizontal": true,
-      "aspect_label": "200x113",
-      "genres": [
-        "虐恋",
-        "豪门"
-      ],
-      "match_score": 6,
-      "discovery": "search",
-      "synopsis": "The Cruel Way He Loved Me Full Movie | Full Episode Drama English Dub The Cruel Way He Loved Me, The Cruel Way He Loved Me drama, The Cruel Way He Loved Me full episodes, The Cru",
-      "rank": 16
-    },
-    {
-      "video_id": "KDix99db1SY",
-      "url": "https://www.youtube.com/watch?v=KDix99db1SY",
-      "thumbnail": "https://i.ytimg.com/vi/KDix99db1SY/hqdefault.jpg",
-      "title": "Rude Billionaire CEO Hired a Crazy Girl as His Fake Girlfriend… But Fell in Love!",
-      "channel_id": "UCEcOsNaGgkYBCacANSfzM0w",
-      "channel_name": "Movie With Me",
-      "publish_date": "2026-12-22 21:24",
-      "publish_iso": "2026-12-22T13:24:09+00:00",
-      "hours_ago": 24.1,
-      "language": "EN",
-      "views": 24777,
-      "views_display": "2.5万",
-      "duration_sec": 2765,
-      "duration_display": "46:05",
-      "width": 200,
-      "height": 113,
-      "is_horizontal": true,
-      "aspect_label": "200x113",
-      "genres": [
-        "心动拉扯",
-        "总裁",
-        "豪门"
-      ],
-      "match_score": 8,
-      "discovery": "search",
-      "synopsis": "#ChineseDrama #BillionaireCEO #ContractGirlfriend #RomanticDrama #LoveStory Chinese Drama Explained in Bangla | New Chinese Drama Explanation | Billionaire CEO Love Story | Contra",
-      "rank": 17
-    },
-    {
       "video_id": "SjuM8qyBlMQ",
       "url": "https://www.youtube.com/watch?v=SjuM8qyBlMQ",
       "thumbnail": "https://i.ytimg.com/vi/SjuM8qyBlMQ/hqdefault.jpg",
@@ -511,10 +455,10 @@
       "channel_name": "DramaBox - Stream Drama Shorts",
       "publish_date": "2026-12-21 23:15",
       "publish_iso": "2026-12-21T15:15:25+00:00",
-      "hours_ago": 46.3,
+      "hours_ago": 47.4,
       "language": "EN",
-      "views": 24071,
-      "views_display": "2.4万",
+      "views": 24632,
+      "views_display": "2.5万",
       "duration_sec": 858,
       "duration_display": "14:18",
       "width": 200,
@@ -529,7 +473,7 @@
       "match_score": 9,
       "discovery": "search",
       "synopsis": "👉 Watch the full drama unfold: https://dramabox.onelink.me/dqUm/96pf1nv3 📜 Synopsis: For seven years, Emma Bennett has given her family everything—even the inheritance that saved",
-      "rank": 18
+      "rank": 16
     },
     {
       "video_id": "m_AzbcGoFuI",
@@ -540,9 +484,9 @@
       "channel_name": "SweetPlot Studio",
       "publish_date": "2026-12-22 08:00",
       "publish_iso": "2026-12-22T00:00:26+00:00",
-      "hours_ago": 37.5,
+      "hours_ago": 38.7,
       "language": "EN",
-      "views": 23202,
+      "views": 23413,
       "views_display": "2.3万",
       "duration_sec": 7209,
       "duration_display": "2:00:09",
@@ -558,7 +502,7 @@
       "match_score": 8,
       "discovery": "search",
       "synopsis": "💖 Welcome to Romance Dramas! Discover addictive English romance dramas filled with billionaires, powerful CEOs, secret identities, contract marriages, passionate kisses, dramatic",
-      "rank": 19
+      "rank": 17
     },
     {
       "video_id": "oy2RZ01GIoU",
@@ -569,10 +513,10 @@
       "channel_name": "ReelsNew",
       "publish_date": "2026-12-22 22:04",
       "publish_iso": "2026-12-22T14:04:15+00:00",
-      "hours_ago": 23.4,
+      "hours_ago": 24.6,
       "language": "EN",
-      "views": 21372,
-      "views_display": "2.1万",
+      "views": 22101,
+      "views_display": "2.2万",
       "duration_sec": 3928,
       "duration_display": "1:05:28",
       "width": 200,
@@ -587,7 +531,7 @@
       "match_score": 6,
       "discovery": "search",
       "synopsis": "The Donna’s Plus-Size Husband Is Done | Full Series | Complete Short Drama She was a feared mafia boss. He was the husband she took for granted. But everyone has a breaking point.",
-      "rank": 20
+      "rank": 18
     },
     {
       "video_id": "InbTEtGAAfQ",
@@ -598,9 +542,9 @@
       "channel_name": "Eve DramaTV",
       "publish_date": "2026-12-22 22:30",
       "publish_iso": "2026-12-22T14:30:33+00:00",
-      "hours_ago": 23.0,
+      "hours_ago": 24.2,
       "language": "ES",
-      "views": 20698,
+      "views": 21177,
       "views_display": "2.1万",
       "duration_sec": 7657,
       "duration_display": "2:07:37",
@@ -616,7 +560,35 @@
       "match_score": 5,
       "discovery": "search",
       "synopsis": "Welcome to EVE DRAMA, where you'll find high-quality short dramas for female audiences. We offer: 🎬 Daily updates of high-quality premium short dramas 🔥 Modern Romance | 💼 High-",
-      "rank": 21
+      "rank": 19
+    },
+    {
+      "video_id": "dxqvo0_R88M",
+      "url": "https://www.youtube.com/watch?v=dxqvo0_R88M",
+      "thumbnail": "https://i.ytimg.com/vi/dxqvo0_R88M/hqdefault.jpg",
+      "title": "Forzada a casarse con CEO de 50, cree que sufrirá, inesperadamente él se enamora al verla y la mima!",
+      "channel_id": "UC_MysRX9kUKVA4ioFtBNSLw",
+      "channel_name": "Helado de Drama",
+      "publish_date": "2026-12-23 06:00",
+      "publish_iso": "2026-12-22T22:00:03+00:00",
+      "hours_ago": 16.7,
+      "language": "ES",
+      "views": 20991,
+      "views_display": "2.1万",
+      "duration_sec": 7444,
+      "duration_display": "2:04:04",
+      "width": 200,
+      "height": 113,
+      "is_horizontal": true,
+      "aspect_label": "200x113",
+      "genres": [
+        "总裁",
+        "豪门"
+      ],
+      "match_score": 6,
+      "discovery": "search",
+      "synopsis": "N BESO PARA DESPERTARLO | Peliculas Completas en Español Latino 4k ► Suscríbete al canal: https: https://bit.ly/heladodedrama Género: series chinas, dramas coreanos en español, pe",
+      "rank": 20
     },
     {
       "video_id": "ZVOswZ-_wOo",
@@ -627,9 +599,9 @@
       "channel_name": "RevengeBloom",
       "publish_date": "2026-12-21 08:00",
       "publish_iso": "2026-12-21T00:00:22+00:00",
-      "hours_ago": 61.5,
+      "hours_ago": 62.7,
       "language": "EN",
-      "views": 20290,
+      "views": 20422,
       "views_display": "2.0万",
       "duration_sec": 8752,
       "duration_display": "2:25:52",
@@ -645,35 +617,7 @@
       "match_score": 10,
       "discovery": "search",
       "synopsis": "🔥 Welcome to [RevengeBloom] — Your #1 Destination for English Dubbed Short Dramas & Vertical Series! We bring you fully localized, high-quality English-dubbed mini-series packed w",
-      "rank": 22
-    },
-    {
-      "video_id": "dxqvo0_R88M",
-      "url": "https://www.youtube.com/watch?v=dxqvo0_R88M",
-      "thumbnail": "https://i.ytimg.com/vi/dxqvo0_R88M/hqdefault.jpg",
-      "title": "Forzada a casarse con CEO de 50, cree que sufrirá, inesperadamente él se enamora al verla y la mima!",
-      "channel_id": "UC_MysRX9kUKVA4ioFtBNSLw",
-      "channel_name": "Helado de Drama",
-      "publish_date": "2026-12-23 06:00",
-      "publish_iso": "2026-12-22T22:00:03+00:00",
-      "hours_ago": 15.5,
-      "language": "ES",
-      "views": 19486,
-      "views_display": "1.9万",
-      "duration_sec": 7444,
-      "duration_display": "2:04:04",
-      "width": 200,
-      "height": 113,
-      "is_horizontal": true,
-      "aspect_label": "200x113",
-      "genres": [
-        "总裁",
-        "豪门"
-      ],
-      "match_score": 6,
-      "discovery": "search",
-      "synopsis": "N BESO PARA DESPERTARLO | Peliculas Completas en Español Latino 4k ► Suscríbete al canal: https: https://bit.ly/heladodedrama Género: series chinas, dramas coreanos en español, pe",
-      "rank": 23
+      "rank": 21
     },
     {
       "video_id": "p3exEIDxNMY",
@@ -684,10 +628,10 @@
       "channel_name": "Girl's Heart Short Drama Hall",
       "publish_date": "2026-12-22 17:18",
       "publish_iso": "2026-12-22T09:18:01+00:00",
-      "hours_ago": 28.2,
+      "hours_ago": 29.4,
       "language": "EN",
-      "views": 17465,
-      "views_display": "1.7万",
+      "views": 17700,
+      "views_display": "1.8万",
       "duration_sec": 7245,
       "duration_display": "2:00:45",
       "width": 200,
@@ -701,7 +645,7 @@
       "match_score": 11,
       "discovery": "search",
       "synopsis": "Welcome to Half Sugar Theater Let me share with you all kinds of wonderful female short dramas, Sweet pets, sadomasochism, pure love, campus, cute babies There are all kinds of sh",
-      "rank": 24
+      "rank": 22
     },
     {
       "video_id": "NLIi_sE6E_Y",
@@ -712,10 +656,10 @@
       "channel_name": "C-Drama Dub Hub",
       "publish_date": "2026-12-21 20:00",
       "publish_iso": "2026-12-21T12:00:00+00:00",
-      "hours_ago": 49.5,
+      "hours_ago": 50.7,
       "language": "EN",
-      "views": 17354,
-      "views_display": "1.7万",
+      "views": 17500,
+      "views_display": "1.8万",
       "duration_sec": 7537,
       "duration_display": "2:05:37",
       "width": 200,
@@ -730,64 +674,7 @@
       "match_score": 7,
       "discovery": "search",
       "synopsis": "📌 Story Tang Yaoyao's grandfather went on a hunger strike to force her into marriage — to a man she has never met. At the registry office, she discovers her stranger husband is Ji",
-      "rank": 25
-    },
-    {
-      "video_id": "6CFlqjWKjik",
-      "url": "https://www.youtube.com/watch?v=6CFlqjWKjik",
-      "thumbnail": "https://i.ytimg.com/vi/6CFlqjWKjik/hqdefault.jpg",
-      "title": "[FULL] Forced to Marry an Older Man,She Married a Billionaire CEO Instead—and Found Unexpected Love!",
-      "channel_id": "UCNn8kLvfyYFeBgi7bnIcZmA",
-      "channel_name": "Endless Heartbeat",
-      "publish_date": "2026-12-23 10:00",
-      "publish_iso": "2026-12-23T02:00:26+00:00",
-      "hours_ago": 11.5,
-      "language": "EN",
-      "views": 17172,
-      "views_display": "1.7万",
-      "duration_sec": 5569,
-      "duration_display": "1:32:49",
-      "width": 200,
-      "height": 113,
-      "is_horizontal": true,
-      "aspect_label": "200x113",
-      "genres": [
-        "年龄差",
-        "总裁",
-        "禁忌恋"
-      ],
-      "match_score": 11,
-      "discovery": "search",
-      "synopsis": "Welcome to Endless Heartbeat ❤️ Step into a world of love, passion, secrets, betrayal, revenge, and unforgettable romance. From sweet love stories to emotional twists and dramatic",
-      "rank": 26
-    },
-    {
-      "video_id": "xpGl0ZBuEDs",
-      "url": "https://www.youtube.com/watch?v=xpGl0ZBuEDs",
-      "thumbnail": "https://i.ytimg.com/vi/xpGl0ZBuEDs/hqdefault.jpg",
-      "title": "(Part II) Lionesses Never Look Back At Barking Dogs (ENGSUB) FULL DRAMA",
-      "channel_id": "",
-      "channel_name": "B1GfOot and Raven Gone",
-      "publish_date": "2026-12-21 21:30",
-      "publish_iso": "2026-12-21T13:30:46.212184+00:00",
-      "hours_ago": 48.0,
-      "language": "EN",
-      "views": 14850,
-      "views_display": "1.5万",
-      "duration_sec": 2018,
-      "duration_display": "33:38",
-      "width": 200,
-      "height": 150,
-      "is_horizontal": true,
-      "aspect_label": "200x150",
-      "genres": [
-        "大女主",
-        "豪门"
-      ],
-      "match_score": 7,
-      "discovery": "search",
-      "synopsis": "Movie: Lionesses Never Look Back At Barking Dogs Part II Plot: The queen is back—and the stakes are higher than ever in Part II!",
-      "rank": 27
+      "rank": 23
     },
     {
       "video_id": "Cse4XnJKigQ",
@@ -796,12 +683,12 @@
       "title": "He Pretended to Be Poor, and Only a Cleaning Lady Chose Him! | The Mafia Boss’s Cleaner Bride",
       "channel_id": "",
       "channel_name": "TwistHarbor Drama and 2 more",
-      "publish_date": "2026-12-22 21:30",
-      "publish_iso": "2026-12-22T13:30:46.212184+00:00",
+      "publish_date": "2026-12-22 22:39",
+      "publish_iso": "2026-12-22T14:39:52.922706+00:00",
       "hours_ago": 24.0,
       "language": "EN",
-      "views": 14067,
-      "views_display": "1.4万",
+      "views": 15612,
+      "views_display": "1.6万",
       "duration_sec": 6560,
       "duration_display": "1:49:20",
       "width": 200,
@@ -816,7 +703,91 @@
       "match_score": 7,
       "discovery": "search",
       "synopsis": "When powerful mafia boss Dante Moretti pretends to be unemployed with just $5000 in savings, his fiancée immediately rejects ...",
-      "rank": 28
+      "rank": 24
+    },
+    {
+      "video_id": "xpGl0ZBuEDs",
+      "url": "https://www.youtube.com/watch?v=xpGl0ZBuEDs",
+      "thumbnail": "https://i.ytimg.com/vi/xpGl0ZBuEDs/hqdefault.jpg",
+      "title": "(Part II) Lionesses Never Look Back At Barking Dogs (ENGSUB) FULL DRAMA",
+      "channel_id": "",
+      "channel_name": "B1GfOot and Raven Gone",
+      "publish_date": "2026-12-21 22:39",
+      "publish_iso": "2026-12-21T14:39:52.922706+00:00",
+      "hours_ago": 48.0,
+      "language": "EN",
+      "views": 14998,
+      "views_display": "1.5万",
+      "duration_sec": 2018,
+      "duration_display": "33:38",
+      "width": 200,
+      "height": 150,
+      "is_horizontal": true,
+      "aspect_label": "200x150",
+      "genres": [
+        "大女主",
+        "豪门"
+      ],
+      "match_score": 7,
+      "discovery": "search",
+      "synopsis": "Movie: Lionesses Never Look Back At Barking Dogs Part II Plot: The queen is back—and the stakes are higher than ever in Part II!",
+      "rank": 25
+    },
+    {
+      "video_id": "okk6KiiSruA",
+      "url": "https://www.youtube.com/watch?v=okk6KiiSruA",
+      "thumbnail": "https://i.ytimg.com/vi/okk6KiiSruA/hqdefault.jpg",
+      "title": "[ENG SUB]She Slept With the F1 Champion and Ran Off — He Tracked Her Down to a Small Town #minidrama",
+      "channel_id": "UC5iWrl8QCeyi3912UTNq8HA",
+      "channel_name": "Girl's Heart Short Drama Hall",
+      "publish_date": "2026-12-23 13:30",
+      "publish_iso": "2026-12-23T05:30:53+00:00",
+      "hours_ago": 9.1,
+      "language": "EN",
+      "views": 13412,
+      "views_display": "1.3万",
+      "duration_sec": 8386,
+      "duration_display": "2:19:46",
+      "width": 200,
+      "height": 113,
+      "is_horizontal": true,
+      "aspect_label": "200x113",
+      "genres": [
+        "青春",
+        "豪门"
+      ],
+      "match_score": 11,
+      "discovery": "search",
+      "synopsis": "Welcome to Half Sugar Theater Let me share with you all kinds of wonderful female short dramas, Sweet pets, sadomasochism, pure love, campus, cute babies There are all kinds of sh",
+      "rank": 26
+    },
+    {
+      "video_id": "8nk8nEnYjDo",
+      "url": "https://www.youtube.com/watch?v=8nk8nEnYjDo",
+      "thumbnail": "https://i.ytimg.com/vi/8nk8nEnYjDo/hqdefault.jpg",
+      "title": "Si Pemalas yang Menyamar Full Movie | New Short Drama All Episodes REview & Story Explain",
+      "channel_id": "UCBlF4AEKj3kCR1619eZYvow",
+      "channel_name": "fk movie review",
+      "publish_date": "2026-12-22 22:45",
+      "publish_iso": "2026-12-22T14:45:33+00:00",
+      "hours_ago": 23.9,
+      "language": "EN",
+      "views": 13078,
+      "views_display": "1.3万",
+      "duration_sec": 3868,
+      "duration_display": "1:04:28",
+      "width": 200,
+      "height": 113,
+      "is_horizontal": true,
+      "aspect_label": "200x113",
+      "genres": [
+        "都市",
+        "逆袭"
+      ],
+      "match_score": 7,
+      "discovery": "search",
+      "synopsis": "",
+      "rank": 27
     },
     {
       "video_id": "-0Bhnjd87S0",
@@ -827,9 +798,9 @@
       "channel_name": "lamiya marker",
       "publish_date": "2026-12-20 22:45",
       "publish_iso": "2026-12-20T14:45:20+00:00",
-      "hours_ago": 70.8,
+      "hours_ago": 71.9,
       "language": "EN",
-      "views": 12075,
+      "views": 12084,
       "views_display": "1.2万",
       "duration_sec": 1774,
       "duration_display": "29:34",
@@ -845,34 +816,64 @@
       "match_score": 10,
       "discovery": "search",
       "synopsis": "He Left Me Pregnant, My Only Hope Is the Playboy Alpha - Werewolf Shifter Romance Movie A werewolf shifter romance about fated mates, a powerful Alpha King and a love no one saw c",
-      "rank": 29
+      "rank": 28
     },
     {
-      "video_id": "okk6KiiSruA",
-      "url": "https://www.youtube.com/watch?v=okk6KiiSruA",
-      "thumbnail": "https://i.ytimg.com/vi/okk6KiiSruA/hqdefault.jpg",
-      "title": "[ENG SUB]She Slept With the F1 Champion and Ran Off — He Tracked Her Down to a Small Town #minidrama",
-      "channel_id": "UC5iWrl8QCeyi3912UTNq8HA",
-      "channel_name": "Girl's Heart Short Drama Hall",
-      "publish_date": "2026-12-23 13:30",
-      "publish_iso": "2026-12-23T05:30:53+00:00",
-      "hours_ago": 8.0,
+      "video_id": "EoG9E7rrnz8",
+      "url": "https://www.youtube.com/watch?v=EoG9E7rrnz8",
+      "thumbnail": "https://i.ytimg.com/vi/EoG9E7rrnz8/hqdefault.jpg",
+      "title": "I Only Loved Her After the Funeral#goodshort",
+      "channel_id": "UCipYh4dE_4Tc6aSnvwuZDbw",
+      "channel_name": "Golden Eye Drama",
+      "publish_date": "2026-12-23 12:46",
+      "publish_iso": "2026-12-23T04:46:31+00:00",
+      "hours_ago": 9.9,
       "language": "EN",
-      "views": 11265,
-      "views_display": "1.1万",
-      "duration_sec": 8386,
-      "duration_display": "2:19:46",
+      "views": 11780,
+      "views_display": "1.2万",
+      "duration_sec": 1978,
+      "duration_display": "32:58",
       "width": 200,
       "height": 113,
       "is_horizontal": true,
       "aspect_label": "200x113",
       "genres": [
-        "青春",
-        "豪门"
+        "亲情",
+        "逆袭",
+        "重逢复仇"
       ],
-      "match_score": 11,
+      "match_score": 5,
       "discovery": "search",
-      "synopsis": "Welcome to Half Sugar Theater Let me share with you all kinds of wonderful female short dramas, Sweet pets, sadomasochism, pure love, campus, cute babies There are all kinds of sh",
+      "synopsis": "👉https://grlink.onelink.me/umpX/v9lgpjg1 🔥I Only Loved Her After the Funeral ✨Synopsis: On the eve of her wedding, Thea's mother kills Lorenzo's mother. Overnight, Thea becomes th",
+      "rank": 29
+    },
+    {
+      "video_id": "RaTI2WiMtIs",
+      "url": "https://www.youtube.com/watch?v=RaTI2WiMtIs",
+      "thumbnail": "https://i.ytimg.com/vi/RaTI2WiMtIs/hqdefault.jpg",
+      "title": "💰 Reborn: From Fake Heir to Billionaire Tycoon 👑 | Full Movie 2027 | All 66 Episodes | 4K HD 🔥",
+      "channel_id": "UCRGTS7FlmbhdGCWoYlOqE0w",
+      "channel_name": "G Tech Akash",
+      "publish_date": "2026-12-21 22:04",
+      "publish_iso": "2026-12-21T14:04:30+00:00",
+      "hours_ago": 48.6,
+      "language": "EN",
+      "views": 11534,
+      "views_display": "1.2万",
+      "duration_sec": 6072,
+      "duration_display": "1:41:12",
+      "width": 200,
+      "height": 113,
+      "is_horizontal": true,
+      "aspect_label": "200x113",
+      "genres": [
+        "豪门",
+        "重生",
+        "悬疑穿越"
+      ],
+      "match_score": 10,
+      "discovery": "search",
+      "synopsis": "💰 REBORN: FROM FAKE HEIR TO BILLIONAIRE TYCOON | FULL MOVIE 2027 👑🔥 What if you got a second chance at life and knew exactly how to become a billionaire? Evan Cole spent ten year",
       "rank": 30
     }
   ],
@@ -886,10 +887,10 @@
       "channel_name": "Spectacular Drama",
       "publish_date": "2026-12-20 20:30",
       "publish_iso": "2026-12-20T12:30:31+00:00",
-      "hours_ago": 73.0,
+      "hours_ago": 74.2,
       "language": "EN",
-      "views": 1642414,
-      "views_display": "164.2万",
+      "views": 1670112,
+      "views_display": "167.0万",
       "duration_sec": 4524,
       "duration_display": "1:15:24",
       "width": 200,
@@ -915,10 +916,10 @@
       "channel_name": "HerDramaVerse",
       "publish_date": "2026-12-17 12:25",
       "publish_iso": "2026-12-17T04:25:26+00:00",
-      "hours_ago": 153.1,
+      "hours_ago": 154.2,
       "language": "EN",
-      "views": 1015007,
-      "views_display": "101.5万",
+      "views": 1017771,
+      "views_display": "101.8万",
       "duration_sec": 10104,
       "duration_display": "2:48:24",
       "width": 200,
@@ -944,10 +945,10 @@
       "channel_name": "Aurora Drama Club",
       "publish_date": "2026-12-17 19:00",
       "publish_iso": "2026-12-17T11:00:26+00:00",
-      "hours_ago": 146.5,
+      "hours_ago": 147.7,
       "language": "ES",
-      "views": 967482,
-      "views_display": "96.7万",
+      "views": 969315,
+      "views_display": "96.9万",
       "duration_sec": 10182,
       "duration_display": "2:49:42",
       "width": 200,
@@ -973,10 +974,10 @@
       "channel_name": "Queen's Reel",
       "publish_date": "2026-12-19 20:48",
       "publish_iso": "2026-12-19T12:48:52+00:00",
-      "hours_ago": 96.7,
+      "hours_ago": 97.9,
       "language": "EN",
-      "views": 767861,
-      "views_display": "76.8万",
+      "views": 775975,
+      "views_display": "77.6万",
       "duration_sec": 3707,
       "duration_display": "1:01:47",
       "width": 200,
@@ -1002,10 +1003,10 @@
       "channel_name": "DramaBox - Stream Drama Shorts",
       "publish_date": "2026-12-17 10:18",
       "publish_iso": "2026-12-17T02:18:19+00:00",
-      "hours_ago": 155.2,
+      "hours_ago": 156.4,
       "language": "EN",
-      "views": 490606,
-      "views_display": "49.1万",
+      "views": 491990,
+      "views_display": "49.2万",
       "duration_sec": 956,
       "duration_display": "15:56",
       "width": 200,
@@ -1031,10 +1032,10 @@
       "channel_name": "Heartbeat Studio",
       "publish_date": "2026-12-17 21:00",
       "publish_iso": "2026-12-17T13:00:11+00:00",
-      "hours_ago": 144.5,
+      "hours_ago": 145.7,
       "language": "EN",
-      "views": 466067,
-      "views_display": "46.6万",
+      "views": 467976,
+      "views_display": "46.8万",
       "duration_sec": 4352,
       "duration_display": "1:12:32",
       "width": 200,
@@ -1057,12 +1058,12 @@
       "title": "Secret Billionaire Lover ❤️👑 | Her Hidden Billionaire Love Story | Full Movie HD",
       "channel_id": "",
       "channel_name": "Abhi World and Divine Hope",
-      "publish_date": "2026-12-19 21:30",
-      "publish_iso": "2026-12-19T13:30:46.212184+00:00",
+      "publish_date": "2026-12-19 22:39",
+      "publish_iso": "2026-12-19T14:39:52.922706+00:00",
       "hours_ago": 96.0,
       "language": "EN",
-      "views": 457294,
-      "views_display": "45.7万",
+      "views": 459013,
+      "views_display": "45.9万",
       "duration_sec": 5432,
       "duration_display": "1:30:32",
       "width": 200,
@@ -1088,10 +1089,10 @@
       "channel_name": "EpisodeVault",
       "publish_date": "2026-12-20 01:00",
       "publish_iso": "2026-12-19T17:00:30+00:00",
-      "hours_ago": 92.5,
+      "hours_ago": 93.7,
       "language": "EN",
-      "views": 398491,
-      "views_display": "39.8万",
+      "views": 399794,
+      "views_display": "40.0万",
       "duration_sec": 5242,
       "duration_display": "1:27:22",
       "width": 200,
@@ -1117,10 +1118,10 @@
       "channel_name": "TEDDYKWAPS",
       "publish_date": "2026-12-17 20:09",
       "publish_iso": "2026-12-17T12:09:22+00:00",
-      "hours_ago": 145.4,
+      "hours_ago": 146.5,
       "language": "EN",
-      "views": 392752,
-      "views_display": "39.3万",
+      "views": 395870,
+      "views_display": "39.6万",
       "duration_sec": 13817,
       "duration_display": "3:50:17",
       "width": 200,
@@ -1144,12 +1145,12 @@
       "title": "The father mistreated his daughter, never knowing the godmother could hear her thoughts!",
       "channel_id": "",
       "channel_name": "Secret Hush Drama and Tokyo Romance",
-      "publish_date": "2026-12-16 21:30",
-      "publish_iso": "2026-12-16T13:30:46.212184+00:00",
+      "publish_date": "2026-12-16 22:39",
+      "publish_iso": "2026-12-16T14:39:52.922706+00:00",
       "hours_ago": 168.0,
       "language": "EN",
-      "views": 353088,
-      "views_display": "35.3万",
+      "views": 353709,
+      "views_display": "35.4万",
       "duration_sec": 3898,
       "duration_display": "1:04:58",
       "width": 200,
@@ -1175,10 +1176,10 @@
       "channel_name": "Drama Hearts",
       "publish_date": "2026-12-16 23:40",
       "publish_iso": "2026-12-16T15:40:02+00:00",
-      "hours_ago": 165.8,
+      "hours_ago": 167.0,
       "language": "EN",
-      "views": 344150,
-      "views_display": "34.4万",
+      "views": 345643,
+      "views_display": "34.6万",
       "duration_sec": 1107,
       "duration_display": "18:27",
       "width": 200,
@@ -1204,10 +1205,10 @@
       "channel_name": "Pocket Movie",
       "publish_date": "2026-12-17 18:51",
       "publish_iso": "2026-12-17T10:51:42+00:00",
-      "hours_ago": 146.7,
+      "hours_ago": 147.8,
       "language": "EN",
-      "views": 331855,
-      "views_display": "33.2万",
+      "views": 333348,
+      "views_display": "33.3万",
       "duration_sec": 4367,
       "duration_display": "1:12:47",
       "width": 200,
@@ -1224,34 +1225,6 @@
       "rank": 12
     },
     {
-      "video_id": "sb--jRM8VcE",
-      "url": "https://www.youtube.com/watch?v=sb--jRM8VcE",
-      "thumbnail": "https://i.ytimg.com/vi/sb--jRM8VcE/hqdefault.jpg",
-      "title": "Bilyunaryong may Amnesia Nainlove sa Dalagang Mangingisdang Naglitas sa Kanya?! Full Movie",
-      "channel_id": "UCtKZSqQMrT3gXdioPqDNTYg",
-      "channel_name": "GingerGeorgeProduction",
-      "publish_date": "2026-12-18 17:30",
-      "publish_iso": "2026-12-18T09:30:15+00:00",
-      "hours_ago": 124.0,
-      "language": "EN",
-      "views": 326648,
-      "views_display": "32.7万",
-      "duration_sec": 7192,
-      "duration_display": "1:59:52",
-      "width": 200,
-      "height": 113,
-      "is_horizontal": true,
-      "aspect_label": "200x113",
-      "genres": [
-        "都市",
-        "逆袭"
-      ],
-      "match_score": 4,
-      "discovery": "search",
-      "synopsis": "... nakakalimot Maya kahit makalimot ang ulo Oh tama na ang drama Tahiin na natin yan Higpitan mo ang tali Ayokong bumagsak ...",
-      "rank": 13
-    },
-    {
       "video_id": "yDWqxewo39k",
       "url": "https://www.youtube.com/watch?v=yDWqxewo39k",
       "thumbnail": "https://i.ytimg.com/vi/yDWqxewo39k/hqdefault.jpg",
@@ -1260,10 +1233,10 @@
       "channel_name": "Lúmina Club",
       "publish_date": "2026-12-19 02:00",
       "publish_iso": "2026-12-18T18:00:35+00:00",
-      "hours_ago": 115.5,
+      "hours_ago": 116.7,
       "language": "ES",
-      "views": 322533,
-      "views_display": "32.3万",
+      "views": 324889,
+      "views_display": "32.5万",
       "duration_sec": 7418,
       "duration_display": "2:03:38",
       "width": 200,
@@ -1278,7 +1251,7 @@
       "match_score": 8,
       "discovery": "search",
       "synopsis": "¡Bienvenidos a Lúmina Club! ✨ Aquí encontrarás mini dramas llenos de romance, dulzura, giros inesperados, amores de millonarios, esposas secretas, identidades ocultas, mujeres que",
-      "rank": 14
+      "rank": 13
     },
     {
       "video_id": "lrn2MVKL5rE",
@@ -1289,10 +1262,10 @@
       "channel_name": "Rayo Dulces",
       "publish_date": "2026-12-20 02:00",
       "publish_iso": "2026-12-19T18:00:34+00:00",
-      "hours_ago": 91.5,
+      "hours_ago": 92.7,
       "language": "ES",
-      "views": 312060,
-      "views_display": "31.2万",
+      "views": 313169,
+      "views_display": "31.3万",
       "duration_sec": 11536,
       "duration_display": "3:12:16",
       "width": 200,
@@ -1306,7 +1279,7 @@
       "match_score": 5,
       "discovery": "search",
       "synopsis": "#ceo #cdrama #shortdrama #cinderella #chinesedrama#DramaChino Hola a todos, esto es Rayo Dulces 💖 ❤️Título:《Amor en llamas》/《春日艳火》 ML：#王皓祯 #wanghaozhen FL：#张艺霖 #zhangyilin 📺Actu",
-      "rank": 15
+      "rank": 14
     },
     {
       "video_id": "yTwBGA5QMoQ",
@@ -1317,10 +1290,10 @@
       "channel_name": "Corazón en Marcha Drama",
       "publish_date": "2026-12-17 23:30",
       "publish_iso": "2026-12-17T15:30:08+00:00",
-      "hours_ago": 142.0,
+      "hours_ago": 143.2,
       "language": "ES",
-      "views": 311975,
-      "views_display": "31.2万",
+      "views": 312764,
+      "views_display": "31.3万",
       "duration_sec": 10496,
       "duration_display": "2:54:56",
       "width": 200,
@@ -1334,7 +1307,7 @@
       "match_score": 5,
       "discovery": "search",
       "synopsis": "💎 ¡Bienvenidos a Corazón en Marcha Drama! 💎 💕 Vive historias románticas llenas de ternura, emoción y momentos inolvidables. Déjate llevar por encuentros inesperados, miradas que lo",
-      "rank": 16
+      "rank": 15
     },
     {
       "video_id": "RJTqOSgIoMc",
@@ -1345,10 +1318,10 @@
       "channel_name": "DIAMOND STAR STUDIO'S AI",
       "publish_date": "2026-12-17 22:55",
       "publish_iso": "2026-12-17T14:55:14+00:00",
-      "hours_ago": 142.6,
+      "hours_ago": 143.7,
       "language": "EN",
-      "views": 308449,
-      "views_display": "30.8万",
+      "views": 309105,
+      "views_display": "30.9万",
       "duration_sec": 2150,
       "duration_display": "35:50",
       "width": 200,
@@ -1363,7 +1336,7 @@
       "match_score": 4,
       "discovery": "search",
       "synopsis": "Sometimes, the road you never planned to take leads you to the love you never expected to find. ❤️ When Jason Mitchell, a wealthy businessman hiding his true identity, finds himse",
-      "rank": 17
+      "rank": 16
     },
     {
       "video_id": "Fc6MebjmRiQ",
@@ -1374,10 +1347,10 @@
       "channel_name": "Drama Hearts",
       "publish_date": "2026-12-20 09:14",
       "publish_iso": "2026-12-20T01:14:34+00:00",
-      "hours_ago": 84.3,
+      "hours_ago": 85.4,
       "language": "EN",
-      "views": 292526,
-      "views_display": "29.3万",
+      "views": 296272,
+      "views_display": "29.6万",
       "duration_sec": 1981,
       "duration_display": "33:01",
       "width": 200,
@@ -1392,7 +1365,7 @@
       "match_score": 4,
       "discovery": "search",
       "synopsis": "She saved him. He called her \"staff.\" New York City, Christmas. In a glass penthouse high above Manhattan, Sarah quietly held Mike Sullivan's whole life together for three years.",
-      "rank": 18
+      "rank": 17
     },
     {
       "video_id": "tk-8CBgaRVs",
@@ -1401,12 +1374,12 @@
       "title": "The Cold CEO Never Smiled—Until Watching His Arranged Wife Eat Made Him Laugh! 😍❤️",
       "channel_id": "UC0_wi1ES6Z7d6DQZzmjAj3g",
       "channel_name": "PeachShine Drama",
-      "publish_date": "2026-12-17 21:30",
-      "publish_iso": "2026-12-17T13:30:46.212184+00:00",
+      "publish_date": "2026-12-17 22:39",
+      "publish_iso": "2026-12-17T14:39:52.922706+00:00",
       "hours_ago": 144.0,
       "language": "EN",
-      "views": 292189,
-      "views_display": "29.2万",
+      "views": 293118,
+      "views_display": "29.3万",
       "duration_sec": 9096,
       "duration_display": "2:31:36",
       "width": 200,
@@ -1420,7 +1393,7 @@
       "match_score": 8,
       "discovery": "search",
       "synopsis": "Welcome to PeachShine Drama! Daily English-dubbed romance short dramas—officially licensed & trending worldwide!",
-      "rank": 19
+      "rank": 18
     },
     {
       "video_id": "kGq2-p1Jk7M",
@@ -1431,10 +1404,10 @@
       "channel_name": "Her Revenge Era",
       "publish_date": "2026-12-18 22:00",
       "publish_iso": "2026-12-18T14:00:31+00:00",
-      "hours_ago": 119.5,
+      "hours_ago": 120.7,
       "language": "EN",
-      "views": 274838,
-      "views_display": "27.5万",
+      "views": 276251,
+      "views_display": "27.6万",
       "duration_sec": 5495,
       "duration_display": "1:31:35",
       "width": 200,
@@ -1449,7 +1422,7 @@
       "match_score": 6,
       "discovery": "search",
       "synopsis": "❤️‍🔥 She Saved His Life… Now She's Carrying His Heir! She never expected to save the life of a powerful Mafia Don, let alone fall into his dangerous world. But one unexpected enco",
-      "rank": 20
+      "rank": 19
     },
     {
       "video_id": "mslqAeqX3HQ",
@@ -1460,10 +1433,10 @@
       "channel_name": "SweetFlix Minis",
       "publish_date": "2026-12-17 09:00",
       "publish_iso": "2026-12-17T01:00:26+00:00",
-      "hours_ago": 156.5,
+      "hours_ago": 157.7,
       "language": "ES",
-      "views": 274325,
-      "views_display": "27.4万",
+      "views": 275310,
+      "views_display": "27.5万",
       "duration_sec": 5609,
       "duration_display": "1:33:29",
       "width": 200,
@@ -1478,7 +1451,7 @@
       "match_score": 6,
       "discovery": "search",
       "synopsis": "#SweetFlixMinis #USA #USADrama 🍬 Welcome to SweetFlix Minis! Your #1 destination for addictive English short dramas featuring irresistible chemistry, possessive billionaires, fake-",
-      "rank": 21
+      "rank": 20
     },
     {
       "video_id": "3MQa78SOwj4",
@@ -1487,11 +1460,11 @@
       "title": "🌙Lo amó 8 años; embarazada descubrió que la engañaba. ¡Se fue y el CEO abrazó a su hija arrepentido!",
       "channel_id": "UCMBXLGnG6QB9UO3TM0Sqk9A",
       "channel_name": "Tops de Series Cortas",
-      "publish_date": "2026-12-17 21:30",
-      "publish_iso": "2026-12-17T13:30:46.212184+00:00",
-      "hours_ago": 144.0,
+      "publish_date": "2026-12-16 22:39",
+      "publish_iso": "2026-12-16T14:39:52.922706+00:00",
+      "hours_ago": 168.0,
       "language": "ES",
-      "views": 273057,
+      "views": 273271,
       "views_display": "27.3万",
       "duration_sec": 13848,
       "duration_display": "3:50:48",
@@ -1507,7 +1480,7 @@
       "match_score": 4,
       "discovery": "search",
       "synopsis": "八年情深重逢已晚 #TopsdeSeriesCortas #Arrepentimiento #MujerIndependiente #DemasiadoTarde #Divorcio #IdentidadOculta ...",
-      "rank": 22
+      "rank": 21
     },
     {
       "video_id": "lYAthjod4xU",
@@ -1518,10 +1491,10 @@
       "channel_name": "EchoDrama",
       "publish_date": "2026-12-18 20:00",
       "publish_iso": "2026-12-18T12:00:28+00:00",
-      "hours_ago": 121.5,
+      "hours_ago": 122.7,
       "language": "EN",
-      "views": 269766,
-      "views_display": "27.0万",
+      "views": 273246,
+      "views_display": "27.3万",
       "duration_sec": 6040,
       "duration_display": "1:40:40",
       "width": 200,
@@ -1536,7 +1509,7 @@
       "match_score": 7,
       "discovery": "search",
       "synopsis": "❤️ He pretended to have nothing, only to meet a woman who cared about everything money couldn't buy. Tired of women chasing his wealth, successful CEO Ethan Brooks disguises himse",
-      "rank": 23
+      "rank": 22
     },
     {
       "video_id": "CLjVBz8zLD4",
@@ -1547,9 +1520,9 @@
       "channel_name": "CCAP Películas",
       "publish_date": "2026-12-17 03:15",
       "publish_iso": "2026-12-16T19:15:15+00:00",
-      "hours_ago": 162.3,
+      "hours_ago": 163.4,
       "language": "ES",
-      "views": 229876,
+      "views": 230205,
       "views_display": "23.0万",
       "duration_sec": 5438,
       "duration_display": "1:30:38",
@@ -1564,7 +1537,7 @@
       "match_score": 6,
       "discovery": "search",
       "synopsis": "Siempre te Busqué | Peliculas Completas en Español Latino | Dramas Coreanos en Español ► Suscríbete al canal: https://bit.ly/ccappeliculas Página CCAP Películas: https://www.faceb",
-      "rank": 24
+      "rank": 23
     },
     {
       "video_id": "u3Uv5hn8yl0",
@@ -1575,9 +1548,9 @@
       "channel_name": "Dear Drama",
       "publish_date": "2026-12-17 12:00",
       "publish_iso": "2026-12-17T04:00:22+00:00",
-      "hours_ago": 153.5,
+      "hours_ago": 154.7,
       "language": "EN",
-      "views": 226547,
+      "views": 226991,
       "views_display": "22.7万",
       "duration_sec": 9815,
       "duration_display": "2:43:35",
@@ -1593,7 +1566,7 @@
       "match_score": 5,
       "discovery": "search",
       "synopsis": "Welcome to Dear Drama 💕 #傅总太太的白月光回来了 #HeShankai #何善凯 #YuCong #郁葱 A world of addictive short dramas where CEOs fall first and fall hard. Here you’ll find everything you love: 💼 C",
-      "rank": 25
+      "rank": 24
     },
     {
       "video_id": "J9JSIpC-5kU",
@@ -1604,9 +1577,9 @@
       "channel_name": "Aurora Drama Club",
       "publish_date": "2026-12-19 19:00",
       "publish_iso": "2026-12-19T11:00:29+00:00",
-      "hours_ago": 98.5,
+      "hours_ago": 99.7,
       "language": "ES",
-      "views": 217726,
+      "views": 218256,
       "views_display": "21.8万",
       "duration_sec": 11524,
       "duration_display": "3:12:04",
@@ -1622,7 +1595,7 @@
       "match_score": 8,
       "discovery": "search",
       "synopsis": "💖 ¡Bienvenidos a ✨ Aurora Drama Club ✨! ❤️ Título: 《Su Dulce Secreto》/《娇藏京枝》 ML：#沉思 #chensi FL ：#林秋奈 #linqiunai 💫 Aquí no verás historias comunes… solo dramas que enganchan d",
-      "rank": 26
+      "rank": 25
     },
     {
       "video_id": "_1oEwoDnyVk",
@@ -1633,9 +1606,9 @@
       "channel_name": "Pelis para ti",
       "publish_date": "2026-12-19 20:00",
       "publish_iso": "2026-12-19T12:00:05+00:00",
-      "hours_ago": 97.5,
+      "hours_ago": 98.7,
       "language": "ES",
-      "views": 217640,
+      "views": 217806,
       "views_display": "21.8万",
       "duration_sec": 10727,
       "duration_display": "2:58:47",
@@ -1650,7 +1623,7 @@
       "match_score": 8,
       "discovery": "search",
       "synopsis": "Irina, de 30 años, trabaja como azafata en autobuses de largo recorrido y cría sola a su hijo Grisha. Su exmarido, Anton, la abandonó nada más nacer el niño, y encontró una opción",
-      "rank": 27
+      "rank": 26
     },
     {
       "video_id": "NY9oKLpIegY",
@@ -1661,9 +1634,9 @@
       "channel_name": "KikiDrama🌈",
       "publish_date": "2026-12-17 14:30",
       "publish_iso": "2026-12-17T06:30:32+00:00",
-      "hours_ago": 151.0,
+      "hours_ago": 152.2,
       "language": "EN",
-      "views": 201709,
+      "views": 202149,
       "views_display": "20.2万",
       "duration_sec": 5550,
       "duration_display": "1:32:30",
@@ -1679,7 +1652,7 @@
       "match_score": 7,
       "discovery": "search",
       "synopsis": "https://dramabox.onelink.me/dqUm/szi45ohc Hello drama-lovers, this is KikiDrama✨, updating the most popular short drama on the Internet everyday! 🌟If you like it, don’t forget to s",
-      "rank": 28
+      "rank": 27
     },
     {
       "video_id": "QuqYunGsRhA",
@@ -1690,9 +1663,9 @@
       "channel_name": "Rosa Vibe Drama",
       "publish_date": "2026-12-18 00:00",
       "publish_iso": "2026-12-17T16:00:32+00:00",
-      "hours_ago": 141.5,
+      "hours_ago": 142.7,
       "language": "ES",
-      "views": 190816,
+      "views": 191315,
       "views_display": "19.1万",
       "duration_sec": 10182,
       "duration_display": "2:49:42",
@@ -1708,7 +1681,7 @@
       "match_score": 9,
       "discovery": "search",
       "synopsis": "Bienvenido a Rosa Vibe Drama. 👑 Historias de mujeres fuertes que cambian su destino. Aquí encontrarás dramas llenos de venganza, poder, secretos, traiciones y sorprendentes histo",
-      "rank": 29
+      "rank": 28
     },
     {
       "video_id": "FOrMI26ldu4",
@@ -1719,9 +1692,9 @@
       "channel_name": "Tops de Series Cortas",
       "publish_date": "2026-12-19 22:00",
       "publish_iso": "2026-12-19T14:00:31+00:00",
-      "hours_ago": 95.5,
+      "hours_ago": 96.7,
       "language": "ES",
-      "views": 186856,
+      "views": 187355,
       "views_display": "18.7万",
       "duration_sec": 14072,
       "duration_display": "3:54:32",
@@ -1736,11 +1709,40 @@
       "match_score": 9,
       "discovery": "search",
       "synopsis": "#云澜深处梨花迟3 #TopsdeSeriesCortas #Arrepentimiento #MujerIndependiente #DemasiadoTarde #Divorcio #IdentidadOculta #SeriesCortas #DramaChino #Femenino #Romance #Romancemoderno #Audiolat",
+      "rank": 29
+    },
+    {
+      "video_id": "wiCI0LUwla4",
+      "url": "https://www.youtube.com/watch?v=wiCI0LUwla4",
+      "thumbnail": "https://i.ytimg.com/vi/wiCI0LUwla4/hqdefault.jpg",
+      "title": "She Never Expected Her Ordinary Life to Turn Into a Billionaire Love Story##short drama ##love#like",
+      "channel_id": "UCSY8MEFXjYiicDXnJJmNi5A",
+      "channel_name": "Mr.Dev, Entertainment world",
+      "publish_date": "2026-12-20 02:30",
+      "publish_iso": "2026-12-19T18:30:24+00:00",
+      "hours_ago": 92.2,
+      "language": "EN",
+      "views": 183824,
+      "views_display": "18.4万",
+      "duration_sec": 4192,
+      "duration_display": "1:09:52",
+      "width": 200,
+      "height": 113,
+      "is_horizontal": true,
+      "aspect_label": "200x113",
+      "genres": [
+        "豪门",
+        "闪婚",
+        "亲情"
+      ],
+      "match_score": 11,
+      "discovery": "search",
+      "synopsis": "micro drama, short drama, mini drama, full episode, romantic drama, love story, billionaire love story, CEO love story, CEO romance, fake marriage, secret marriage, contract marria",
       "rank": 30
     }
   ],
   "genre_analysis": {
-    "overall_summary": "近7天 Top 30 榜单中「总裁」出现最多（14 部，占 46.7%，累计播放 521.7万）；近3天 Top 30 榜单中「豪门」居首（13 部，占 43.3%，累计播放 51.7万）。注意每部剧支持多标签（2–3 个题材），各题材渗透率总和可超过 100%。",
+    "overall_summary": "近7天 Top 30 榜单中「总裁」出现最多（14 部，占 46.7%，累计播放 523.5万）；近3天 Top 30 榜单中「豪门」居首（13 部，占 43.3%，累计播放 51.3万）。注意每部剧支持多标签（2–3 个题材），各题材渗透率总和可超过 100%。",
     "most_frequent_7d": "总裁",
     "most_frequent_3d": "豪门",
     "top3_3d": [
@@ -1750,60 +1752,59 @@
         "genre": "豪门",
         "count": 13,
         "share_pct": 43.3,
-        "total_views": 516858,
-        "total_views_display": "51.7万",
+        "total_views": 513460,
+        "total_views_display": "51.3万",
         "drama_ranks": [
           2,
-          7,
+          6,
+          8,
           9,
           10,
-          11,
+          14,
           15,
-          16,
-          17,
-          22,
-          23
+          20,
+          21,
+          22
         ],
-        "summary": "近3天共上榜 13 部（渗透率 43.3%），累计播放 51.7万，代表作：EL CHOFER guardó un secreto… per / SU PROMETIDO LE IMPEDÍA SER MADR。"
+        "summary": "近3天共上榜 13 部（渗透率 43.3%），累计播放 51.3万，代表作：EL CHOFER guardó un secreto… per / SU PROMETIDO LE IMPEDÍA SER MADR。"
       },
       {
         "rank": 2,
         "badge": "第二火 Top 2",
         "genre": "总裁",
-        "count": 10,
-        "share_pct": 33.3,
-        "total_views": 390352,
-        "total_views_display": "39.0万",
+        "count": 8,
+        "share_pct": 26.7,
+        "total_views": 356954,
+        "total_views_display": "35.7万",
         "drama_ranks": [
           1,
-          9,
+          8,
+          12,
           13,
-          14,
-          17,
+          18,
+          19,
           20,
-          21,
-          23,
-          26,
-          28
+          24
         ],
-        "summary": "近3天共上榜 10 部（渗透率 33.3%），累计播放 39.0万，代表作：Everyone Feared the Cold CEO—But / 1er día entrevista como sirvient。"
+        "summary": "近3天共上榜 8 部（渗透率 26.7%），累计播放 35.7万，代表作：Everyone Feared the Cold CEO—But / 1er día entrevista como sirvient。"
       },
       {
         "rank": 3,
         "badge": "第三火 Top 3",
-        "genre": "虐恋",
-        "count": 5,
-        "share_pct": 16.7,
-        "total_views": 339753,
-        "total_views_display": "34.0万",
+        "genre": "亲情",
+        "count": 6,
+        "share_pct": 20.0,
+        "total_views": 223246,
+        "total_views_display": "22.3万",
         "drama_ranks": [
-          2,
           4,
+          7,
           16,
-          18,
-          21
+          19,
+          23,
+          29
         ],
-        "summary": "近3天共上榜 5 部（渗透率 16.7%），累计播放 34.0万，代表作：EL CHOFER guardó un secreto… per / [ENG SUB] He Found Her Abandoned。"
+        "summary": "近3天共上榜 6 部（渗透率 20.0%），累计播放 22.3万，代表作：[Full movie] MY BOYFRIEND CHEATE / My Dream Son Went Viral on a Rea。"
       }
     ],
     "top3_7d": [
@@ -1813,43 +1814,43 @@
         "genre": "总裁",
         "count": 14,
         "share_pct": 46.7,
-        "total_views": 5217269,
-        "total_views_display": "521.7万",
+        "total_views": 5234634,
+        "total_views_display": "523.5万",
         "drama_ranks": [
           2,
           3,
           10,
+          13,
           14,
           15,
-          16,
+          18,
           19,
-          20,
-          22,
-          23
+          21,
+          22
         ],
-        "summary": "近7天共上榜 14 部（渗透率 46.7%），累计播放 521.7万，代表作：Cold CEO Swore He'd Never Love H / 💓El CEO Frío Aceptó Casarse con 。"
+        "summary": "近7天共上榜 14 部（渗透率 46.7%），累计播放 523.5万，代表作：Cold CEO Swore He'd Never Love H / 💓El CEO Frío Aceptó Casarse con 。"
       },
       {
         "rank": 2,
         "badge": "第二火 Top 2",
         "genre": "豪门",
-        "count": 12,
-        "share_pct": 40.0,
-        "total_views": 3929647,
-        "total_views_display": "393.0万",
+        "count": 13,
+        "share_pct": 43.3,
+        "total_views": 4131846,
+        "total_views_display": "413.2万",
         "drama_ranks": [
           6,
           7,
           9,
           11,
+          13,
           14,
           15,
           16,
           17,
-          18,
-          21
+          20
         ],
-        "summary": "近7天共上榜 12 部（渗透率 40.0%），累计播放 393.0万，代表作：I Waited 17 Years for My First L / Secret Billionaire Lover ❤️👑 | H。"
+        "summary": "近7天共上榜 13 部（渗透率 43.3%），累计播放 413.2万，代表作：I Waited 17 Years for My First L / Secret Billionaire Lover ❤️👑 | H。"
       },
       {
         "rank": 3,
@@ -1857,19 +1858,19 @@
         "genre": "悬疑穿越",
         "count": 8,
         "share_pct": 26.7,
-        "total_views": 2475925,
-        "total_views_display": "247.6万",
+        "total_views": 2489374,
+        "total_views_display": "248.9万",
         "drama_ranks": [
           7,
           8,
           9,
-          14,
-          23,
+          13,
+          22,
+          24,
           25,
-          26,
-          29
+          28
         ],
-        "summary": "近7天共上榜 8 部（渗透率 26.7%），累计播放 247.6万，代表作：Secret Billionaire Lover ❤️👑 | H / BASED on a TRUE EVENTS | My Husb。"
+        "summary": "近7天共上榜 8 部（渗透率 26.7%），累计播放 248.9万，代表作：Secret Billionaire Lover ❤️👑 | H / BASED on a TRUE EVENTS | My Husb。"
       }
     ],
     "all_stats_3d": [
@@ -1878,19 +1879,19 @@
         "genre": "豪门",
         "count": 13,
         "share_pct": 43.3,
-        "total_views": 516858,
-        "total_views_display": "51.7万",
+        "total_views": 513460,
+        "total_views_display": "51.3万",
         "drama_ranks": [
           2,
-          7,
+          6,
+          8,
           9,
           10,
-          11,
+          14,
           15,
-          16,
-          17,
-          22,
-          23
+          20,
+          21,
+          22
         ],
         "sample_titles": [
           "EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 | Cap. 2",
@@ -1901,21 +1902,19 @@
       {
         "rank": 2,
         "genre": "总裁",
-        "count": 10,
-        "share_pct": 33.3,
-        "total_views": 390352,
-        "total_views_display": "39.0万",
+        "count": 8,
+        "share_pct": 26.7,
+        "total_views": 356954,
+        "total_views_display": "35.7万",
         "drama_ranks": [
           1,
-          9,
+          8,
+          12,
           13,
-          14,
-          17,
+          18,
+          19,
           20,
-          21,
-          23,
-          26,
-          28
+          24
         ],
         "sample_titles": [
           "Everyone Feared the Cold CEO—But He Fell for a Country Girl and Made Her His Beloved Wife!",
@@ -1925,37 +1924,18 @@
       },
       {
         "rank": 3,
-        "genre": "虐恋",
-        "count": 5,
-        "share_pct": 16.7,
-        "total_views": 339753,
-        "total_views_display": "34.0万",
-        "drama_ranks": [
-          2,
-          4,
-          16,
-          18,
-          21
-        ],
-        "sample_titles": [
-          "EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 | Cap. 2",
-          "[ENG SUB] He Found Her Abandoned as a Baby — He Decided Right Then to Protect Her Forever #minidrama",
-          "🔥 The Cruel Way He Loved Me ❤️ | Full Movie & Complete Drama Episode | English Dubbed | Must Watch!"
-        ]
-      },
-      {
-        "rank": 4,
         "genre": "亲情",
-        "count": 5,
-        "share_pct": 16.7,
-        "total_views": 204717,
-        "total_views_display": "20.5万",
+        "count": 6,
+        "share_pct": 20.0,
+        "total_views": 223246,
+        "total_views_display": "22.3万",
         "drama_ranks": [
-          5,
-          8,
-          18,
-          21,
-          25
+          4,
+          7,
+          16,
+          19,
+          23,
+          29
         ],
         "sample_titles": [
           "[Full movie] MY BOYFRIEND CHEATED ON ME… SO I SEDUCED HIS FATHER! – The Ultimate Revenge",
@@ -1964,36 +1944,36 @@
         ]
       },
       {
-        "rank": 5,
-        "genre": "心动拉扯",
+        "rank": 4,
+        "genre": "虐恋",
         "count": 4,
         "share_pct": 13.3,
-        "total_views": 209582,
-        "total_views_display": "21.0万",
+        "total_views": 231267,
+        "total_views_display": "23.1万",
         "drama_ranks": [
-          3,
-          10,
-          17,
+          2,
+          14,
+          16,
           19
         ],
         "sample_titles": [
-          "Everyone Thought She'd Be Scolded for Being Late—Until Her Professor Husband Kissed Her in Class! 😍",
-          "I Married a Billionaire in My Sister’s Place… But Now He’s Obsessed With Me! 😮💋#WangYiran #cdrama",
-          "Rude Billionaire CEO Hired a Crazy Girl as His Fake Girlfriend… But Fell in Love!"
+          "EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 | Cap. 2",
+          "🔥 The Cruel Way He Loved Me ❤️ | Full Movie & Complete Drama Episode | English Dubbed | Must Watch!",
+          "I'm Dying of Cancer, and He Still Chose My Sister. I Divorced Him. 💔 | DramaBox"
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "genre": "头目",
         "count": 4,
         "share_pct": 13.3,
-        "total_views": 105667,
-        "total_views_display": "10.6万",
+        "total_views": 109072,
+        "total_views_display": "10.9万",
         "drama_ranks": [
-          12,
-          14,
-          20,
-          28
+          11,
+          13,
+          18,
+          24
         ],
         "sample_titles": [
           "You Dare Mess With The Mafia Princess! (ENGSUB) FULL DRAMA",
@@ -2002,16 +1982,35 @@
         ]
       },
       {
+        "rank": 6,
+        "genre": "逆袭",
+        "count": 4,
+        "share_pct": 13.3,
+        "total_views": 90428,
+        "total_views_display": "9.0万",
+        "drama_ranks": [
+          12,
+          15,
+          27,
+          29
+        ],
+        "sample_titles": [
+          "Un Matrimonio por Contrato de 3 Meses… ¡Pero el CEO Quería Tenerla para Siempre! 😮💍｜Drama Chino",
+          "Her Fiancé Humiliated Her, So She Married a Homeless Man… Who Turned Out to Be a Billionaire!",
+          "Si Pemalas yang Menyamar Full Movie | New Short Drama All Episodes REview & Story Explain"
+        ]
+      },
+      {
         "rank": 7,
         "genre": "出轨",
         "count": 3,
         "share_pct": 10.0,
-        "total_views": 231790,
-        "total_views_display": "23.2万",
+        "total_views": 234486,
+        "total_views_display": "23.4万",
         "drama_ranks": [
           3,
-          5,
-          22
+          4,
+          21
         ],
         "sample_titles": [
           "Everyone Thought She'd Be Scolded for Being Late—Until Her Professor Husband Kissed Her in Class! 😍",
@@ -2021,15 +2020,105 @@
       },
       {
         "rank": 8,
+        "genre": "都市",
+        "count": 3,
+        "share_pct": 10.0,
+        "total_views": 228798,
+        "total_views_display": "22.9万",
+        "drama_ranks": [
+          1,
+          7,
+          27
+        ],
+        "sample_titles": [
+          "Everyone Feared the Cold CEO—But He Fell for a Country Girl and Made Her His Beloved Wife!",
+          "My Dream Son Went Viral on a Reality Show—Until His Ruthless Ancient Dad Became a Modern Billionaire",
+          "Si Pemalas yang Menyamar Full Movie | New Short Drama All Episodes REview & Story Explain"
+        ]
+      },
+      {
+        "rank": 9,
+        "genre": "悬疑穿越",
+        "count": 3,
+        "share_pct": 10.0,
+        "total_views": 210296,
+        "total_views_display": "21.0万",
+        "drama_ranks": [
+          2,
+          10,
+          30
+        ],
+        "sample_titles": [
+          "EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 | Cap. 2",
+          "Fingieron ser pobres y se enamoraron sin saber que ambos eran MILLONARIOS | No eres de mi mundo",
+          "💰 Reborn: From Fake Heir to Billionaire Tycoon 👑 | Full Movie 2027 | All 66 Episodes | 4K HD 🔥"
+        ]
+      },
+      {
+        "rank": 10,
+        "genre": "心动拉扯",
+        "count": 3,
+        "share_pct": 10.0,
+        "total_views": 187159,
+        "total_views_display": "18.7万",
+        "drama_ranks": [
+          3,
+          9,
+          17
+        ],
+        "sample_titles": [
+          "Everyone Thought She'd Be Scolded for Being Late—Until Her Professor Husband Kissed Her in Class! 😍",
+          "I Married a Billionaire in My Sister’s Place… But Now He’s Obsessed With Me! 😮💋#WangYiran #cdrama",
+          "She Refused to Be Their Princess, But Her Husband Treated Her Like a Queen"
+        ]
+      },
+      {
+        "rank": 11,
+        "genre": "重生",
+        "count": 3,
+        "share_pct": 10.0,
+        "total_views": 164392,
+        "total_views_display": "16.4万",
+        "drama_ranks": [
+          3,
+          12,
+          30
+        ],
+        "sample_titles": [
+          "Everyone Thought She'd Be Scolded for Being Late—Until Her Professor Husband Kissed Her in Class! 😍",
+          "Un Matrimonio por Contrato de 3 Meses… ¡Pero el CEO Quería Tenerla para Siempre! 😮💍｜Drama Chino",
+          "💰 Reborn: From Fake Heir to Billionaire Tycoon 👑 | Full Movie 2027 | All 66 Episodes | 4K HD 🔥"
+        ]
+      },
+      {
+        "rank": 12,
+        "genre": "重逢复仇",
+        "count": 3,
+        "share_pct": 10.0,
+        "total_views": 128248,
+        "total_views_display": "12.8万",
+        "drama_ranks": [
+          4,
+          21,
+          29
+        ],
+        "sample_titles": [
+          "[Full movie] MY BOYFRIEND CHEATED ON ME… SO I SEDUCED HIS FATHER! – The Ultimate Revenge",
+          "Female Lead Revenge Short Drama，Billionaire Romance & Ultimate Revenge，billionaire romance",
+          "I Only Loved Her After the Funeral#goodshort"
+        ]
+      },
+      {
+        "rank": 13,
         "genre": "古风",
         "count": 3,
         "share_pct": 10.0,
-        "total_views": 108341,
-        "total_views_display": "10.8万",
+        "total_views": 114112,
+        "total_views_display": "11.4万",
         "drama_ranks": [
-          8,
-          12,
-          19
+          7,
+          11,
+          17
         ],
         "sample_titles": [
           "My Dream Son Went Viral on a Reality Show—Until His Ruthless Ancient Dad Became a Modern Billionaire",
@@ -2038,16 +2127,16 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 14,
         "genre": "大女主",
         "count": 3,
         "share_pct": 10.0,
-        "total_views": 59424,
-        "total_views_display": "5.9万",
+        "total_views": 60512,
+        "total_views_display": "6.1万",
         "drama_ranks": [
-          19,
-          20,
-          27
+          17,
+          18,
+          25
         ],
         "sample_titles": [
           "She Refused to Be Their Princess, But Her Husband Treated Her Like a Queen",
@@ -2056,95 +2145,15 @@
         ]
       },
       {
-        "rank": 10,
-        "genre": "都市",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 208006,
-        "total_views_display": "20.8万",
-        "drama_ranks": [
-          1,
-          8
-        ],
-        "sample_titles": [
-          "Everyone Feared the Cold CEO—But He Fell for a Country Girl and Made Her His Beloved Wife!",
-          "My Dream Son Went Viral on a Reality Show—Until His Ruthless Ancient Dad Became a Modern Billionaire"
-        ]
-      },
-      {
-        "rank": 11,
-        "genre": "悬疑穿越",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 196014,
-        "total_views_display": "19.6万",
-        "drama_ranks": [
-          2,
-          11
-        ],
-        "sample_titles": [
-          "EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 | Cap. 2",
-          "Fingieron ser pobres y se enamoraron sin saber que ambos eran MILLONARIOS | No eres de mi mundo"
-        ]
-      },
-      {
-        "rank": 12,
-        "genre": "重生",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 150497,
-        "total_views_display": "15.0万",
-        "drama_ranks": [
-          3,
-          13
-        ],
-        "sample_titles": [
-          "Everyone Thought She'd Be Scolded for Being Late—Until Her Professor Husband Kissed Her in Class! 😍",
-          "Un Matrimonio por Contrato de 3 Meses… ¡Pero el CEO Quería Tenerla para Siempre! 😮💍｜Drama Chino"
-        ]
-      },
-      {
-        "rank": 13,
-        "genre": "重逢复仇",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 115495,
-        "total_views_display": "11.5万",
-        "drama_ranks": [
-          5,
-          22
-        ],
-        "sample_titles": [
-          "[Full movie] MY BOYFRIEND CHEATED ON ME… SO I SEDUCED HIS FATHER! – The Ultimate Revenge",
-          "Female Lead Revenge Short Drama，Billionaire Romance & Ultimate Revenge，billionaire romance"
-        ]
-      },
-      {
-        "rank": 14,
+        "rank": 15,
         "genre": "Alpha",
         "count": 2,
         "share_pct": 6.7,
-        "total_views": 74101,
-        "total_views_display": "7.4万",
+        "total_views": 75039,
+        "total_views_display": "7.5万",
         "drama_ranks": [
-          6,
-          29
-        ],
-        "sample_titles": [
-          "Cold Alpha Forced a Strict Mating Contract on His Fake Bride—Until Her Hidden Power Awakened!",
-          "He Left Me Pregnant, My Only Hope Is the Playboy Alpha - Werewolf Shifter Romance Movie"
-        ]
-      },
-      {
-        "rank": 15,
-        "genre": "阿尔法狼人",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 74101,
-        "total_views_display": "7.4万",
-        "drama_ranks": [
-          6,
-          29
+          5,
+          28
         ],
         "sample_titles": [
           "Cold Alpha Forced a Strict Mating Contract on His Fake Bride—Until Her Hidden Power Awakened!",
@@ -2153,14 +2162,30 @@
       },
       {
         "rank": 16,
+        "genre": "阿尔法狼人",
+        "count": 2,
+        "share_pct": 6.7,
+        "total_views": 75039,
+        "total_views_display": "7.5万",
+        "drama_ranks": [
+          5,
+          28
+        ],
+        "sample_titles": [
+          "Cold Alpha Forced a Strict Mating Contract on His Fake Bride—Until Her Hidden Power Awakened!",
+          "He Left Me Pregnant, My Only Hope Is the Playboy Alpha - Werewolf Shifter Romance Movie"
+        ]
+      },
+      {
+        "rank": 17,
         "genre": "怀孕",
         "count": 2,
         "share_pct": 6.7,
-        "total_views": 73173,
+        "total_views": 73494,
         "total_views_display": "7.3万",
         "drama_ranks": [
-          7,
-          29
+          6,
+          28
         ],
         "sample_titles": [
           "SU PROMETIDO LE IMPEDÍA SER MADRE… Y TERMINÓ EMBARAZADA DE UN MILLONARIO | Drama romántico",
@@ -2168,31 +2193,15 @@
         ]
       },
       {
-        "rank": 17,
-        "genre": "逆袭",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 64819,
-        "total_views_display": "6.5万",
-        "drama_ranks": [
-          13,
-          15
-        ],
-        "sample_titles": [
-          "Un Matrimonio por Contrato de 3 Meses… ¡Pero el CEO Quería Tenerla para Siempre! 😮💍｜Drama Chino",
-          "Her Fiancé Humiliated Her, So She Married a Homeless Man… Who Turned Out to Be a Billionaire!"
-        ]
-      },
-      {
         "rank": 18,
         "genre": "扮猪吃虎",
         "count": 2,
         "share_pct": 6.7,
-        "total_views": 44684,
-        "total_views_display": "4.5万",
+        "total_views": 46342,
+        "total_views_display": "4.6万",
         "drama_ranks": [
           15,
-          28
+          24
         ],
         "sample_titles": [
           "Her Fiancé Humiliated Her, So She Married a Homeless Man… Who Turned Out to Be a Billionaire!",
@@ -2201,30 +2210,14 @@
       },
       {
         "rank": 19,
-        "genre": "年龄差",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 34526,
-        "total_views_display": "3.5万",
-        "drama_ranks": [
-          25,
-          26
-        ],
-        "sample_titles": [
-          "[ENG SUB] Full Movie | She Married a Stranger for Grandpa — He Was the City's Most Powerful Man",
-          "[FULL] Forced to Marry an Older Man,She Married a Billionaire CEO Instead—and Found Unexpected Love!"
-        ]
-      },
-      {
-        "rank": 20,
         "genre": "青春",
         "count": 2,
         "share_pct": 6.7,
-        "total_views": 28730,
-        "total_views_display": "2.9万",
+        "total_views": 31112,
+        "total_views_display": "3.1万",
         "drama_ranks": [
-          24,
-          30
+          22,
+          26
         ],
         "sample_titles": [
           "[ENG SUB] Car accident brings her face‑to‑face with the ex she left five years ago. #minidrama",
@@ -2232,87 +2225,73 @@
         ]
       },
       {
-        "rank": 21,
-        "genre": "萌宝",
-        "count": 1,
-        "share_pct": 3.3,
-        "total_views": 113196,
-        "total_views_display": "11.3万",
-        "drama_ranks": [
-          4
-        ],
-        "sample_titles": [
-          "[ENG SUB] He Found Her Abandoned as a Baby — He Decided Right Then to Protect Her Forever #minidrama"
-        ]
-      },
-      {
-        "rank": 22,
+        "rank": 20,
         "genre": "闪婚",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 62026,
-        "total_views_display": "6.2万",
+        "total_views": 62955,
+        "total_views_display": "6.3万",
         "drama_ranks": [
-          6
+          5
         ],
         "sample_titles": [
           "Cold Alpha Forced a Strict Mating Contract on His Fake Bride—Until Her Hidden Power Awakened!"
         ]
       },
       {
-        "rank": 23,
+        "rank": 21,
         "genre": "一见钟情",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 45308,
-        "total_views_display": "4.5万",
+        "total_views": 45728,
+        "total_views_display": "4.6万",
         "drama_ranks": [
-          10
+          9
         ],
         "sample_titles": [
           "I Married a Billionaire in My Sister’s Place… But Now He’s Obsessed With Me! 😮💋#WangYiran #cdrama"
         ]
       },
       {
-        "rank": 24,
+        "rank": 22,
         "genre": "伦理",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 24071,
-        "total_views_display": "2.4万",
+        "total_views": 24632,
+        "total_views_display": "2.5万",
         "drama_ranks": [
-          18
+          16
         ],
         "sample_titles": [
           "I'm Dying of Cancer, and He Still Chose My Sister. I Divorced Him. 💔 | DramaBox"
         ]
       },
       {
-        "rank": 25,
-        "genre": "职场",
+        "rank": 23,
+        "genre": "年龄差",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 17354,
-        "total_views_display": "1.7万",
+        "total_views": 17500,
+        "total_views_display": "1.8万",
         "drama_ranks": [
-          25
+          23
         ],
         "sample_titles": [
           "[ENG SUB] Full Movie | She Married a Stranger for Grandpa — He Was the City's Most Powerful Man"
         ]
       },
       {
-        "rank": 26,
-        "genre": "禁忌恋",
+        "rank": 24,
+        "genre": "职场",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 17172,
-        "total_views_display": "1.7万",
+        "total_views": 17500,
+        "total_views_display": "1.8万",
         "drama_ranks": [
-          26
+          23
         ],
         "sample_titles": [
-          "[FULL] Forced to Marry an Older Man,She Married a Billionaire CEO Instead—and Found Unexpected Love!"
+          "[ENG SUB] Full Movie | She Married a Stranger for Grandpa — He Was the City's Most Powerful Man"
         ]
       }
     ],
@@ -2322,19 +2301,19 @@
         "genre": "总裁",
         "count": 14,
         "share_pct": 46.7,
-        "total_views": 5217269,
-        "total_views_display": "521.7万",
+        "total_views": 5234634,
+        "total_views_display": "523.5万",
         "drama_ranks": [
           2,
           3,
           10,
+          13,
           14,
           15,
-          16,
+          18,
           19,
-          20,
-          22,
-          23
+          21,
+          22
         ],
         "sample_titles": [
           "Cold CEO Swore He'd Never Love His Arranged Wife—But Now He's Addicted to Hugging and Kissing Her!",
@@ -2345,21 +2324,21 @@
       {
         "rank": 2,
         "genre": "豪门",
-        "count": 12,
-        "share_pct": 40.0,
-        "total_views": 3929647,
-        "total_views_display": "393.0万",
+        "count": 13,
+        "share_pct": 43.3,
+        "total_views": 4131846,
+        "total_views_display": "413.2万",
         "drama_ranks": [
           6,
           7,
           9,
           11,
+          13,
           14,
           15,
           16,
           17,
-          18,
-          21
+          20
         ],
         "sample_titles": [
           "I Waited 17 Years for My First Love, but Never Knew He Was a Billionaire!#shortdrama",
@@ -2372,17 +2351,17 @@
         "genre": "悬疑穿越",
         "count": 8,
         "share_pct": 26.7,
-        "total_views": 2475925,
-        "total_views_display": "247.6万",
+        "total_views": 2489374,
+        "total_views_display": "248.9万",
         "drama_ranks": [
           7,
           8,
           9,
-          14,
-          23,
+          13,
+          22,
+          24,
           25,
-          26,
-          29
+          28
         ],
         "sample_titles": [
           "Secret Billionaire Lover ❤️👑 | Her Hidden Billionaire Love Story | Full Movie HD",
@@ -2392,40 +2371,19 @@
       },
       {
         "rank": 4,
-        "genre": "逆袭",
+        "genre": "亲情",
         "count": 7,
         "share_pct": 23.3,
-        "total_views": 4143008,
-        "total_views_display": "414.3万",
-        "drama_ranks": [
-          1,
-          3,
-          6,
-          12,
-          13,
-          26,
-          29
-        ],
-        "sample_titles": [
-          "His Mom Kicked Him Out. Years Later, He Bought His Stepmom a House | Full Movie",
-          "💓El CEO Frío Aceptó Casarse con Ella por 3 Meses, ¡Pero Terminó Perdidamente Enamorado!💕",
-          "I Waited 17 Years for My First Love, but Never Knew He Was a Billionaire!#shortdrama"
-        ]
-      },
-      {
-        "rank": 5,
-        "genre": "亲情",
-        "count": 6,
-        "share_pct": 20.0,
-        "total_views": 3890645,
-        "total_views_display": "389.1万",
+        "total_views": 4117525,
+        "total_views_display": "411.8万",
         "drama_ranks": [
           1,
           4,
           5,
           10,
           11,
-          18
+          17,
+          30
         ],
         "sample_titles": [
           "His Mom Kicked Him Out. Years Later, He Bought His Stepmom a House | Full Movie",
@@ -2434,17 +2392,38 @@
         ]
       },
       {
+        "rank": 5,
+        "genre": "逆袭",
+        "count": 6,
+        "share_pct": 20.0,
+        "total_views": 3850322,
+        "total_views_display": "385.0万",
+        "drama_ranks": [
+          1,
+          3,
+          6,
+          12,
+          25,
+          28
+        ],
+        "sample_titles": [
+          "His Mom Kicked Him Out. Years Later, He Bought His Stepmom a House | Full Movie",
+          "💓El CEO Frío Aceptó Casarse con Ella por 3 Meses, ¡Pero Terminó Perdidamente Enamorado!💕",
+          "I Waited 17 Years for My First Love, but Never Knew He Was a Billionaire!#shortdrama"
+        ]
+      },
+      {
         "rank": 6,
         "genre": "出轨",
         "count": 4,
         "share_pct": 13.3,
-        "total_views": 1284041,
-        "total_views_display": "128.4万",
+        "total_views": 1287947,
+        "total_views_display": "128.8万",
         "drama_ranks": [
           7,
           8,
-          25,
-          28
+          24,
+          27
         ],
         "sample_titles": [
           "Secret Billionaire Lover ❤️👑 | Her Hidden Billionaire Love Story | Full Movie HD",
@@ -2457,13 +2436,13 @@
         "genre": "商战",
         "count": 4,
         "share_pct": 13.3,
-        "total_views": 1228388,
-        "total_views_display": "122.8万",
+        "total_views": 1234396,
+        "total_views_display": "123.4万",
         "drama_ranks": [
           10,
+          16,
           17,
-          18,
-          21
+          20
         ],
         "sample_titles": [
           "The father mistreated his daughter, never knowing the godmother could hear her thoughts!",
@@ -2473,15 +2452,33 @@
       },
       {
         "rank": 8,
+        "genre": "闪婚",
+        "count": 3,
+        "share_pct": 10.0,
+        "total_views": 1494713,
+        "total_views_display": "149.5万",
+        "drama_ranks": [
+          2,
+          18,
+          30
+        ],
+        "sample_titles": [
+          "Cold CEO Swore He'd Never Love His Arranged Wife—But Now He's Addicted to Hugging and Kissing Her!",
+          "The Cold CEO Never Smiled—Until Watching His Arranged Wife Eat Made Him Laugh! 😍❤️",
+          "She Never Expected Her Ordinary Life to Turn Into a Billionaire Love Story##short drama ##love#like"
+        ]
+      },
+      {
+        "rank": 9,
         "genre": "虐恋",
         "count": 3,
         "share_pct": 10.0,
-        "total_views": 1090806,
-        "total_views_display": "109.1万",
+        "total_views": 1093933,
+        "total_views_display": "109.4万",
         "drama_ranks": [
           5,
           8,
-          28
+          27
         ],
         "sample_titles": [
           "I'm Dying of Cancer, and He Still Chose My Sister. I Divorced Him. 💔 | DramaBox",
@@ -2490,16 +2487,16 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 10,
         "genre": "怀孕",
         "count": 3,
         "share_pct": 10.0,
-        "total_views": 677553,
+        "total_views": 678432,
         "total_views_display": "67.8万",
         "drama_ranks": [
-          22,
-          27,
-          30
+          21,
+          26,
+          29
         ],
         "sample_titles": [
           "🌙Lo amó 8 años; embarazada descubrió que la engañaba. ¡Se fue y el CEO abrazó a su hija arrepentido!",
@@ -2508,12 +2505,12 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 11,
         "genre": "重逢复仇",
         "count": 2,
         "share_pct": 6.7,
-        "total_views": 2609896,
-        "total_views_display": "261.0万",
+        "total_views": 2639427,
+        "total_views_display": "263.9万",
         "drama_ranks": [
           1,
           3
@@ -2524,31 +2521,15 @@
         ]
       },
       {
-        "rank": 11,
-        "genre": "闪婚",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 1307196,
-        "total_views_display": "130.7万",
-        "drama_ranks": [
-          2,
-          19
-        ],
-        "sample_titles": [
-          "Cold CEO Swore He'd Never Love His Arranged Wife—But Now He's Addicted to Hugging and Kissing Her!",
-          "The Cold CEO Never Smiled—Until Watching His Arranged Wife Eat Made Him Laugh! 😍❤️"
-        ]
-      },
-      {
         "rank": 12,
         "genre": "扮猪吃虎",
         "count": 2,
         "share_pct": 6.7,
-        "total_views": 662518,
-        "total_views_display": "66.3万",
+        "total_views": 669116,
+        "total_views_display": "66.9万",
         "drama_ranks": [
           9,
-          23
+          22
         ],
         "sample_titles": [
           "She Faked Being a BILLIONAIRE'S DAUGHTER to Rule the School, But Her Secret Was EXPOSED! 😱 |Full Mov",
@@ -2557,30 +2538,14 @@
       },
       {
         "rank": 13,
-        "genre": "都市",
-        "count": 2,
-        "share_pct": 6.7,
-        "total_views": 658503,
-        "total_views_display": "65.9万",
-        "drama_ranks": [
-          12,
-          13
-        ],
-        "sample_titles": [
-          "Rogue Hero: Drunk by Day, Savior by Night📺His Brother Took His Girl and Never Saw the Mask",
-          "Bilyunaryong may Amnesia Nainlove sa Dalagang Mangingisdang Naglitas sa Kanya?! Full Movie"
-        ]
-      },
-      {
-        "rank": 14,
         "genre": "马甲",
         "count": 2,
         "share_pct": 6.7,
-        "total_views": 534996,
-        "total_views_display": "53.5万",
+        "total_views": 536096,
+        "total_views_display": "53.6万",
         "drama_ranks": [
-          17,
-          25
+          16,
+          24
         ],
         "sample_titles": [
           "THE ROAD TO HER HEART | He Hid His Billionaire Identity | Full American Romance Movie 2026",
@@ -2588,12 +2553,12 @@
         ]
       },
       {
-        "rank": 15,
+        "rank": 14,
         "genre": "心动拉扯",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 1015007,
-        "total_views_display": "101.5万",
+        "total_views": 1017771,
+        "total_views_display": "101.8万",
         "drama_ranks": [
           2
         ],
@@ -2602,12 +2567,26 @@
         ]
       },
       {
-        "rank": 16,
+        "rank": 15,
         "genre": "大女主",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 767861,
-        "total_views_display": "76.8万",
+        "total_views": 775975,
+        "total_views_display": "77.6万",
+        "drama_ranks": [
+          4
+        ],
+        "sample_titles": [
+          "[FULL] She Stole My Beauty—So I Let Her Keep Stealing… From a Monkey!"
+        ]
+      },
+      {
+        "rank": 16,
+        "genre": "将军",
+        "count": 1,
+        "share_pct": 3.3,
+        "total_views": 775975,
+        "total_views_display": "77.6万",
         "drama_ranks": [
           4
         ],
@@ -2617,25 +2596,11 @@
       },
       {
         "rank": 17,
-        "genre": "将军",
-        "count": 1,
-        "share_pct": 3.3,
-        "total_views": 767861,
-        "total_views_display": "76.8万",
-        "drama_ranks": [
-          4
-        ],
-        "sample_titles": [
-          "[FULL] She Stole My Beauty—So I Let Her Keep Stealing… From a Monkey!"
-        ]
-      },
-      {
-        "rank": 18,
         "genre": "伦理",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 490606,
-        "total_views_display": "49.1万",
+        "total_views": 491990,
+        "total_views_display": "49.2万",
         "drama_ranks": [
           5
         ],
@@ -2644,12 +2609,12 @@
         ]
       },
       {
-        "rank": 19,
+        "rank": 18,
         "genre": "娱乐圈",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 344150,
-        "total_views_display": "34.4万",
+        "total_views": 345643,
+        "total_views_display": "34.6万",
         "drama_ranks": [
           11
         ],
@@ -2658,14 +2623,28 @@
         ]
       },
       {
+        "rank": 19,
+        "genre": "都市",
+        "count": 1,
+        "share_pct": 3.3,
+        "total_views": 333348,
+        "total_views_display": "33.3万",
+        "drama_ranks": [
+          12
+        ],
+        "sample_titles": [
+          "Rogue Hero: Drunk by Day, Savior by Night📺His Brother Took His Girl and Never Saw the Mask"
+        ]
+      },
+      {
         "rank": 20,
         "genre": "头目",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 274838,
-        "total_views_display": "27.5万",
+        "total_views": 276251,
+        "total_views_display": "27.6万",
         "drama_ranks": [
-          20
+          19
         ],
         "sample_titles": [
           "🍼💋She Saved a Dying Mafia Boss… Then Discovered She Was Carrying His Baby! 😱❤️"
@@ -2676,10 +2655,10 @@
         "genre": "萌宝",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 274838,
-        "total_views_display": "27.5万",
+        "total_views": 276251,
+        "total_views_display": "27.6万",
         "drama_ranks": [
-          20
+          19
         ],
         "sample_titles": [
           "🍼💋She Saved a Dying Mafia Boss… Then Discovered She Was Carrying His Baby! 😱❤️"
@@ -2690,10 +2669,10 @@
         "genre": "一见钟情",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 274325,
-        "total_views_display": "27.4万",
+        "total_views": 275310,
+        "total_views_display": "27.5万",
         "drama_ranks": [
-          21
+          20
         ],
         "sample_titles": [
           "Her Fiancé Ditched Her 17 Times—Now She's Dating His Billionaire Archrival!"
@@ -2704,10 +2683,10 @@
         "genre": "破镜重圆",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 273057,
+        "total_views": 273271,
         "total_views_display": "27.3万",
         "drama_ranks": [
-          22
+          21
         ],
         "sample_titles": [
           "🌙Lo amó 8 años; embarazada descubrió que la engañaba. ¡Se fue y el CEO abrazó a su hija arrepentido!"
@@ -2718,10 +2697,10 @@
         "genre": "玄幻",
         "count": 1,
         "share_pct": 3.3,
-        "total_views": 201709,
+        "total_views": 202149,
         "total_views_display": "20.2万",
         "drama_ranks": [
-          28
+          27
         ],
         "sample_titles": [
           "Left to Die on a Sinking Boat for My Adopted Sister's Prank, I Divorced Him & Took Back Everything"
@@ -2735,67 +2714,1139 @@
     "top3_3d_names": [
       "豪门",
       "总裁",
-      "虐恋"
+      "亲情"
     ],
     "top3_7d_names": [
       "总裁",
       "豪门",
       "悬疑穿越"
     ],
-    "verdict": "不是同一批爆火题材！近7天前三为「总裁 / 豪门 / 悬疑穿越」，近3天前三洗牌为「豪门 / 总裁 / 虐恋」。后起之秀为「虐恋」，挤下了7天主榜中的「悬疑穿越」。建议重点抢抓新晋黑马题材窗口！",
+    "verdict": "不是同一批爆火题材！近7天前三为「总裁 / 豪门 / 悬疑穿越」，近3天前三洗牌为「豪门 / 总裁 / 亲情」。后起之秀为「亲情」，挤下了7天主榜中的「悬疑穿越」。建议重点抢抓新晋黑马题材窗口！",
     "rising_stars": [
       {
-        "genre": "虐恋",
+        "genre": "亲情",
         "tier": "新晋前三黑马",
         "rank_3d": 3,
-        "rank_7d": 8,
-        "rank_jump": 5,
-        "share_3d": 16.7,
-        "share_7d": 10.0,
-        "delta_share_pct": 6.7,
-        "count_3d": 5,
-        "count_7d": 3,
-        "reason": "近3天强势闯入 Top 3（占 16.7%），相比7天榜第 8 名飙升 5 位！"
+        "rank_7d": 4,
+        "rank_jump": 1,
+        "share_3d": 20.0,
+        "share_7d": 23.3,
+        "delta_share_pct": -3.3,
+        "count_3d": 6,
+        "count_7d": 7,
+        "reason": "近3天强势闯入 Top 3（占 20.0%），相比7天榜第 4 名飙升 1 位！"
       },
       {
         "genre": "头目",
         "tier": "增速飙升题材",
-        "rank_3d": 6,
+        "rank_3d": 5,
         "rank_7d": 20,
-        "rank_jump": 14,
+        "rank_jump": 15,
         "share_3d": 13.3,
         "share_7d": 3.3,
         "delta_share_pct": 10.0,
         "count_3d": 4,
         "count_7d": 1,
-        "reason": "近3天占比 13.3%（较7天提升 +10.0%），排名由第 20 跃升至第 6。"
+        "reason": "近3天占比 13.3%（较7天提升 +10.0%），排名由第 20 跃升至第 5。"
       },
       {
-        "genre": "心动拉扯",
+        "genre": "都市",
         "tier": "增速飙升题材",
-        "rank_3d": 5,
-        "rank_7d": 15,
-        "rank_jump": 10,
-        "share_3d": 13.3,
+        "rank_3d": 8,
+        "rank_7d": 19,
+        "rank_jump": 11,
+        "share_3d": 10.0,
         "share_7d": 3.3,
-        "delta_share_pct": 10.0,
-        "count_3d": 4,
+        "delta_share_pct": 6.7,
+        "count_3d": 3,
         "count_7d": 1,
-        "reason": "近3天占比 13.3%（较7天提升 +10.0%），排名由第 15 跃升至第 5。"
+        "reason": "近3天占比 10.0%（较7天提升 +6.7%），排名由第 19 跃升至第 8。"
       }
     ],
     "cooling_genres": [
       {
         "genre": "悬疑穿越",
         "rank_7d": 3,
-        "rank_3d": 11,
+        "rank_3d": 9,
         "share_7d": 26.7,
-        "share_3d": 6.7
+        "share_3d": 10.0
+      }
+    ]
+  },
+  "dark_horse_matches": {
+    "basis": "按「每小时播放增速 × 后起之秀题材加权」自动锁定 YouTube 英语/西语 Top 5 黑马剧，提取双语剧情母题指纹（Plot DNA）并实时反查最相似的红果短剧 + 抖音爆剧（已完全移除河马剧场）",
+    "gnews_hot_count": 0,
+    "items": [
+      {
+        "dark_horse_rank": 1,
+        "video_id": "oSgajrVCx8k",
+        "title": "Everyone Feared the Cold CEO—But He Fell for a Country Girl and Made Her His Beloved Wife!",
+        "url": "https://www.youtube.com/watch?v=oSgajrVCx8k",
+        "language": "EN",
+        "views_display": "16.4万",
+        "hours_ago": 34.7,
+        "views_per_hour_display": "6,365/h",
+        "genres": [
+          "总裁",
+          "都市"
+        ],
+        "plot_dna_tropes": [
+          "冷面霸总破防"
+        ],
+        "live_hits_found": 11,
+        "matched_dramas": [
+          {
+            "title": "一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=UVqdRaOa0L4",
+            "views": 1478934,
+            "heat_score": 99,
+            "heat_label": "实时热播 147.9万（3 weeks ago）",
+            "genres": [
+              "总裁",
+              "都市"
+            ],
+            "tropes": [
+              "冷面霸总破防"
+            ],
+            "plot_hook": "【王凱沐❤️最新】一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫柔純情！一見鐘情後追著寵！本以爲只是他一時興起，誰知他高調示愛、把我困在懷裡狂親，別的男人多看一",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「冷面霸总破防」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "冷面霸总破防"
+            ],
+            "shared_genres": [
+              "总裁",
+              "都市"
+            ]
+          },
+          {
+            "title": "沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=8w-mtawmovI",
+            "views": 1179486,
+            "heat_score": 98,
+            "heat_label": "实时热播 117.9万（9 days ago）",
+            "genres": [
+              "总裁",
+              "都市"
+            ],
+            "tropes": [
+              "冷面霸总破防"
+            ],
+            "plot_hook": "沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜夜嬌寵，捧在心尖呵護生怕她碎了！外人說她配不上早有白月光的他，誰知男人卻霸氣護妻狠狠打了惡人的臉，把她寵成唯一愛妻",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「冷面霸总破防」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "冷面霸总破防"
+            ],
+            "shared_genres": [
+              "总裁",
+              "都市"
+            ]
+          },
+          {
+            "title": "她为丈夫付出五年，却发现他早有私生子！她果断离婚，转身嫁",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=0oM69aImCRc",
+            "views": 610916,
+            "heat_score": 87,
+            "heat_label": "实时热播 61.1万（2 weeks ago）",
+            "genres": [
+              "总裁",
+              "都市"
+            ],
+            "tropes": [
+              "冷面霸总破防"
+            ],
+            "plot_hook": "她为丈夫付出五年，却发现他早有私生子！她果断离婚，转身嫁给带着双胞胎萌宝的冷面大佬，本以为只是契约婚姻，谁知父女三人把她宠上天，冷面总裁也彻底动了真心，前夫彻底悔疯了！#",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '她为丈夫付出五年，却发现他早有私生子！她果断离婚，转身嫁'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「冷面霸总破防」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "冷面霸总破防"
+            ],
+            "shared_genres": [
+              "总裁",
+              "都市"
+            ]
+          },
+          {
+            "title": "[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過",
+            "platform": "抖音",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=nT4tf5iBBBM",
+            "views": 176099,
+            "heat_score": 78,
+            "heat_label": "实时热播 17.6万（3 weeks ago）",
+            "genres": [
+              "总裁",
+              "都市"
+            ],
+            "tropes": [
+              "冷面霸总破防"
+            ],
+            "plot_hook": "[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過日子，誰知老婆太耀眼，讓他越寵越上癮！#短劇 #甜寵 #都市 #霸道總裁",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「冷面霸总破防」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "冷面霸总破防"
+            ],
+            "shared_genres": [
+              "总裁",
+              "都市"
+            ]
+          },
+          {
+            "title": "裴总每天都想父凭子贵",
+            "platform": "抖音",
+            "genres": [
+              "萌宝",
+              "总裁",
+              "怀孕"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "冷面霸总破防"
+            ],
+            "heat_score": 94,
+            "heat_label": "抖音破10亿现象级孕期甜宠",
+            "plot_hook": "独立飒爽女强人意外怀上龙凤胎，高冷顶豪总裁天天变着法求名分。",
+            "us_adaptation": {
+              "us_title_idea": "The CEO Begs His Pregnant Ex for a Ring（顶豪总裁每天跪求孕妻复婚）",
+              "identity_setting_swap": "洛杉矶女高管意外怀上商业死对头双胞胎，冷面总裁化身全职护胎暖男。",
+              "opening_hook_15s": "她把孕检单锁进抽屉想瞒天过海，总裁却抱着两大箱婴儿鞋敲开办公室。",
+              "horizontal_pacing_note": "双强轻喜+反差黏人总裁，完播率极其出色。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 82,
+            "shared_tropes": [
+              "冷面霸总破防"
+            ],
+            "shared_genres": [
+              "总裁"
+            ]
+          },
+          {
+            "title": "闪婚后被大佬宠上天",
+            "platform": "抖音",
+            "genres": [
+              "闪婚",
+              "总裁",
+              "心动拉扯"
+            ],
+            "tropes": [
+              "契约闪婚/替嫁",
+              "冷面霸总破防"
+            ],
+            "heat_score": 88,
+            "heat_label": "抖音甜宠高频常青爆款",
+            "plot_hook": "普通女主与伪装低调的顶级大佬闪婚，婚后层层惊喜宠爱拉满。",
+            "us_adaptation": {
+              "us_title_idea": "My Quiet Husband Is a Secret Tycoon（我的安静闪婚老公竟是隐形巨富）",
+              "identity_setting_swap": "西雅图图书管理员与看似普通工程师闪婚，危机时刻男主亮出顶级财团权势。",
+              "opening_hook_15s": "她在雨夜街角递给陌生西装男一把伞，三天后竟拿着结婚证站在庄园前。",
+              "horizontal_pacing_note": "温馨高甜节奏适合长片陪伴观看。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 81,
+            "shared_tropes": [
+              "冷面霸总破防"
+            ],
+            "shared_genres": [
+              "总裁"
+            ]
+          }
+        ]
+      },
+      {
+        "dark_horse_rank": 2,
+        "video_id": "u6KHARIQ9n0",
+        "title": "My Dream Son Went Viral on a Reality Show—Until His Ruthless Ancient Dad Became a Modern Billionaire",
+        "url": "https://www.youtube.com/watch?v=u6KHARIQ9n0",
+        "language": "EN",
+        "views_display": "5.2万",
+        "hours_ago": 12.4,
+        "views_per_hour_display": "5,673/h",
+        "genres": [
+          "都市",
+          "亲情",
+          "古风"
+        ],
+        "plot_dna_tropes": [
+          "萌宝/弃婴/带球跑",
+          "黑帮教父/禁忌恋"
+        ],
+        "live_hits_found": 6,
+        "matched_dramas": [
+          {
+            "title": "她为丈夫付出五年，却发现他早有私生子！她果断离婚，转身嫁",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=0oM69aImCRc",
+            "views": 610916,
+            "heat_score": 87,
+            "heat_label": "实时热播 61.1万（2 weeks ago）",
+            "genres": [
+              "都市",
+              "亲情",
+              "古风"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "黑帮教父/禁忌恋"
+            ],
+            "plot_hook": "她为丈夫付出五年，却发现他早有私生子！她果断离婚，转身嫁给带着双胞胎萌宝的冷面大佬，本以为只是契约婚姻，谁知父女三人把她宠上天，冷面总裁也彻底动了真心，前夫彻底悔疯了！#",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '她为丈夫付出五年，却发现他早有私生子！她果断离婚，转身嫁'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「萌宝/弃婴/带球跑 / 黑帮教父/禁忌恋」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "萌宝/弃婴/带球跑",
+              "黑帮教父/禁忌恋"
+            ],
+            "shared_genres": [
+              "都市",
+              "亲情",
+              "古风"
+            ]
+          },
+          {
+            "title": "5歲男孩撞壞的勞斯萊斯竟然是親生父親的，霸總契約閃婚有三",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=VJ7iSli_LRk",
+            "views": 421373,
+            "heat_score": 83,
+            "heat_label": "实时热播 42.1万（1 month ago）",
+            "genres": [
+              "都市",
+              "亲情",
+              "古风"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "黑帮教父/禁忌恋"
+            ],
+            "plot_hook": "【全集】5歲男孩撞壞的勞斯萊斯竟然是親生父親的，霸總契約閃婚有三胞胎的嬌妻，婚後才知道他們是自己的親生骨肉！ #cdrama #短劇 #總裁 #萌寶 #愛情",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '5歲男孩撞壞的勞斯萊斯竟然是親生父親的，霸總契約閃婚有三'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「萌宝/弃婴/带球跑 / 黑帮教父/禁忌恋」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "萌宝/弃婴/带球跑",
+              "黑帮教父/禁忌恋"
+            ],
+            "shared_genres": [
+              "都市",
+              "亲情",
+              "古风"
+            ]
+          },
+          {
+            "title": "💗商界大佬意外失憶，被軟萌小孤女從路邊撿回去當爸爸！誰知",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=BP_Dx9n_Qq4",
+            "views": 275281,
+            "heat_score": 80,
+            "heat_label": "实时热播 27.5万（1 month ago）",
+            "genres": [
+              "都市",
+              "亲情",
+              "古风"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "黑帮教父/禁忌恋"
+            ],
+            "plot_hook": "💗商界大佬意外失憶，被軟萌小孤女從路邊撿回去當爸爸！誰知恢復記憶後才發現自己她竟是自己的親生女兒，大叔重拾商界大佬身份，小奶團也從孤苦無依的小孤女變成了豪門千金！",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '💗商界大佬意外失憶，被軟萌小孤女從路邊撿回去當爸爸！誰知'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「萌宝/弃婴/带球跑 / 黑帮教父/禁忌恋」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "萌宝/弃婴/带球跑",
+              "黑帮教父/禁忌恋"
+            ],
+            "shared_genres": [
+              "都市",
+              "亲情",
+              "古风"
+            ]
+          },
+          {
+            "title": "女儿在楼道里啃馒头，我不忍了",
+            "platform": "抖音",
+            "genres": [
+              "亲情",
+              "萌宝",
+              "逆袭"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "恶毒继母/婆家打脸"
+            ],
+            "heat_score": 95,
+            "heat_label": "抖音亲情虐心爆款（热度5.6亿+）",
+            "plot_hook": "出差归来的家长惊见年幼女儿被恶毒亲属关在门外啃冷馒头，瞬间雷霆反击。",
+            "us_adaptation": {
+              "us_title_idea": "Found My Daughter Eating Bread in the Cold Hallway（看见女儿冷楼道啃面包我不忍了）",
+              "identity_setting_swap": "芝加哥公寓楼道：刚归国的母亲见女儿被继母锁门外，门内正开生日派对。",
+              "opening_hook_15s": "穿薄衫的小女孩抱冷面包发抖，一墙之隔却传来笑声与生日歌。",
+              "horizontal_pacing_note": "严守零直接暴力虐童红线，用冷暖门内外对比引爆愤怒。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "萌宝/弃婴/带球跑"
+            ],
+            "shared_genres": [
+              "亲情"
+            ]
+          },
+          {
+            "title": "贺总，你家萌宝五行缺钱",
+            "platform": "抖音",
+            "genres": [
+              "萌宝",
+              "豪门",
+              "都市"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 92,
+            "heat_label": "WETRUE/抖音端原生多次TOP1",
+            "plot_hook": "小财迷萌宝靠搞钱天赋牵线父母，笑料与甜宠双倍炸裂。",
+            "us_adaptation": {
+              "us_title_idea": "My Tiny Daughter Charges the Billionaire Rent（小财迷女儿向亿万老爸收房租）",
+              "identity_setting_swap": "六岁萌娃拿着小算盘，向突然找上门的富豪亲爸按分钟收见面费。",
+              "opening_hook_15s": "高冷CEO蹲下想抱女儿，她掏出玩具POS机：“抱一下五百刀，聊天另算。”",
+              "horizontal_pacing_note": "全家欢喜剧节奏，切片传播力极佳。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "萌宝/弃婴/带球跑"
+            ],
+            "shared_genres": [
+              "都市"
+            ]
+          },
+          {
+            "title": "纠正错位的命运",
+            "platform": "抖音",
+            "genres": [
+              "亲情",
+              "重生",
+              "重逢复仇"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "萌宝/弃婴/带球跑"
+            ],
+            "heat_score": 88,
+            "heat_label": "抖音热播大女主亲子重生",
+            "plot_hook": "发现婴儿被调包错付半生心血后重生，提前守住亲生骨肉并让真凶自食恶果。",
+            "us_adaptation": {
+              "us_title_idea": "Reborn to Stop the Switched-at-Birth Lie（重生回产房阻止亲生骨肉掉包）",
+              "identity_setting_swap": "波士顿私立妇产医院：重生醒来当场拦住假护士保住亲生女儿。",
+              "opening_hook_15s": "警报声骤响，刚生产的母亲拔掉输液针冲出病房拽住推车。",
+              "horizontal_pacing_note": "产房争分夺秒极度抓人，前15秒强情绪锁死。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "萌宝/弃婴/带球跑"
+            ],
+            "shared_genres": [
+              "亲情"
+            ]
+          }
+        ]
+      },
+      {
+        "dark_horse_rank": 3,
+        "video_id": "N7u4ENuDoHo",
+        "title": "EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 | Cap. 2",
+        "url": "https://www.youtube.com/watch?v=N7u4ENuDoHo",
+        "language": "ES",
+        "views_display": "15.4万",
+        "hours_ago": 43.2,
+        "views_per_hour_display": "3,554/h",
+        "genres": [
+          "悬疑穿越",
+          "豪门",
+          "虐恋"
+        ],
+        "plot_dna_tropes": [
+          "隐形首富/装穷掉马",
+          "绝症/虐心追悔",
+          "重生/二世改命"
+        ],
+        "live_hits_found": 0,
+        "matched_dramas": [
+          {
+            "title": "虐恋情深后她转身嫁了首富",
+            "platform": "抖音",
+            "genres": [
+              "虐恋",
+              "出轨",
+              "豪门"
+            ],
+            "tropes": [
+              "绝症/虐心追悔",
+              "出轨背叛反杀"
+            ],
+            "heat_score": 88,
+            "heat_label": "抖音高热虐转爽逆袭剧",
+            "plot_hook": "多年深情换来背叛冷落，女主彻底死心转身嫁给更懂珍惜的首富。",
+            "us_adaptation": {
+              "us_title_idea": "He Broke My Heart, So I Married His Boss（他伤透我的心我转身嫁了他老板）",
+              "identity_setting_swap": "渣前任公司年会，女主挽着董事长惊艳登场，前任当场傻眼。",
+              "opening_hook_15s": "前任陪白月光领奖忽略她高烧昏厥，次日她以董事长夫人身份坐上主桌。",
+              "horizontal_pacing_note": "严守不洗白复合铁律，后半程全员爽翻。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 53,
+            "shared_tropes": [
+              "绝症/虐心追悔"
+            ],
+            "shared_genres": [
+              "豪门",
+              "虐恋"
+            ]
+          },
+          {
+            "title": "一品布衣",
+            "platform": "红果短剧",
+            "genres": [
+              "逆袭",
+              "古风",
+              "重生"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 93,
+            "heat_label": "红果男频长篇高热爆款",
+            "plot_hook": "现代工程师魂穿古代寒门布衣，从底层挣扎崛起护家人、破权谋、登顶巅峰。",
+            "us_adaptation": {
+              "us_title_idea": "An Engineer Reborn in a Broken Kingdom（现代工程师穿越废土王国逆袭）",
+              "identity_setting_swap": "欧美中世纪领主城堡背景，落魄工匠靠现代工程与商业头脑从贫民逆袭成公爵。",
+              "opening_hook_15s": "城门税吏当众踢翻他的破木车，下一秒他掏出简易水车图纸震住微服巡查的公主。",
+              "horizontal_pacing_note": "爽感阶梯递进，欧美古装/奇幻男频受众通吃。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "隐形首富/装穷掉马",
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "悬疑穿越"
+            ]
+          },
+          {
+            "title": "十八岁太奶奶驾到，重整家族荣耀5",
+            "platform": "红果短剧",
+            "genres": [
+              "豪门",
+              "重生",
+              "大女主"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "恶毒继母/婆家打脸"
+            ],
+            "heat_score": 97,
+            "heat_label": "首日热度1.2亿（红果登顶）",
+            "plot_hook": "百岁家族奠基人魂穿18岁少女，以绝对辈分与顶级商业手腕整顿不肖子孙、手撕势利亲戚。",
+            "us_adaptation": {
+              "us_title_idea": "Grandma Reborn as a Teen Heiress（首富奶奶重生十八岁整顿家族）",
+              "identity_setting_swap": "1950年代华尔街女亨魂穿叛逆女大学生，用老派狠辣商业铁律拯救家族银行。",
+              "opening_hook_15s": "18岁少女一脚踹开董事会大门，精准叫出白发董事长童年乳名与保险箱暗码。",
+              "horizontal_pacing_note": "横屏构图打造长桌一人镇全场喜剧爽感，前15分钟完成首波清算。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "豪门"
+            ]
+          },
+          {
+            "title": "深情诱引",
+            "platform": "红果短剧",
+            "genres": [
+              "虐恋",
+              "破镜重圆",
+              "总裁"
+            ],
+            "tropes": [
+              "绝症/虐心追悔",
+              "破镜重圆/多年重逢"
+            ],
+            "heat_score": 94,
+            "heat_label": "红果热播高张力婚恋虐恋",
+            "plot_hook": "冷战离婚之际女主遭遇意外重创，男主幡然醒悟开始疯狂追妻火葬场与双向救赎。",
+            "us_adaptation": {
+              "us_title_idea": "Too Late to Keep the Surgeon's Wife（离婚签字夜冷面医生彻底失控）",
+              "identity_setting_swap": "波士顿顶级医院眼科医生男主 × 设计师妻子，严控零家暴，以误会与冷落引爆追悔。",
+              "opening_hook_15s": "她把离婚协议和钥匙轻轻放在诊室桌面，转身晕倒在急诊走廊，监护仪骤响。",
+              "horizontal_pacing_note": "冷青医院走廊对比温暖旧日闪回，强化情感张力。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "绝症/虐心追悔"
+            ],
+            "shared_genres": [
+              "虐恋"
+            ]
+          },
+          {
+            "title": "五十岁隐藏身份，我遇见真爱",
+            "platform": "抖音",
+            "genres": [
+              "年龄差",
+              "马甲",
+              "豪门"
+            ],
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "恶毒继母/婆家打脸"
+            ],
+            "heat_score": 96,
+            "heat_label": "抖音银发甜宠黑马（热度8.5亿+）",
+            "plot_hook": "五十岁隐形首富装作蓝领相亲，遇到善良同龄女子，反杀势利儿女收获真爱。",
+            "us_adaptation": {
+              "us_title_idea": "Undercover Billionaire Dad Finds Real Love at 55（五十五岁首富装穷相亲遇真爱）",
+              "identity_setting_swap": "亚利桑那咖啡馆：装成修车工的科技富豪遇见真诚女烘焙师，打脸势利亲属。",
+              "opening_hook_15s": "亲戚笑他开二手卡车，善良店主默默撕掉账单：“我觉得你很踏实。”",
+              "horizontal_pacing_note": "银发情感在YouTube欧美中老年受众转化极高。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "隐形首富/装穷掉马"
+            ],
+            "shared_genres": [
+              "豪门"
+            ]
+          },
+          {
+            "title": "王妈在顾家当保姆后全家只会搞笑了",
+            "platform": "抖音",
+            "genres": [
+              "豪门",
+              "大女主",
+              "都市"
+            ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 93,
+            "heat_label": "红果/抖音双榜TOP1（评分9.1）",
+            "plot_hook": "人间清醒嘴替保姆硬刚狗血豪门，用神级吐槽把虐恋霸总爆改成爆笑解压爽剧。",
+            "us_adaptation": {
+              "us_title_idea": "The Sassy Maid Roasts the Billionaire Family（毒舌保姆把狗血豪门吐槽成喜剧）",
+              "identity_setting_swap": "比佛利山庄豪门，犀利幽默女管家专治矫情总裁与绿茶未婚妻。",
+              "opening_hook_15s": "霸总壁咚刚开口，门口保姆拎拖把翻白眼：“地板刚擦完，请挪去地毯上演。”",
+              "horizontal_pacing_note": "反套路喜剧在YouTube裂变极强。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "隐形首富/装穷掉马"
+            ],
+            "shared_genres": [
+              "豪门"
+            ]
+          }
+        ]
+      },
+      {
+        "dark_horse_rank": 4,
+        "video_id": "1STiCbdAg1Y",
+        "title": "Everyone Thought She'd Be Scolded for Being Late—Until Her Professor Husband Kissed Her in Class! 😍",
+        "url": "https://www.youtube.com/watch?v=1STiCbdAg1Y",
+        "language": "EN",
+        "views_display": "11.8万",
+        "hours_ago": 52.5,
+        "views_per_hour_display": "2,247/h",
+        "genres": [
+          "心动拉扯",
+          "出轨",
+          "重生"
+        ],
+        "plot_dna_tropes": [
+          "出轨背叛反杀",
+          "重生/二世改命"
+        ],
+        "live_hits_found": 3,
+        "matched_dramas": [
+          {
+            "title": "他是乔小姐的顶级白月光",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=o9RVQdR1fSA",
+            "views": 58679,
+            "heat_score": 76,
+            "heat_label": "实时热播 5.9万（7 days ago）",
+            "genres": [
+              "心动拉扯",
+              "出轨",
+              "重生"
+            ],
+            "tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "plot_hook": "试婚纱撞见未婚夫出轨，她果断退婚，危难时刻，不料心底白月光归来，全程偏爱守护《他是乔小姐的顶级白月光》",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '他是乔小姐的顶级白月光'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「出轨背叛反杀 / 重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "心动拉扯",
+              "出轨",
+              "重生"
+            ]
+          },
+          {
+            "title": "他是乔小姐的顶级白月光第二季",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=4r71Ufy_Bsg",
+            "views": 44587,
+            "heat_score": 75,
+            "heat_label": "实时热播 4.5万（7 days ago）",
+            "genres": [
+              "心动拉扯",
+              "出轨",
+              "重生"
+            ],
+            "tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "plot_hook": "试婚纱撞见未婚夫出轨，她果断退婚，危难时刻，不料心底白月光归来，全程偏爱守护《他是乔小姐的顶级白月光第二季》",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '他是乔小姐的顶级白月光第二季'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「出轨背叛反杀 / 重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "心动拉扯",
+              "出轨",
+              "重生"
+            ]
+          },
+          {
+            "title": "领证当天撞破未婚夫出轨，她转身在路边“捡”个俊美男人闪婚",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=82ipGJOpFE0",
+            "views": 13661,
+            "heat_score": 75,
+            "heat_label": "实时热播 1.4万（1 day ago）",
+            "genres": [
+              "心动拉扯",
+              "出轨",
+              "重生"
+            ],
+            "tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "plot_hook": "【💗新剧全集】领证当天撞破未婚夫出轨，她转身在路边“捡”个俊美男人闪婚！把顶级霸总当司机使唤，他还装穷装上瘾！嘴上说不许动心，私下却醋意大发黏人求宠：“老婆，不许看别人！",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '领证当天撞破未婚夫出轨，她转身在路边“捡”个俊美男人闪婚'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「出轨背叛反杀 / 重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "心动拉扯",
+              "出轨",
+              "重生"
+            ]
+          },
+          {
+            "title": "重生后我报复了渣男全家",
+            "platform": "抖音",
+            "genres": [
+              "重生",
+              "出轨",
+              "重逢复仇"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "出轨背叛反杀"
+            ],
+            "heat_score": 89,
+            "heat_label": "抖音80集高热复仇大剧",
+            "plot_hook": "前世被渣男全家吸干惨死，重生回婚前第一天果断断舍离反手掀翻全家。",
+            "us_adaptation": {
+              "us_title_idea": "Reborn to Expose My Fiancé's Greedy Family（重生回订婚前曝光贪婪全家）",
+              "identity_setting_swap": "芝加哥重生回婚前一个月，收回首付与担保冷眼看渣男全家狗咬狗。",
+              "opening_hook_15s": "微笑递香槟给准婆婆瞬间，手机弹出“全部共同账户已冻结”。",
+              "horizontal_pacing_note": "每10分钟完成一次反派伸手→当场打断。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 87,
+            "shared_tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "出轨",
+              "重生"
+            ]
+          },
+          {
+            "title": "迎凤归",
+            "platform": "抖音",
+            "genres": [
+              "大女主",
+              "重生",
+              "古风"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "出轨背叛反杀"
+            ],
+            "heat_score": 88,
+            "heat_label": "抖音热播大女主重生权谋",
+            "plot_hook": "前世托举负心人反遭赐死，重生后另起炉灶亲手登顶权力巅峰。",
+            "us_adaptation": {
+              "us_title_idea": "The Crown Maker Reborn to Rule（重生权谋女王自己戴上皇冠）",
+              "identity_setting_swap": "架空欧陆宫廷：被处决的王后重生回加冕前夜联合商盟夺取王座。",
+              "opening_hook_15s": "断头台坠落瞬间回到加冕镜前，她亲手折断毒簪。",
+              "horizontal_pacing_note": "哥特宫廷权谋差异化竞争力强。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 75,
+            "shared_tropes": [
+              "出轨背叛反杀",
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "重生"
+            ]
+          },
+          {
+            "title": "重生之我在豪门当团宠",
+            "platform": "抖音",
+            "genres": [
+              "重生",
+              "团宠",
+              "豪门"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "真假千金/流落继承人"
+            ],
+            "heat_score": 89,
+            "heat_label": "抖音重生甜宠爆款",
+            "plot_hook": "前世被骗惨死的真千金重生后直接认祖归宗，被全家五个大佬哥哥宠上天。",
+            "us_adaptation": {
+              "us_title_idea": "Reborn Heiress Spoiled by Five Mafia Brothers（重生真千金被五个大佬哥哥宠翻）",
+              "identity_setting_swap": "芝加哥豪门家族五兄弟集体护短，谁敢欺负妹妹直接封杀。",
+              "opening_hook_15s": "重生回到孤儿院门口，五辆防弹豪车同时停下接她回家。",
+              "horizontal_pacing_note": "爽甜节奏明快，适合轻松连看。"
+            },
+            "source_type": "热榜底库",
+            "ref_url": "",
+            "similarity_pct": 52,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "重生"
+            ]
+          }
+        ]
+      },
+      {
+        "dark_horse_rank": 5,
+        "video_id": "GCBwhttq3pI",
+        "title": "Fingieron ser pobres y se enamoraron sin saber que ambos eran MILLONARIOS | No eres de mi mundo",
+        "url": "https://www.youtube.com/watch?v=GCBwhttq3pI",
+        "language": "ES",
+        "views_display": "4.5万",
+        "hours_ago": 21.6,
+        "views_per_hour_display": "2,093/h",
+        "genres": [
+          "豪门",
+          "悬疑穿越"
+        ],
+        "plot_dna_tropes": [
+          "重生/二世改命"
+        ],
+        "live_hits_found": 13,
+        "matched_dramas": [
+          {
+            "title": "沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=8w-mtawmovI",
+            "views": 1179486,
+            "heat_score": 98,
+            "heat_label": "实时热播 117.9万（9 days ago）",
+            "genres": [
+              "豪门",
+              "悬疑穿越"
+            ],
+            "tropes": [
+              "重生/二世改命"
+            ],
+            "plot_hook": "沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜夜嬌寵，捧在心尖呵護生怕她碎了！外人說她配不上早有白月光的他，誰知男人卻霸氣護妻狠狠打了惡人的臉，把她寵成唯一愛妻",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "豪门",
+              "悬疑穿越"
+            ]
+          },
+          {
+            "title": "這部新出短劇節奏也太快了吧？看完全集直呼過癮！主角察覺緣",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=M8X4LTARdiI",
+            "views": 792069,
+            "heat_score": 90,
+            "heat_label": "实时热播 79.2万（3 weeks ago）",
+            "genres": [
+              "豪门",
+              "悬疑穿越"
+            ],
+            "tropes": [
+              "重生/二世改命"
+            ],
+            "plot_hook": "這部新出短劇節奏也太快了吧？看完全集直呼過癮！主角察覺緣分已盡果斷放手，前面多留戀，後面就多灑脫，劇情上頭，看一集就停不下來了！#全集短劇 #爽文 #打脸",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '這部新出短劇節奏也太快了吧？看完全集直呼過癮！主角察覺緣'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "豪门",
+              "悬疑穿越"
+            ]
+          },
+          {
+            "title": "新劇首播💓她偏偏跟每天冷着脸的男人闪婚，自尊心让她数着日",
+            "platform": "红果短剧",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=6Z5XYRPO_dM",
+            "views": 701458,
+            "heat_score": 89,
+            "heat_label": "实时热播 70.1万（6 days ago）",
+            "genres": [
+              "豪门",
+              "悬疑穿越"
+            ],
+            "tropes": [
+              "重生/二世改命"
+            ],
+            "plot_hook": "新劇首播💓她偏偏跟每天冷着脸的男人闪婚，自尊心让她数着日子等离婚，男人却渐渐动了真心！一到期她潇洒跑路，向来矜贵的高冷老公当场慌了，追到机场红着眼求复合，开启疯狂宠妻模式",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '新劇首播💓她偏偏跟每天冷着脸的男人闪婚，自尊心让她数着日'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "豪门",
+              "悬疑穿越"
+            ]
+          },
+          {
+            "title": "下山順手修好失控飛機！剛落地就救下高冷美女總裁，隨手一顆",
+            "platform": "抖音",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=uZKAtXZwAIs",
+            "views": 669096,
+            "heat_score": 88,
+            "heat_label": "实时热播 66.9万（1 month ago）",
+            "genres": [
+              "豪门",
+              "悬疑穿越"
+            ],
+            "tropes": [
+              "重生/二世改命"
+            ],
+            "plot_hook": "【全集短劇】下山順手修好失控飛機！剛落地就救下高冷美女總裁，隨手一顆神丹讓瀕死老夫人起死回生！各大豪門爭相求他出手，絕世神醫震驚全城！🔥#下山神醫 #男頻爽劇 #逆襲",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '下山順手修好失控飛機！剛落地就救下高冷美女總裁，隨手一顆'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "豪门",
+              "悬疑穿越"
+            ]
+          },
+          {
+            "title": "五倍返现系统:我靠砍价逆袭人生",
+            "platform": "抖音",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=BHPOEsgGJY0",
+            "views": 105666,
+            "heat_score": 77,
+            "heat_label": "实时热播 10.6万（1 month ago）",
+            "genres": [
+              "豪门",
+              "悬疑穿越"
+            ],
+            "tropes": [
+              "重生/二世改命"
+            ],
+            "plot_hook": "【AI漫剧全集】替公司省三百万反被辞退，觉醒五倍返现后老板悔了！《五倍返现系统:我靠砍价逆袭人生》第1~87集#KK爱看#AI短剧#漫剧#家庭#伦理",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '五倍返现系统:我靠砍价逆袭人生'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "豪门",
+              "悬疑穿越"
+            ]
+          },
+          {
+            "title": "(完結短劇)💋難得一見的反轉！ 婆婆半夜不停使喚我，丈夫",
+            "platform": "抖音",
+            "source_type": "实时抓取",
+            "ref_url": "https://www.youtube.com/watch?v=OVDmUey9N9o",
+            "views": 12398,
+            "heat_score": 75,
+            "heat_label": "实时热播 1.2万（2 weeks ago）",
+            "genres": [
+              "豪门",
+              "悬疑穿越"
+            ],
+            "tropes": [
+              "重生/二世改命"
+            ],
+            "plot_hook": "(完結短劇)💋難得一見的反轉！ 婆婆半夜不停使喚我，丈夫還嫌我不够孝順，我一句話讓他再也不敢道德綁架！#女频 #短剧 #短劇 #短劇全集 #大女主 #drama #fem",
+            "us_adaptation": {
+              "us_title_idea": "US Adaptation of '(完結短劇)💋難得一見的反轉！ 婆婆半夜不停使喚我，丈夫'（对标爆款实时美式改编）",
+              "identity_setting_swap": "保留「重生/二世改命」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+              "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+              "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。"
+            },
+            "similarity_pct": 98,
+            "shared_tropes": [
+              "重生/二世改命"
+            ],
+            "shared_genres": [
+              "豪门",
+              "悬疑穿越"
+            ]
+          }
+        ]
       }
     ]
   },
   "domestic_top3_adaptation": {
-    "basis": "基于 YouTube 近 7 天（主盘）最爆火前三题材匹配国内红果短剧 / 河马剧场 / 抖音高热爆剧",
+    "basis": "基于 YouTube 近 7 天（主盘）最爆火前三题材匹配国内红果短剧（8部）+ 抖音（7部）高热爆剧（已移除河马剧场）",
     "total_dramas": 45,
     "groups": [
       {
@@ -2804,9 +3855,8 @@
         "target_count": 15,
         "actual_count": 15,
         "platform_split": {
-          "红果短剧": 5,
-          "河马剧场": 5,
-          "抖音": 5
+          "红果短剧": 8,
+          "抖音": 7
         },
         "dramas": [
           {
@@ -2817,14 +3867,40 @@
               "豪门",
               "心动拉扯"
             ],
+            "tropes": [
+              "冷面霸总破防",
+              "契约闪婚/替嫁"
+            ],
             "heat_score": 99,
             "heat_label": "红果现象级爆款（播放破44亿）",
             "plot_hook": "自由摄影师被迫联姻冷面总裁，男主以极致尊重与克制细节化解戒心，先婚后爱情绪张力拉满。",
             "us_adaptation": {
               "us_title_idea": "Contracted to the Quiet Billionaire（与寡言亿万富翁的契约婚）",
               "identity_setting_swap": "纽约独立纪实摄影师 × 曼哈顿风投家族继承人，联姻场域改为家族艺术基金会晚宴。",
-              "opening_hook_15s": "暴雨夜高定礼服被撕破，冷面男主无声脱下西装裹住她，下一秒直接亮出婚前协议：“你只管自由，风浪归我。”",
-              "horizontal_pacing_note": "16:9横屏放大电影级光影与眼神拉扯，每10分钟设一个“边界打破→心动升温→家族阻击”三拍小高潮。"
+              "opening_hook_15s": "暴雨夜高定礼服被撕破，冷面男主无声脱下西装裹住她，下一秒亮出婚前协议。",
+              "horizontal_pacing_note": "16:9横屏放大电影级光影与眼神拉扯，每10分钟设一个边界打破→心动升温节点。"
+            }
+          },
+          {
+            "title": "脱缰",
+            "platform": "红果短剧",
+            "genres": [
+              "总裁",
+              "禁忌恋",
+              "心动拉扯"
+            ],
+            "tropes": [
+              "冷面霸总破防",
+              "黑帮教父/禁忌恋"
+            ],
+            "heat_score": 89,
+            "heat_label": "红果高张力都市拉扯爆款",
+            "plot_hook": "克制理性的豪门掌权者遇上倔强不驯的女主，理智防线一步步彻底失控。",
+            "us_adaptation": {
+              "us_title_idea": "Unchained: The Billionaire's Obsession（失控：冷面首富的偏执偏爱）",
+              "identity_setting_swap": "纽约冷峻律师事务所继承人 × 倔强辩护女主，办公室到雨夜公寓极致拉扯。",
+              "opening_hook_15s": "雨夜电梯停电，一向禁欲的总裁一把拉住想离开的她：“这次别想再逃。”",
+              "horizontal_pacing_note": "高对比暗调摄影营造好莱坞爱情惊悚质感。"
             }
           },
           {
@@ -2835,14 +3911,18 @@
               "豪门",
               "总裁"
             ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "冷面霸总破防"
+            ],
             "heat_score": 98,
             "heat_label": "红果历史收藏TOP级爆款",
-            "plot_hook": "表面温顺的豪门养女隐忍多年，在婚礼现场撕碎假面当众反杀家族伪善者，借力冷面总裁完成救赎。",
+            "plot_hook": "表面温顺的豪门养女隐忍多年，婚礼现场撕碎假面当众反杀家族伪善者，借力冷面总裁完成救赎。",
             "us_adaptation": {
               "us_title_idea": "The Good Girl's Wedding Takedown（乖乖女的婚礼清算）",
-              "identity_setting_swap": "波士顿老钱家族寄养侄女 × 华尔街神秘收购官，家族压迫线转为信托基金侵占案。",
-              "opening_hook_15s": "教堂大屏突然把新娘婚纱照切成继母转移资产的银行铁证，她微笑拔掉麦克风线转身挽住门外黑衣财阀。",
-              "horizontal_pacing_note": "用J-Cut婚礼钟声衔接过去虐待闪回，横屏中景凸显全场宾客震惊群像与女主孤身立场的强大气场。"
+              "identity_setting_swap": "波士顿老钱家族寄养侄女 × 华尔街收购官，压迫线转为信托基金侵占案。",
+              "opening_hook_15s": "教堂大屏突然切成继母转移资产的银行铁证，她微笑拔掉麦线转身挽住黑衣财阀。",
+              "horizontal_pacing_note": "J-Cut婚礼钟声衔接过去虐待闪回，横屏中景凸显全场宾客震惊群像。"
             }
           },
           {
@@ -2853,14 +3933,40 @@
               "豪门",
               "总裁"
             ],
+            "tropes": [
+              "契约闪婚/替嫁",
+              "冷面霸总破防"
+            ],
             "heat_score": 96,
             "heat_label": "全网播放破30亿现象级爆款",
             "plot_hook": "乌龙替嫁误入顶豪庄园，冷面总裁识破真相却将计就计极致护妻，先婚后爱爽甜双在线。",
             "us_adaptation": {
               "us_title_idea": "Married the Wrong Billionaire Brother（错嫁了更狠的亿万哥哥）",
-              "identity_setting_swap": "芝加哥建筑设计师替继妹赴婚约，误嫁家族真正掌权的大哥，全程零误会高糖反击绿茶。",
-              "opening_hook_15s": "她推开婚礼化妆间想逃婚，却被轮椅阴影里的黑衣男人一把扣住手腕：“跑什么？真正的新郎是我。”",
-              "horizontal_pacing_note": "每12分钟设置一次“继妹挑衅→总裁当众撑腰”闭环，保证横屏长片留存曲线不下滑。"
+              "identity_setting_swap": "芝加哥建筑设计师替继妹赴婚约，误嫁家族真正掌权的大哥，全程高糖护短。",
+              "opening_hook_15s": "推开化妆间想逃婚，被阴影里的黑衣男人扣住手腕：“真正的新郎是我。”",
+              "horizontal_pacing_note": "每12分钟设置一次继妹挑衅→总裁当众撑腰闭环。"
+            }
+          },
+          {
+            "title": "深情诱引",
+            "platform": "红果短剧",
+            "genres": [
+              "虐恋",
+              "破镜重圆",
+              "总裁"
+            ],
+            "tropes": [
+              "绝症/虐心追悔",
+              "破镜重圆/多年重逢"
+            ],
+            "heat_score": 94,
+            "heat_label": "红果热播高张力婚恋虐恋",
+            "plot_hook": "冷战离婚之际女主遭遇意外重创，男主幡然醒悟开始疯狂追妻火葬场与双向救赎。",
+            "us_adaptation": {
+              "us_title_idea": "Too Late to Keep the Surgeon's Wife（离婚签字夜冷面医生彻底失控）",
+              "identity_setting_swap": "波士顿顶级医院眼科医生男主 × 设计师妻子，严控零家暴，以误会与冷落引爆追悔。",
+              "opening_hook_15s": "她把离婚协议和钥匙轻轻放在诊室桌面，转身晕倒在急诊走廊，监护仪骤响。",
+              "horizontal_pacing_note": "冷青医院走廊对比温暖旧日闪回，强化情感张力。"
             }
           },
           {
@@ -2871,14 +3977,40 @@
               "总裁",
               "亲情"
             ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "冷面霸总破防"
+            ],
             "heat_score": 91,
             "heat_label": "红果萌宝高热榜常驻",
-            "plot_hook": "单亲妈妈因孩子重病回国求医，冷面总裁献血意外发现亲生骨肉，天才萌宝助攻父母破镜重圆。",
+            "plot_hook": "单亲妈妈带病重萌宝求医，冷面总裁献血意外发现亲生骨肉，萌宝助攻破镜重圆。",
             "us_adaptation": {
               "us_title_idea": "The Billionaire's Secret Little Matchmaker（亿万总裁的秘密小萌娃红娘）",
-              "identity_setting_swap": "西雅图儿童插画师带患罕见病萌宝返美就医，医院DNA匹配撞上航空巨头CEO生父。",
-              "opening_hook_15s": "五岁小女孩偷偷把CEO的法拉利钥匙藏进书包，仰头严肃递出名片：“想拿钥匙，先娶我妈妈。”",
-              "horizontal_pacing_note": "横屏低机位平视拍摄萌宝表情特写，把“父女相似微动作”做成天然情感催泪点。"
+              "identity_setting_swap": "西雅图插画师带患病萌宝就医，医院DNA匹配撞上航空巨头CEO生父。",
+              "opening_hook_15s": "五岁女孩偷偷藏起法拉利钥匙，仰头严肃递名片：“想拿钥匙，先娶我妈妈。”",
+              "horizontal_pacing_note": "低机位平视拍摄萌宝微表情，天然戳中欧美家长泪点。"
+            }
+          },
+          {
+            "title": "厉总，你找错夫人了",
+            "platform": "红果短剧",
+            "genres": [
+              "替身",
+              "总裁",
+              "马甲"
+            ],
+            "tropes": [
+              "真假千金/流落继承人",
+              "冷面霸总破防"
+            ],
+            "heat_score": 88,
+            "heat_label": "红果经典真假救命恩人爆款",
+            "plot_hook": "霸总苦寻多年恩人却被心机女冒名顶替，真相曝光瞬间追悔莫及。",
+            "us_adaptation": {
+              "us_title_idea": "Billionaire, You Married the Wrong Woman（总裁，你认错救命恩人了）",
+              "identity_setting_swap": "冒牌心机闺蜜窃取信物嫁进纽约豪门，真正救命女主隐身在设计部默默发光。",
+              "opening_hook_15s": "晚宴上他把祖传项链戴给冒牌货，却没看见角落里服务生手腕一模一样的旧疤。",
+              "horizontal_pacing_note": "信息差悬念拉满，揭晓时刻爆发力极强。"
             }
           },
           {
@@ -2889,104 +4021,18 @@
               "重生",
               "大女主"
             ],
+            "tropes": [
+              "重生/二世改命",
+              "恶毒继母/婆家打脸"
+            ],
             "heat_score": 97,
             "heat_label": "首日热度1.2亿（红果登顶）",
-            "plot_hook": "百岁家族奠基人魂穿18岁少女身体，以绝对辈分与顶级商业手腕整顿不肖子孙、手撕势利亲戚。",
+            "plot_hook": "百岁家族奠基人魂穿18岁少女，以绝对辈分与顶级商业手腕整顿不肖子孙、手撕势利亲戚。",
             "us_adaptation": {
               "us_title_idea": "Grandma Reborn as a Teen Heiress（首富奶奶重生十八岁整顿家族）",
-              "identity_setting_swap": "1950年代华尔街女亨魂穿现代叛逆女大学生，用老派狠辣商业铁律拯救濒危家族银行。",
-              "opening_hook_15s": "18岁少女一脚踹开董事会大门，精准叫出白发董事长童年乳名与保险箱暗码，全场高管集体石化。",
-              "horizontal_pacing_note": "横屏构图打造董事会长桌“一人镇全场”的喜剧爽感，前15分钟完成第一波不肖子孙清算。"
-            }
-          },
-          {
-            "title": "裴少，夫人又离家出走了",
-            "platform": "河马剧场",
-            "genres": [
-              "总裁",
-              "破镜重圆",
-              "心动拉扯"
-            ],
-            "heat_score": 87,
-            "heat_label": "河马热门豪门总裁爆款",
-            "plot_hook": "冷傲总裁以为女主离不开自己，直到她真的清空痕迹远走高飞，高高在上的男人彻底慌了。",
-            "us_adaptation": {
-              "us_title_idea": "The Billionaire's Runaway Wife Never Looked Back（总裁太太离家出走后再没回头）",
-              "identity_setting_swap": "西雅图空旷豪宅：她留下婚戒与一份完美离婚书搬去波特兰重拾建筑事业，前夫追到暴雨车站。",
-              "opening_hook_15s": "私人飞机落地他习惯性喊她的名字，却只见衣帽间空无一物，梳妆台上戒指压着一张签完字的离婚纸。",
-              "horizontal_pacing_note": "空镜留白+情绪低谷配乐极具电影感，拉满“追妻火葬场”悬念。"
-            }
-          },
-          {
-            "title": "阴差阳错爱上你",
-            "platform": "河马剧场",
-            "genres": [
-              "闪婚",
-              "替身",
-              "总裁"
-            ],
-            "heat_score": 86,
-            "heat_label": "河马热播女频契约豪门",
-            "plot_hook": "阴差阳错签下契约婚姻的男女主角在朝夕相处中打破替身误会，双向动心。",
-            "us_adaptation": {
-              "us_title_idea": "Signed as His Stand-In Bride（签下替身新娘契约后他动心了）",
-              "identity_setting_swap": "芝加哥酒店集团CEO雇佣相似容貌女调香师假扮未婚妻出席奶奶寿宴，假戏真做。",
-              "opening_hook_15s": "一张百万支票推过玻璃桌面：“你只需要笑起来像她，三个月后各不相干。”",
-              "horizontal_pacing_note": "每当旧白月光出现即触发“男主当场选现任”的爽甜反转。"
-            }
-          },
-          {
-            "title": "二嫁",
-            "platform": "河马剧场",
-            "genres": [
-              "虐恋",
-              "大女主",
-              "逆袭"
-            ],
-            "heat_score": 95,
-            "heat_label": "河马剧场2026 Q1综合热度TOP2",
-            "plot_hook": "女主发现前夫越界后毫不拖泥带水离婚，二嫁更有格局的顶豪男主，前夫追悔莫及却再无机会。",
-            "us_adaptation": {
-              "us_title_idea": "Remarried to My Ex's Richer Rival（离婚后我二嫁了前夫最怕的死对头）",
-              "identity_setting_swap": "纽约曼哈顿离婚诉讼律师女主，果断踢开出轨前夫后嫁给其公司最大收购方掌门人。",
-              "opening_hook_15s": "前夫甩出离婚协议冷笑她离开自己一无所有，她转身坐进门口宾利，后座正是前夫跪求注资的大佬。",
-              "horizontal_pacing_note": "严守欧美“出轨渣男永不复合”铁律，让二嫁男主的克制尊重与前夫的崩溃形成极致对照。"
-            }
-          },
-          {
-            "title": "妈妈，别回头，一直跑下去",
-            "platform": "河马剧场",
-            "genres": [
-              "亲情",
-              "虐恋",
-              "逆袭"
-            ],
-            "heat_score": 95,
-            "heat_label": "首日登顶DataEye热力榜与河马热搜",
-            "plot_hook": "绝境中的母亲用尽全部力量托举孩子逃离窒息家庭与不公命运，催泪情绪爆发力极强。",
-            "us_adaptation": {
-              "us_title_idea": "Run, Mom, Never Look Back（妈妈，别回头，一直跑下去）",
-              "identity_setting_swap": "美国南方小镇单亲母亲带着女儿逃离赌徒父亲与暴力债主，一步步逆袭成顶尖律师保护女儿。",
-              "opening_hook_15s": "暴雨雷鸣的泥泞公路，赤脚母亲背着发烧女儿狂奔，身后车灯刺眼逼近，她死死捂住女儿眼睛。",
-              "horizontal_pacing_note": "极强母爱共情内核天然通吃YouTube欧美家庭受众，用静音画面即可在0-3秒抓泪点。"
-            }
-          },
-          {
-            "title": "悲秋误半生",
-            "platform": "河马剧场",
-            "genres": [
-              "出轨",
-              "虐恋",
-              "重逢复仇"
-            ],
-            "heat_score": 93,
-            "heat_label": "DataEye热力日榜TOP5",
-            "plot_hook": "妻子发现丈夫长期出轨转移资产后拒绝内耗，冷静收集全套铁证一步步完成绝地反击。",
-            "us_adaptation": {
-              "us_title_idea": "Evidence of a Dying Marriage（出轨丈夫的破产倒计时）",
-              "identity_setting_swap": "旧金山建筑设计师妻子，在结婚十周年晚宴上暗中完成离岸账务追回与股权锁死。",
-              "opening_hook_15s": "她静静站在浴室门外拍下丈夫手机转账记录，擦干眼泪在记事本划掉“结婚纪念日”写上“清算第1天”。",
-              "horizontal_pacing_note": "前半段细腻隐忍积攒压抑情绪，后半段每场法庭/发布会都是高能爆破点。"
+              "identity_setting_swap": "1950年代华尔街女亨魂穿叛逆女大学生，用老派狠辣商业铁律拯救家族银行。",
+              "opening_hook_15s": "18岁少女一脚踹开董事会大门，精准叫出白发董事长童年乳名与保险箱暗码。",
+              "horizontal_pacing_note": "横屏构图打造长桌一人镇全场喜剧爽感，前15分钟完成首波清算。"
             }
           },
           {
@@ -2997,14 +4043,62 @@
               "重逢复仇",
               "豪门"
             ],
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "恶毒继母/婆家打脸"
+            ],
             "heat_score": 89,
             "heat_label": "抖音豪门复仇热播爆款",
-            "plot_hook": "曾被驱逐出国的落魄继承人五年后执掌海外巨头归来，对前家族展开降维打击。",
+            "plot_hook": "被驱逐出国的落魄继承人五年后执掌海外巨头归来，对前家族降维打击。",
             "us_adaptation": {
               "us_title_idea": "Exiled Heir Returns as the New Owner（被驱逐的继承人以新东家身份归来）",
-              "identity_setting_swap": "伦敦投行归来的前豪门弃子，低调收购当年赶走自己的家族集团，在周年庆现场宣布全员重洗。",
-              "opening_hook_15s": "豪门晚宴大屏正在炫耀新融资，红毯尽头推门走入五年前被除名的男人，身后律师宣布：“现在我控股51%。”",
-              "horizontal_pacing_note": "高燃西装登场慢镜头+全场安静落针可闻的横屏音画设计。"
+              "identity_setting_swap": "伦敦投行归来的豪门弃子收购旧家族集团，周年庆现场宣布控股51%。",
+              "opening_hook_15s": "晚宴红毯尽头推门走入五年前被除名的男人，身后律师团高举股权书。",
+              "horizontal_pacing_note": "高燃西装登场慢镜头+全场安静落针可闻。"
+            }
+          },
+          {
+            "title": "总裁的秘密小娇妻",
+            "platform": "抖音",
+            "genres": [
+              "总裁",
+              "豪门",
+              "暗恋"
+            ],
+            "tropes": [
+              "冷面霸总破防",
+              "契约闪婚/替嫁"
+            ],
+            "heat_score": 87,
+            "heat_label": "抖音高播总裁甜宠",
+            "plot_hook": "地下隐婚职场女主处处低调，冷面总裁忍不住暗中护短吃醋终于官宣。",
+            "us_adaptation": {
+              "us_title_idea": "Secretly Married to My Cold CEO Boss（我和冷面总裁上司隐婚了）",
+              "identity_setting_swap": "纽约广告公司，实习设计师隐瞒已婚身份被上司暗中护航打脸抢功同事。",
+              "opening_hook_15s": "同事嘲笑她攀不上高冷上司，他却在茶水间顺手摘下她肩头线头低声喊老婆。",
+              "horizontal_pacing_note": "办公室暗糖+身份揭晓爽感。"
+            }
+          },
+          {
+            "title": "裴总每天都想父凭子贵",
+            "platform": "抖音",
+            "genres": [
+              "萌宝",
+              "总裁",
+              "怀孕"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "冷面霸总破防"
+            ],
+            "heat_score": 94,
+            "heat_label": "抖音破10亿现象级孕期甜宠",
+            "plot_hook": "独立飒爽女强人意外怀上龙凤胎，高冷顶豪总裁天天变着法求名分。",
+            "us_adaptation": {
+              "us_title_idea": "The CEO Begs His Pregnant Ex for a Ring（顶豪总裁每天跪求孕妻复婚）",
+              "identity_setting_swap": "洛杉矶女高管意外怀上商业死对头双胞胎，冷面总裁化身全职护胎暖男。",
+              "opening_hook_15s": "她把孕检单锁进抽屉想瞒天过海，总裁却抱着两大箱婴儿鞋敲开办公室。",
+              "horizontal_pacing_note": "双强轻喜+反差黏人总裁，完播率极其出色。"
             }
           },
           {
@@ -3015,14 +4109,18 @@
               "总裁",
               "豪门"
             ],
+            "tropes": [
+              "契约闪婚/替嫁",
+              "隐形首富/装穷掉马"
+            ],
             "heat_score": 91,
             "heat_label": "抖音播放破10亿经典甜宠",
-            "plot_hook": "为应付家里催婚随手抓来的陌生男人闪婚，婚后才发现低调老公竟是城中隐形亿万总裁。",
+            "plot_hook": "为应付催婚随手抓来的陌生男人闪婚，婚后才发现老公竟是隐形亿万总裁。",
             "us_adaptation": {
-              "us_title_idea": "Accidentally Married a Secret Billionaire（为了逃避催婚，我闪婚了隐形首富）",
-              "identity_setting_swap": "波士顿感恩节前夕，女编辑随便拉了咖啡馆西装帅哥假装闪婚回家交差，婚后处处惊现黑卡特权。",
-              "opening_hook_15s": "“嫁给我，每月房租我付一半。”结果第二天她上班发现公司大楼的产权证印着老公全名。",
-              "horizontal_pacing_note": "轻量高甜+渐进掉马甲爽感，稳定覆盖YouTube女性浪漫长片流量池。"
+              "us_title_idea": "Accidentally Married a Secret Billionaire（逃避催婚闪婚了隐形首富）",
+              "identity_setting_swap": "波士顿感恩节前夕，女编辑拉咖啡馆西装帅哥闪婚，婚后惊现黑卡特权。",
+              "opening_hook_15s": "“房租各付一半。”结果第二天上班发现大楼产权证印着老公全名。",
+              "horizontal_pacing_note": "渐进掉马甲爽感覆盖女性长片大盘。"
             }
           },
           {
@@ -3033,50 +4131,62 @@
               "总裁",
               "马甲"
             ],
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "出轨背叛反杀"
+            ],
             "heat_score": 90,
             "heat_label": "抖音高热女总裁微服私访爆款",
-            "plot_hook": "女总裁隐瞒身份视察自家工地与分公司，亲手揭穿贪腐渣男绿茶并强势整顿。",
+            "plot_hook": "女总裁隐瞒身份视察自家工地与分公司，亲手揭穿贪腐渣男并强势整顿。",
             "us_adaptation": {
               "us_title_idea": "Undercover Female CEO Audits Her Own Site（女总裁隐身视察工地手撕渣主管）",
-              "identity_setting_swap": "西雅图建筑帝国女继承人戴安全帽化身实习监理，抓包未婚夫与情妇偷换建材吃回扣。",
-              "opening_hook_15s": "油腻经理嚣张把安全帽砸在她脚边：“这工地老子说了算！”她摘下口罩拨通法务部：“冻结全部账户。”",
-              "horizontal_pacing_note": "工业现场+现代办公楼双横屏场景交替，女强气场极其解气。"
+              "identity_setting_swap": "西雅图建筑帝国女继承人戴安全帽化身实习生抓包未婚夫回扣。",
+              "opening_hook_15s": "经理把安全帽砸她脚边咆哮，她摘下口罩拨通法务：“冻结全部账户。”",
+              "horizontal_pacing_note": "工业现场+摩天办公楼双横屏场景交替。"
             }
           },
           {
-            "title": "五十岁隐藏身份，我遇见真爱",
+            "title": "离婚后前夫跪求复婚",
             "platform": "抖音",
             "genres": [
-              "年龄差",
-              "马甲",
-              "豪门"
+              "破镜重圆",
+              "虐恋",
+              "总裁"
             ],
-            "heat_score": 96,
-            "heat_label": "抖音银发甜宠黑马（热度8.5亿+）",
-            "plot_hook": "五十岁隐形首富装作普通蓝领相亲，遇到善良踏实的同龄女子，反杀势利儿女收获真爱。",
+            "tropes": [
+              "绝症/虐心追悔",
+              "破镜重圆/多年重逢"
+            ],
+            "heat_score": 90,
+            "heat_label": "抖音高频追妻火葬场爆款",
+            "plot_hook": "前妻彻底清醒带光芒回归行业巅峰，曾经高傲冷漠的前夫跪求复合。",
             "us_adaptation": {
-              "us_title_idea": "Undercover Billionaire Dad Finds Real Love at 55（五十五岁隐形首富装穷相亲遇真爱）",
-              "identity_setting_swap": "亚利桑那退休社区/咖啡馆，55岁装成修车工的科技富豪遇见真诚女烘焙师，携手打脸势利亲属。",
-              "opening_hook_15s": "相亲桌上女方亲戚笑他开二手卡车配不上任何人，善良店主默默把账单撕了：“我觉得你很踏实。”",
-              "horizontal_pacing_note": "银发情感赛道在YouTube中老年欧美受众中转化率奇高，温暖明亮调色极其吸粉。"
+              "us_title_idea": "He Begged on His Knees After the Divorce（离婚后高傲前夫彻底崩塌追悔）",
+              "identity_setting_swap": "严守欧美红线：渣前任不复合，让女主走向更尊重她的顶豪男主。",
+              "opening_hook_15s": "签完离婚书她脱下婚戒放进水杯，三个月后作为行业评审俯视前夫。",
+              "horizontal_pacing_note": "强情绪对照，精准打击欧美女性爽点。"
             }
           },
           {
-            "title": "知道我身份后你哭什么",
+            "title": "闪婚后被大佬宠上天",
             "platform": "抖音",
             "genres": [
-              "马甲",
-              "都市",
-              "逆袭"
+              "闪婚",
+              "总裁",
+              "心动拉扯"
             ],
-            "heat_score": 96,
-            "heat_label": "DataEye抖音端原生月榜TOP1（月增2亿）",
-            "plot_hook": "主角甘愿隐身守护伴侣却惨遭嫌弃背叛，亮出顶级真实身份后对方痛哭悔恨为时已晚。",
+            "tropes": [
+              "契约闪婚/替嫁",
+              "冷面霸总破防"
+            ],
+            "heat_score": 88,
+            "heat_label": "抖音甜宠高频常青爆款",
+            "plot_hook": "普通女主与伪装低调的顶级大佬闪婚，婚后层层惊喜宠爱拉满。",
             "us_adaptation": {
-              "us_title_idea": "Too Late to Cry Once You Know Who I Am（知道我的真实身份后你哭什么）",
-              "identity_setting_swap": "硅谷科技创投圈：隐瞒匿名投资人身份的丈夫被前妻当成无能主夫踢出门，融资大会现场揭晓身份。",
-              "opening_hook_15s": "签完离婚书前妻把他的旧行李箱踹下台阶，十分钟后她排队恳求的神秘金主坐上了主评审椅。",
-              "horizontal_pacing_note": "直击“悔恨美学”，前10分钟积压势利打压，中段一次性揭晓全场石化。"
+              "us_title_idea": "My Quiet Husband Is a Secret Tycoon（我的安静闪婚老公竟是隐形巨富）",
+              "identity_setting_swap": "西雅图图书管理员与看似普通工程师闪婚，危机时刻男主亮出顶级财团权势。",
+              "opening_hook_15s": "她在雨夜街角递给陌生西装男一把伞，三天后竟拿着结婚证站在庄园前。",
+              "horizontal_pacing_note": "温馨高甜节奏适合长片陪伴观看。"
             }
           }
         ]
@@ -3087,9 +4197,8 @@
         "target_count": 15,
         "actual_count": 15,
         "platform_split": {
-          "红果短剧": 5,
-          "河马剧场": 5,
-          "抖音": 5
+          "红果短剧": 8,
+          "抖音": 7
         },
         "dramas": [
           {
@@ -3100,14 +4209,84 @@
               "都市",
               "大女主"
             ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "契约闪婚/替嫁"
+            ],
             "heat_score": 96,
             "heat_label": "首日热度8752万（三季破60亿）",
-            "plot_hook": "直爽泼辣的草根女孩嫁入高冷豪门，用市井烟火气与反套路幽默逐个收服挑剔家族成员。",
+            "plot_hook": "直爽泼辣的草根女孩嫁入高冷豪门，用市井烟火气与反套路幽默逐个收服挑剔家族。",
             "us_adaptation": {
               "us_title_idea": "Texas Waitress Rules the Boston Mansion（德州女汉子整顿波士顿豪门）",
-              "identity_setting_swap": "得州卡车小镇直爽女厨师 × 波士顿傲慢老钱家族，用美式烤肉直球文化撞碎冷漠贵族规矩。",
-              "opening_hook_15s": "婆婆端着银盘刁难她切牛排礼仪，她直接抄起铸铁锅煎出满屋香气，挑剔管家当场咽口水破功。",
-              "horizontal_pacing_note": "双人冷暖色调对比：女主自带暖黄活力，豪门厅堂冰冷蓝灰，随着剧情暖色逐步吞没整栋庄园。"
+              "identity_setting_swap": "得州直爽女厨师 × 波士顿傲慢老钱家族，用美式烤肉直球撞碎贵族规矩。",
+              "opening_hook_15s": "婆婆刁难切牛排礼仪，她直接抄铸铁锅煎出满屋香气，挑剔管家当场咽口水。",
+              "horizontal_pacing_note": "暖黄活力 vs 冰冷蓝灰豪门，随着剧情暖色逐步吞没整栋庄园。"
+            }
+          },
+          {
+            "title": "娇莺",
+            "platform": "红果短剧",
+            "genres": [
+              "豪门",
+              "禁忌恋",
+              "重逢复仇"
+            ],
+            "tropes": [
+              "黑帮教父/禁忌恋",
+              "恶毒继母/婆家打脸"
+            ],
+            "heat_score": 92,
+            "heat_label": "红果高热强拉扯复古爽剧",
+            "plot_hook": "落魄千金遭逢剧变，转手借力家族最危险的掌控者复仇夺回属于自己的一切。",
+            "us_adaptation": {
+              "us_title_idea": "The Fallen Heiress and the Ruthless Don（落魄千金借刀黑帮教父复仇）",
+              "identity_setting_swap": "1940年代芝加哥暗黑家族，被未婚夫背叛的千金深夜敲开城市地下教父大门。",
+              "opening_hook_15s": "暴雨夜她浑身湿透跪在黑帮酒廊台阶，抬头直视男人：“嫁你，换我前夫全家破产。”",
+              "horizontal_pacing_note": "黑金复古打光+《浴血黑帮》氛围感极具点击率。"
+            }
+          },
+          {
+            "title": "念念有词",
+            "platform": "红果短剧",
+            "genres": [
+              "闪婚",
+              "豪门",
+              "心动拉扯"
+            ],
+            "tropes": [
+              "契约闪婚/替嫁",
+              "冷面霸总破防"
+            ],
+            "heat_score": 95,
+            "heat_label": "红果破10亿高甜爆款",
+            "plot_hook": "古灵精怪穿书女孩闪婚失语冷面霸总，靠真诚碎碎念融化冰山男主，全程反差甜炸。",
+            "us_adaptation": {
+              "us_title_idea": "Married the Mute Billionaire by Mistake（错嫁失语亿万总裁后被宠上天）",
+              "identity_setting_swap": "话痨纽约女插画师 × 患有创伤失语症的科技豪门继承人，以温暖打破家族冰封。",
+              "opening_hook_15s": "家族逼婚现场她挽住沉默男人手臂：“别怕，他不爱说话我替他吵赢全场。”",
+              "horizontal_pacing_note": "轻喜剧双人横屏同框反差，极其讨喜欧美女性受众。"
+            }
+          },
+          {
+            "title": "夫人她专治不服",
+            "platform": "红果短剧",
+            "genres": [
+              "大女主",
+              "闪婚",
+              "豪门"
+            ],
+            "tropes": [
+              "契约闪婚/替嫁",
+              "冷面霸总破防"
+            ],
+            "heat_score": 94,
+            "heat_label": "红果大女主爽甜爆款",
+            "plot_hook": "战力天花板大女主联姻表面纨绔豪门少爷，夫妻联手整顿豪门与挑衅者。",
+            "us_adaptation": {
+              "us_title_idea": "My Rebel Wife Tames the Mafia Heir（我的狠辣闪婚妻专治不服）",
+              "identity_setting_swap": "退役特工女保镖被迫契约嫁给芝加哥叛逆继承人，反手把敌对帮派收拾服帖。",
+              "opening_hook_15s": "三个混混堵门羞辱少爷，新娘子单手甩脱高跟鞋三秒放倒全场，淡定递上湿巾。",
+              "horizontal_pacing_note": "双强夫妇反差幽默+干脆动作特写。"
             }
           },
           {
@@ -3118,14 +4297,40 @@
               "豪门",
               "重逢复仇"
             ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "隐形首富/装穷掉马"
+            ],
             "heat_score": 91,
             "heat_label": "红果带娃归来高频爆款",
-            "plot_hook": "新婚夜遭算计远走他乡独自产下四胞胎，五年后女主携医术马甲与天才萌宝杀回豪门清算旧账。",
+            "plot_hook": "新婚夜遭算计远走产下四胞胎，五年后女主携医术马甲与天才萌宝杀回豪门。",
             "us_adaptation": {
-              "us_title_idea": "Four Tiny Geniuses and Their Surgeon Mom（天才四胞胎带外科女神医杀回豪门）",
-              "identity_setting_swap": "洛杉矶顶豪前妻化身瑞士归国首席神经外科医生，带着黑客/谈判/医学天赋四胞胎重返加州庄园。",
-              "opening_hook_15s": "机场安检口四个长得一模一样的萌娃齐刷刷戴上墨镜，大宝直接黑掉前夫公司的机场接机巨屏。",
-              "horizontal_pacing_note": "四胞胎分线剪辑适合16:9宽屏并列构图，每集安排一次“萌宝设局+女主亮刀”双爽节拍。"
+              "us_title_idea": "Four Tiny Geniuses and Their Surgeon Mom（天才四胞胎带神医妈妈杀回豪门）",
+              "identity_setting_swap": "前妻化身瑞士归国神经外科首席医生，带天才四胞胎重返加州顶豪庄园。",
+              "opening_hook_15s": "机场四个一模一样的萌娃齐戴墨镜，大宝直接黑掉前夫公司的机场接机巨屏。",
+              "horizontal_pacing_note": "四胞胎分线剪辑极适合16:9宽屏并列构图。"
+            }
+          },
+          {
+            "title": "替嫁医妻",
+            "platform": "红果短剧",
+            "genres": [
+              "神医",
+              "闪婚",
+              "豪门"
+            ],
+            "tropes": [
+              "契约闪婚/替嫁",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 88,
+            "heat_label": "红果神医+闪婚高频爆款",
+            "plot_hook": "被迫替嫁给病危财阀的草根女孩，实为隐藏顶级外科天才，一路打脸护夫。",
+            "us_adaptation": {
+              "us_title_idea": "The Substitute Bride Was a Secret Surgeon（替嫁新娘竟是传奇外科天才）",
+              "identity_setting_swap": "波士顿豪门庄园，用现代神经外科急救取代中医针灸，救活昏迷CEO打脸恶毒继妹。",
+              "opening_hook_15s": "所有专家宣布放弃抢救准备拔管，新婚妻子一把扯掉头纱接过手术刀。",
+              "horizontal_pacing_note": "医疗奇迹+豪门爽剧双轮驱动欧美留存。"
             }
           },
           {
@@ -3136,140 +4341,40 @@
               "心动拉扯",
               "豪门"
             ],
+            "tropes": [
+              "破镜重圆/多年重逢",
+              "冷面霸总破防"
+            ],
             "heat_score": 87,
             "heat_label": "红果开播24h冲入真人剧前列",
             "plot_hook": "多年隐忍暗恋遇上克制温柔守护，豪门外冷内热男主悄然沦陷。",
             "us_adaptation": {
               "us_title_idea": "Wildflowers in His Cold Penthouse（冷面总裁顶楼公寓里的野花）",
-              "identity_setting_swap": "西雅图植物插画师暗恋建筑巨头男主五年，重逢后同住山顶玻璃别墅拉扯升温。",
-              "opening_hook_15s": "暴雨停电的落地窗前，她以为暗恋十年无人知晓，黑暗中他点亮火柴映出他西装内袋里的旧画。",
-              "horizontal_pacing_note": "强氛围电影感打光，适合YouTube高画质横屏爱情长片受众。"
+              "identity_setting_swap": "西雅图植物插画师暗恋建筑巨头五年，重逢后同住山顶玻璃别墅升温。",
+              "opening_hook_15s": "停电落地窗前他点亮火柴，微光映出西装内袋珍藏十年的旧画。",
+              "horizontal_pacing_note": "电影感打光适配YouTube高画质爱情长片。"
             }
           },
           {
-            "title": "修仙满级回现代，我让全家横着走",
+            "title": "云渺",
             "platform": "红果短剧",
             "genres": [
               "玄幻",
-              "逆袭",
-              "都市"
-            ],
-            "heat_score": 94,
-            "heat_label": "红果热播榜热度6338万（TOP8）",
-            "plot_hook": "满级强者重返现代都市，遭势利亲戚轻视后以绝对实力降维打脸、护全家周全。",
-            "us_adaptation": {
-              "us_title_idea": "Godlike Heir Returns to Rule the City（逆天继承人归来主宰都市）",
-              "identity_setting_swap": "芝加哥家族庄园，东方修仙转为古老星象能量与徒手控场奇观，剔除炼丹/作揖等东方词。",
-              "opening_hook_15s": "势利堂哥砸碎主角旧木牌瞬间，整栋玻璃大厦吊灯轰然震碎，主角单手凌空接住飞溅水晶杯。",
-              "horizontal_pacing_note": "16:9宽屏呈现城市天际线级能量冲击波与全场惊呆景深，突出好莱坞视效质感。"
-            }
-          },
-          {
-            "title": "东北爱情往事：闪婚玫瑰",
-            "platform": "红果短剧",
-            "genres": [
-              "闪婚",
-              "年代",
-              "心动拉扯"
-            ],
-            "heat_score": 93,
-            "heat_label": "上线数日播放破2.8亿口碑黑马",
-            "plot_hook": "90年代小城逃婚女子被硬汉救下，签下三年契约闪婚，在时代浪潮与烟火日常中相守相爱。",
-            "us_adaptation": {
-              "us_title_idea": "1992 Runaway Bride and the Mechanic（九零年代：逃婚新娘闪婚修车硬汉）",
-              "identity_setting_swap": "1992年美国俄亥俄工业小镇，逃离包办婚约的护士与退伍修车厂硬汉闪婚共度经济寒冬。",
-              "opening_hook_15s": "雨夜公路她拎着破婚纱拦下皮卡，硬汉递过一条毛巾和一张结婚申请：“躲风头可以，当假夫妻算你欠我。”",
-              "horizontal_pacing_note": "复古胶片颗粒感+美式乡村蓝调配乐，用横屏宽画幅拍出年代公路浪漫电影质感。"
-            }
-          },
-          {
-            "title": "且以深情度此生",
-            "platform": "河马剧场",
-            "genres": [
-              "豪门",
-              "虐恋",
-              "重逢复仇"
-            ],
-            "heat_score": 88,
-            "heat_label": "河马高热豪门情感复仇",
-            "plot_hook": "豪门恩怨与深情算计交织，女性角色在背叛与爱恨漩涡中挣脱牢笼反向掌控局面。",
-            "us_adaptation": {
-              "us_title_idea": "Vows Built on Ash and Silk（灰烬与丝绸上的豪门誓言）",
-              "identity_setting_swap": "比佛利山庄影业家族恩怨，继妹与未婚夫联手夺权，女主以深情做饵反杀全场。",
-              "opening_hook_15s": "雨夜豪宅葬礼上众人抢着瓜分遗嘱，女主摘下黑纱把一份 DNA 报告轻轻放在灵柩前。",
-              "horizontal_pacing_note": "精品剧级美剧构图与低饱和胶片调色，强化暗流涌动的人性博弈。"
-            }
-          },
-          {
-            "title": "自坠深渊",
-            "platform": "河马剧场",
-            "genres": [
-              "豪门",
-              "重逢复仇",
+              "大女主",
               "逆袭"
             ],
-            "heat_score": 86,
-            "heat_label": "河马热门绝境复仇爽剧",
-            "plot_hook": "被至亲联手推入绝境的主角冷静隐忍重组力量，让曾经算计她的人自食恶果坠入深渊。",
-            "us_adaptation": {
-              "us_title_idea": "Pushed Into the Abyss, Back With Vengeance（被推入深渊后我带着风暴归来）",
-              "identity_setting_swap": "芝加哥房地产世家，女主被陷害入狱三年出狱后，逐一揭穿当年伪证链。",
-              "opening_hook_15s": "监狱铁门在她身后轰然打开，门外记者围堵提问复仇吗，她只淡淡摘下墨镜：“游戏刚开场。”",
-              "horizontal_pacing_note": "冷峻美剧《复仇》风，每15分钟击垮一名核心共犯。"
-            }
-          },
-          {
-            "title": "顾总的幸孕宠妻",
-            "platform": "河马剧场",
-            "genres": [
-              "怀孕",
-              "萌宝",
-              "豪门"
+            "tropes": [
+              "狼人/阿尔法/奇幻",
+              "隐形首富/装穷掉马"
             ],
-            "heat_score": 88,
-            "heat_label": "河马热门豪门孕妻宠爱剧",
-            "plot_hook": "一夜错缘怀上继承人，冷面总裁得知后化身高调宠妻狂魔，全场保驾护航击退恶毒女配。",
+            "heat_score": 96,
+            "heat_label": "红果现象级奇幻大女主系列",
+            "plot_hook": "失忆千年神秘强者游走现代豪门，以绝世玄术平定因果、收服权贵，反差气场极强。",
             "us_adaptation": {
-              "us_title_idea": "Expecting the Cold CEO's Heir（怀上冷面总裁的唯一继承人）",
-              "identity_setting_swap": "纽约曼哈顿：普通花艺师发现怀上顶豪独子后本想偷偷离开，却被CEO直接包下整座私立医院护胎。",
-              "opening_hook_15s": "妇产科走廊女配正想推她下楼，四名黑衣保镖瞬间筑成人墙，CEO大步走来：“谁动她，明天破产。”",
-              "horizontal_pacing_note": "孕妇险境钩子务必严控安全红线，多用威慑与护短高糖动作收场。"
-            }
-          },
-          {
-            "title": "夫人娇纵又如何",
-            "platform": "河马剧场",
-            "genres": [
-              "闪婚",
-              "豪门",
-              "心动拉扯"
-            ],
-            "heat_score": 87,
-            "heat_label": "河马高热先婚后爱甜宠",
-            "plot_hook": "表面张扬娇纵实则通透的千金闪婚冷峻财阀，两人互相拆台又暗中护短甜度爆表。",
-            "us_adaptation": {
-              "us_title_idea": "My Spoiled Wife Runs the Boardroom（我那娇纵闪婚妻竟掌管董事会）",
-              "identity_setting_swap": "迈阿密海滩豪宅，名媛女主用“叛逆娇纵”伪装隐藏天才并购手腕，反客为主收服冷面老公。",
-              "opening_hook_15s": "所有人都笑总裁娶了个花瓶大小姐，她在拍卖会举牌三千万拿下对手命脉后歪头问老公：“刷你副卡？”",
-              "horizontal_pacing_note": "轻松明快Romantic Comedy节奏，明媚地中海色调很讨喜YouTube女性受众。"
-            }
-          },
-          {
-            "title": "豪门败家子",
-            "platform": "河马剧场",
-            "genres": [
-              "商战",
-              "豪门",
-              "逆袭"
-            ],
-            "heat_score": 86,
-            "heat_label": "河马96集都市商战逆袭",
-            "plot_hook": "表面挥霍无度的豪门二世祖，实则每次“败家”都精准踩中未来暴利风口完成家族反转。",
-            "us_adaptation": {
-              "us_title_idea": "The Trust-Fund Idiot Who Accidentally Bought Google（看似败家的富二代其实全盘算好了）",
-              "identity_setting_swap": "纽约家族基金信托考题：老爷子逼孙子赔光一亿美元，结果他每次乱投冷门项目都疯狂翻十倍。",
-              "opening_hook_15s": "家族大会上长老们怒骂他买了一块没人要的荒地，下一秒市政厅宣布新国际机场就建在正中央。",
-              "horizontal_pacing_note": "强反差幽默+商战打脸节奏明快，适合YouTube轻松下饭长片。"
+              "us_title_idea": "The Immortal Lady Walks Into Manhattan（永生女王踏入曼哈顿豪门）",
+              "identity_setting_swap": "东方玄幻→欧美古老血脉/秘术女伯爵现身现代纽约，帮顶豪破解家族诅咒。",
+              "opening_hook_15s": "拍卖会上古董怀表突然渗出金雾，黑衣女子指尖一弹，全场玻璃吊灯瞬间静止。",
+              "horizontal_pacing_note": "单元剧破局节奏极适合YouTube横屏长片连播。"
             }
           },
           {
@@ -3280,14 +4385,40 @@
               "大女主",
               "都市"
             ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "隐形首富/装穷掉马"
+            ],
             "heat_score": 93,
             "heat_label": "红果/抖音双榜TOP1（评分9.1）",
-            "plot_hook": "人间清醒嘴替保姆硬刚狗血豪门日常，用神级吐槽把虐恋霸总剧爆改成爆笑解压爽剧。",
+            "plot_hook": "人间清醒嘴替保姆硬刚狗血豪门，用神级吐槽把虐恋霸总爆改成爆笑解压爽剧。",
             "us_adaptation": {
               "us_title_idea": "The Sassy Maid Roasts the Billionaire Family（毒舌保姆把狗血豪门吐槽成喜剧）",
-              "identity_setting_swap": "比佛利山庄豪门，拉美裔或非裔幽默犀利女管家专治“矫情总裁和绿茶未婚妻”，全剧金句爆笑。",
-              "opening_hook_15s": "霸总深情壁咚说“女人你成功引起我注意”，门口保姆拎着拖把翻白眼：“老板，地板刚擦完，请挪到地毯上演。”",
-              "horizontal_pacing_note": "反套路喜剧在YouTube传播力远超普通狗血剧，横屏节奏轻快极易爆量。"
+              "identity_setting_swap": "比佛利山庄豪门，犀利幽默女管家专治矫情总裁与绿茶未婚妻。",
+              "opening_hook_15s": "霸总壁咚刚开口，门口保姆拎拖把翻白眼：“地板刚擦完，请挪去地毯上演。”",
+              "horizontal_pacing_note": "反套路喜剧在YouTube裂变极强。"
+            }
+          },
+          {
+            "title": "五十岁隐藏身份，我遇见真爱",
+            "platform": "抖音",
+            "genres": [
+              "年龄差",
+              "马甲",
+              "豪门"
+            ],
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "恶毒继母/婆家打脸"
+            ],
+            "heat_score": 96,
+            "heat_label": "抖音银发甜宠黑马（热度8.5亿+）",
+            "plot_hook": "五十岁隐形首富装作蓝领相亲，遇到善良同龄女子，反杀势利儿女收获真爱。",
+            "us_adaptation": {
+              "us_title_idea": "Undercover Billionaire Dad Finds Real Love at 55（五十五岁首富装穷相亲遇真爱）",
+              "identity_setting_swap": "亚利桑那咖啡馆：装成修车工的科技富豪遇见真诚女烘焙师，打脸势利亲属。",
+              "opening_hook_15s": "亲戚笑他开二手卡车，善良店主默默撕掉账单：“我觉得你很踏实。”",
+              "horizontal_pacing_note": "银发情感在YouTube欧美中老年受众转化极高。"
             }
           },
           {
@@ -3298,14 +4429,18 @@
               "豪门",
               "逆袭"
             ],
+            "tropes": [
+              "冷面霸总破防",
+              "恶毒继母/婆家打脸"
+            ],
             "heat_score": 94,
             "heat_label": "21次登顶DataEye日榜（热力3100W+）",
-            "plot_hook": "嫉妒心极强的假闺蜜处处抢风头踩女主，殊不知女主已被最顶格的冷面太子爷偏爱独宠。",
+            "plot_hook": "嫉妒心极强的假闺蜜处处踩女主，殊不知女主已被最顶格的冷面太子爷偏爱独宠。",
             "us_adaptation": {
-              "us_title_idea": "My Fake Bestie Watches the Heir Spoil Me（假闺蜜眼睁睁看我被纽约太子宠上天）",
-              "identity_setting_swap": "曼哈顿名媛派对圈，嫉妒闺蜜次次设计女主出丑，却总被低调到场的顶豪继承人当场反杀撑腰。",
-              "opening_hook_15s": "假闺蜜故意把红酒洒在女主礼服上冷笑她买不起，太子爷当场解下千万拍卖会胸针别在她肩头。",
-              "horizontal_pacing_note": "女频爽感密度极高，用横屏慢镜头突出珠宝/礼服与假闺蜜扭曲嫉妒表情的反差。"
+              "us_title_idea": "My Fake Bestie Watches the Heir Spoil Me（假闺蜜眼睁睁看我被太子宠上天）",
+              "identity_setting_swap": "曼哈顿名媛派对圈，嫉妒闺蜜设计女主出丑反被低调继承人当场反杀撑腰。",
+              "opening_hook_15s": "假闺蜜泼红酒冷笑她买不起，太子爷解下千万胸针别在她肩头。",
+              "horizontal_pacing_note": "横屏慢镜头突出珠宝/礼服与扭曲嫉妒表情反差。"
             }
           },
           {
@@ -3316,14 +4451,40 @@
               "豪门",
               "团宠"
             ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "冷面霸总破防"
+            ],
             "heat_score": 93,
             "heat_label": "抖音热播爆款（热度5亿+）",
-            "plot_hook": "年轻心理系保姆入职阴郁怪癖顶豪庄园，用真诚治愈创伤累累的一家人并逆袭成全家宠儿。",
+            "plot_hook": "心理系保姆入职阴郁怪癖顶豪庄园，用真诚治愈创伤一家人并逆袭成全家宠儿。",
             "us_adaptation": {
-              "us_title_idea": "The Nanny Who Healed the Cursed Mansion（那个治愈了整座暗黑庄园的小保姆）",
-              "identity_setting_swap": "康涅狄格州哥特古宅，失语小少爷、冷漠父亲和暴躁老爷子全部被阳光心理学女保姆温柔救赎。",
-              "opening_hook_15s": "前十位保姆都在一小时内被吓哭逃跑，她却笑着坐到小少爷身边折了一架纸飞机飞过长桌。",
-              "horizontal_pacing_note": "极适合横屏长片温馨慢热转高甜团宠，治愈氛围媲美《音乐之声》现代版。"
+              "us_title_idea": "The Nanny Who Healed the Cursed Mansion（治愈整座暗黑庄园的小保姆）",
+              "identity_setting_swap": "康涅狄格州哥特古宅，失语小少爷与冷漠父亲被阳光心理学女保姆救赎。",
+              "opening_hook_15s": "前十位保姆一小时吓跑，她笑着折纸飞机飞过长桌逗笑了失语小少爷。",
+              "horizontal_pacing_note": "治愈氛围媲美现代版《音乐之声》。"
+            }
+          },
+          {
+            "title": "闪婚老伴是豪门",
+            "platform": "抖音",
+            "genres": [
+              "闪婚",
+              "年龄差",
+              "豪门"
+            ],
+            "tropes": [
+              "契约闪婚/替嫁",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 93,
+            "heat_label": "抖音银发闪婚破5亿现象级爆款",
+            "plot_hook": "卖盒饭的善良阿姨闪婚隐形千亿总裁，两人携手打脸白眼狼子女走向幸福。",
+            "us_adaptation": {
+              "us_title_idea": "I Married a Homeless Diner Guy Who Owns the City（闪婚流浪汉大叔竟拥有整座城）",
+              "identity_setting_swap": "美国小镇餐馆女老板善心嫁给低调退休大叔，儿女逼迫离婚时曝光千亿信托。",
+              "opening_hook_15s": "势利女儿甩出十万叫大叔滚蛋，律师团推门鞠躬：“老爷，董事会等您开会。”",
+              "horizontal_pacing_note": "温暖+爽感兼备，极度抓欧美家庭频道流量。"
             }
           },
           {
@@ -3334,14 +4495,18 @@
               "豪门",
               "都市"
             ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "隐形首富/装穷掉马"
+            ],
             "heat_score": 92,
             "heat_label": "WETRUE/抖音端原生多次TOP1",
-            "plot_hook": "小财迷萌宝古灵精怪靠“搞钱”天赋误打误撞牵线父母，笑料与甜宠双倍炸裂。",
+            "plot_hook": "小财迷萌宝靠搞钱天赋牵线父母，笑料与甜宠双倍炸裂。",
             "us_adaptation": {
-              "us_title_idea": "My Tiny Daughter Charges the Billionaire Rent（我的小财迷女儿向亿万老爸收房租）",
-              "identity_setting_swap": "洛杉矶小鬼当家风：六岁萌娃拿着小算盘算账，向突然找上门的富豪亲爸按分钟收“父女见面费”。",
-              "opening_hook_15s": "高冷CEO刚蹲下想抱女儿，小姑娘啪地掏出POS机玩具：“抱一下五百刀，找妈妈聊天另算。”",
-              "horizontal_pacing_note": "喜剧节奏极其适合横屏全家欢观看，可爱爆点切片也便于二次分发。"
+              "us_title_idea": "My Tiny Daughter Charges the Billionaire Rent（小财迷女儿向亿万老爸收房租）",
+              "identity_setting_swap": "六岁萌娃拿着小算盘，向突然找上门的富豪亲爸按分钟收见面费。",
+              "opening_hook_15s": "高冷CEO蹲下想抱女儿，她掏出玩具POS机：“抱一下五百刀，聊天另算。”",
+              "horizontal_pacing_note": "全家欢喜剧节奏，切片传播力极佳。"
             }
           },
           {
@@ -3352,14 +4517,18 @@
               "重逢复仇",
               "豪门"
             ],
+            "tropes": [
+              "出轨背叛反杀",
+              "恶毒继母/婆家打脸"
+            ],
             "heat_score": 91,
-            "heat_label": "全网播放破10亿智谋爆款",
-            "plot_hook": "女主手握复仇名单联手落魄闺蜜，双强智谋攻略京圈首富，层层设局清算旧仇。",
+            "heat_label": "抖音全网播放破10亿智谋爆款",
+            "plot_hook": "女主手握复仇名单联手落魄闺蜜，双强智谋攻略首富层层设局清算旧仇。",
             "us_adaptation": {
               "us_title_idea": "A Checklist to Ruin the Manhattan Elite（手握复仇名单攻略曼哈顿首富）",
-              "identity_setting_swap": "纽约上东区名利场，女主与被家族除名的天才黑客闺蜜双剑合璧，逐一划掉复仇名单上的仇人。",
-              "opening_hook_15s": "壁炉火焰跳动，红笔划掉名单上第一个名字，她抬眼望向落地窗外亮着灯的帝国大厦顶层。",
-              "horizontal_pacing_note": "双女主群像+权谋博弈非常适合横屏双人构图，高级感媲美《绯闻女孩》暗黑版。"
+              "identity_setting_swap": "纽约上东区名利场，双女主联手天才黑客逐一划掉复仇名单。",
+              "opening_hook_15s": "红笔划掉第一个仇人名字，窗外正是帝国大厦亮灯顶层。",
+              "horizontal_pacing_note": "暗黑版《绯闻女孩》高级感横屏群像。"
             }
           }
         ]
@@ -3370,27 +4539,162 @@
         "target_count": 15,
         "actual_count": 15,
         "platform_split": {
-          "红果短剧": 5,
-          "河马剧场": 5,
-          "抖音": 5
+          "红果短剧": 8,
+          "抖音": 7
         },
         "dramas": [
           {
-            "title": "流星",
+            "title": "执笔",
             "platform": "红果短剧",
             "genres": [
               "悬疑穿越",
+              "大女主",
+              "重生"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "狼人/阿尔法/奇幻"
+            ],
+            "heat_score": 91,
+            "heat_label": "高口碑觉醒逆命代表作",
+            "plot_hook": "女主惊觉自己只是小说里注定悲惨的恶毒女配，抢过命运之笔亲手重写结局。",
+            "us_adaptation": {
+              "us_title_idea": "The Villainess Stole the Author's Pen（恶毒女配抢过作者之笔重写命运）",
+              "identity_setting_swap": "欧美奇幻宫廷/豪门小说觉醒设定，女配拒绝当工具人当众撕毁剧本。",
+              "opening_hook_15s": "半空中突然浮现金色命运文字判她今晚惨死，她伸手一把扯碎文字冷笑改写。",
+              "horizontal_pacing_note": "高概念视觉特效非常适合YouTube横屏吸睛封面。"
+            }
+          },
+          {
+            "title": "引她入室",
+            "platform": "红果短剧",
+            "genres": [
+              "出轨",
+              "悬疑穿越",
+              "重逢复仇"
+            ],
+            "tropes": [
+              "出轨背叛反杀",
+              "恶毒继母/婆家打脸"
+            ],
+            "heat_score": 92,
+            "heat_label": "红果现象级女性反杀复仇爆款",
+            "plot_hook": "全职太太发现丈夫出轨转移巨额资产后，反向联合聪明保姆与神秘帮手设局反杀。",
+            "us_adaptation": {
+              "us_title_idea": "I Hired My Husband's Karma（我请来的保姆亲手葬送出轨丈夫）",
+              "identity_setting_swap": "比佛利山庄豪宅：高智商主妇与神秘女管家联手做局，反吞渣夫与情妇转移的信托。",
+              "opening_hook_15s": "她亲手替丈夫系好领带微笑送出门，转身对保姆轻声说：“开始第二步。”",
+              "horizontal_pacing_note": "《消失的爱人》式悬疑配乐，反转密集无尿点。"
+            }
+          },
+          {
+            "title": "家里家外",
+            "platform": "红果短剧",
+            "genres": [
+              "亲情",
+              "年代",
+              "都市"
+            ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "萌宝/弃婴/带球跑"
+            ],
+            "heat_score": 95,
+            "heat_label": "红果年度口碑亲情天花板（播放破10亿）",
+            "plot_hook": "八十年代重组家庭充满温暖与坚韧，用真实烟火气与护短亲情戳中全网泪点。",
+            "us_adaptation": {
+              "us_title_idea": "Blended Under One Warm Roof (1988)（八十年代重组之家的温暖守护）",
+              "identity_setting_swap": "1988年美国宾州小镇，善良单亲厨娘与老实工人重组家庭共同抗击外界偏见。",
+              "opening_hook_15s": "暴雨夜两个孩子浑身湿透躲在屋檐下，她推开木门递出热汤：“以后这就是你们家。”",
+              "horizontal_pacing_note": "胶片暖色调+美式民谣，直击YouTube家庭治愈受众。"
+            }
+          },
+          {
+            "title": "修仙满级回现代，我让全家横着走",
+            "platform": "红果短剧",
+            "genres": [
+              "玄幻",
+              "逆袭",
+              "都市"
+            ],
+            "tropes": [
+              "狼人/阿尔法/奇幻",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 94,
+            "heat_label": "红果热播榜热度6338万（TOP8）",
+            "plot_hook": "满级强者重返现代都市，遭势利亲戚轻视后以绝对实力降维打脸、护全家周全。",
+            "us_adaptation": {
+              "us_title_idea": "Godlike Heir Returns to Rule the City（逆天继承人归来主宰都市）",
+              "identity_setting_swap": "芝加哥家族庄园，东方修仙转为古老星象能量与徒手控场奇观。",
+              "opening_hook_15s": "势利堂哥砸碎旧木牌瞬间，整栋大厦吊灯轰然震碎，他单手凌空接住水晶杯。",
+              "horizontal_pacing_note": "16:9宽屏呈现城市天际线级冲击波好莱坞视效。"
+            }
+          },
+          {
+            "title": "老千",
+            "platform": "红果短剧",
+            "genres": [
+              "逆袭",
               "重逢复仇",
+              "商战"
+            ],
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "出轨背叛反杀"
+            ],
+            "heat_score": 93,
+            "heat_label": "红果男频高分口碑爽剧",
+            "plot_hook": "曾因赌局家破人亡的天才主角隐忍多年，以反千设局亲手掀翻幕后黑庄集团。",
+            "us_adaptation": {
+              "us_title_idea": "The Card Shark's Final Trap in Vegas（拉斯维加斯反千者的终极杀局）",
+              "identity_setting_swap": "拉斯维加斯地下牌局，失踪十年的算牌天才化身普通荷官潜入仇敌赌场反杀。",
+              "opening_hook_15s": "全场嘲笑他只剩最后一个筹码，他闭眼翻开底牌瞬间让赌场老板当场瘫软。",
+              "horizontal_pacing_note": "《十一罗汉》级横屏悬疑博弈质感，高潮反转密布。"
+            }
+          },
+          {
+            "title": "东北爱情往事：闪婚玫瑰",
+            "platform": "红果短剧",
+            "genres": [
+              "闪婚",
+              "年代",
               "心动拉扯"
             ],
-            "heat_score": 87,
-            "heat_label": "红果高热悬疑复仇拉扯",
-            "plot_hook": "真假身份谜局与宿命重逢交织，男主女主亦敌亦友试探拉扯，共同揭开旧案真相。",
+            "tropes": [
+              "契约闪婚/替嫁",
+              "黑帮教父/禁忌恋"
+            ],
+            "heat_score": 93,
+            "heat_label": "红果口碑黑马（数日破2.8亿）",
+            "plot_hook": "90年代逃婚女子被硬汉救下，签下三年契约闪婚，在时代浪潮与烟火日常中相守。",
             "us_adaptation": {
-              "us_title_idea": "Meteor: Love Inside the Murder Case（流星：谋杀案里的危险心动）",
-              "identity_setting_swap": "纽约悬疑调查记者 × 疑点重重的财阀继承人，暴雨夜凶案现场双强交锋。",
-              "opening_hook_15s": "警戒线外她举起相机偷拍，凶手遗落的怀表竟与他手腕上的家族纹章一模一样。",
-              "horizontal_pacing_note": "每10分钟抛出一个新线索反转，用好莱坞悬疑惊悚声效拉高完播率。"
+              "us_title_idea": "1992 Runaway Bride and the Mechanic（九零年代逃婚新娘闪婚修车硬汉）",
+              "identity_setting_swap": "1992年俄亥俄工业小镇，逃婚护士 × 退伍修车硬汉假结婚共渡寒冬。",
+              "opening_hook_15s": "雨夜公路她拎破婚纱拦下皮卡，硬汉递来毛巾和结婚申请：“躲风头可以，当假夫妻。”",
+              "horizontal_pacing_note": "复古胶片颗粒感+蓝调配乐打造公路浪漫电影。"
+            }
+          },
+          {
+            "title": "一品布衣",
+            "platform": "红果短剧",
+            "genres": [
+              "逆袭",
+              "古风",
+              "重生"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 93,
+            "heat_label": "红果男频长篇高热爆款",
+            "plot_hook": "现代工程师魂穿古代寒门布衣，从底层挣扎崛起护家人、破权谋、登顶巅峰。",
+            "us_adaptation": {
+              "us_title_idea": "An Engineer Reborn in a Broken Kingdom（现代工程师穿越废土王国逆袭）",
+              "identity_setting_swap": "欧美中世纪领主城堡背景，落魄工匠靠现代工程与商业头脑从贫民逆袭成公爵。",
+              "opening_hook_15s": "城门税吏当众踢翻他的破木车，下一秒他掏出简易水车图纸震住微服巡查的公主。",
+              "horizontal_pacing_note": "爽感阶梯递进，欧美古装/奇幻男频受众通吃。"
             }
           },
           {
@@ -3401,176 +4705,40 @@
               "头目",
               "将军"
             ],
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "黑帮教父/禁忌恋"
+            ],
             "heat_score": 93,
             "heat_label": "红果热播榜热度6210万（TOP9）",
             "plot_hook": "底层小兵从炮灰一路血战突围，打破阶层封锁最终夺权封王。",
             "us_adaptation": {
               "us_title_idea": "From Street Fighter to Underground King（从街头拳手到地下之王）",
-              "identity_setting_swap": "底特律地下拳馆与跨国私人安保帝国，军功体系改为暗网安保权位阶梯晋升。",
-              "opening_hook_15s": "黑雨夜百名黑衣保镖齐刷刷单膝跪地让出红毯，切字幕“72小时前”他正被踩在泥水笼斗场。",
-              "horizontal_pacing_note": "倒叙冷开场抓死YouTube前30秒留存，打斗采用硬核快剪特写克制血腥。"
+              "identity_setting_swap": "底特律地下拳馆与跨国安保帝国，军功体系改为安保权位晋升。",
+              "opening_hook_15s": "黑雨夜百名保镖齐刷刷跪地让出红毯，黑屏“72小时前”他被踩在泥水笼斗场。",
+              "horizontal_pacing_note": "倒叙冷开场抓死YouTube前30秒留存。"
             }
           },
           {
-            "title": "重生90之逆袭女神",
-            "platform": "红果短剧",
-            "genres": [
-              "重生",
-              "年代",
-              "逆袭"
-            ],
-            "heat_score": 92,
-            "heat_label": "2026开年年代商战爆款",
-            "plot_hook": "女主携前世记忆回到90年代抢先创业，从地摊做到商业帝国，手撕渣男绿茶逆天改命。",
-            "us_adaptation": {
-              "us_title_idea": "Reborn in 1995 to Own Wall Street（重生1995：我要买下整条华尔街）",
-              "identity_setting_swap": "被前夫卷款抛弃的女会计重生回1995年硅谷与互联网泡沫前夜，抢先布局科技股与电商仓。",
-              "opening_hook_15s": "医院签字板上她刚闭眼，下一秒惊醒在1995年出租屋，窗外前夫正求她抵押房子赌骗局股票。",
-              "horizontal_pacing_note": "用“1995老式CRT行情屏→纽约摩天楼落地窗”的横屏转场可视化财富跃迁爽感。"
-            }
-          },
-          {
-            "title": "孤客寻命",
-            "platform": "红果短剧",
-            "genres": [
-              "玄幻",
-              "扮猪吃虎",
-              "逆袭"
-            ],
-            "heat_score": 91,
-            "heat_label": "红果男频漫剧榜TOP1（90亿播）",
-            "plot_hook": "看似病弱短命的边缘少年隐藏绝世命格，一路扮猪吃虎破局杀敌逆转死局。",
-            "us_adaptation": {
-              "us_title_idea": "The Cursed Boy With God's Watch（被诅咒少年手握神之怀表）",
-              "identity_setting_swap": "哥特风欧美异能学院，全校嘲笑的“零魔力病弱生”实为唯一能暂停时间并反转死咒之人。",
-              "opening_hook_15s": "沙漏流尽众人都以为他必死，他咳嗽着擦去嘴角水渍，轻轻拨动怀表让整座竞技场倒流十秒。",
-              "horizontal_pacing_note": "适合AI仿真人/动态漫横屏电影，高概念设定最抓YouTube男性核心受众。"
-            }
-          },
-          {
-            "title": "公司负债十亿，妻子却让他掌权",
-            "platform": "红果短剧",
-            "genres": [
-              "都市",
-              "商战",
-              "逆袭"
-            ],
-            "heat_score": 90,
-            "heat_label": "红果真人新剧榜热度4549万",
-            "plot_hook": "被轻视的丈夫临危受命接盘濒死集团，以隐藏商业天赋力挽狂澜反杀股东。",
-            "us_adaptation": {
-              "us_title_idea": "Bankrupt Firm Gave the Janitor the Keys（十亿负债公司把钥匙交给了保洁）",
-              "identity_setting_swap": "旧金山濒临破产的家族科技集团，董事会嘲笑女主把总裁印章交给了“没名分的丈夫”。",
-              "opening_hook_15s": "债主带人查封大楼现场，男主把一枚黑色U盘插进投影仪，三分钟内让所有唱衰高管股价腰斩。",
-              "horizontal_pacing_note": "用金融大屏数据暴跌暴涨的横屏视觉奇观替代枯燥口头商战对白。"
-            }
-          },
-          {
-            "title": "囚心",
-            "platform": "河马剧场",
-            "genres": [
-              "虐恋",
-              "悬疑穿越",
-              "破镜重圆"
-            ],
-            "heat_score": 88,
-            "heat_label": "河马82集虐恋悬疑爆款",
-            "plot_hook": "女主曾遭囚禁重创，获救后又因深层误会被男主冷落伤害，真相大白后开启极致追悔。",
-            "us_adaptation": {
-              "us_title_idea": "Caged Truth, Broken Vows（囚笼真相与破碎誓言）",
-              "identity_setting_swap": "太平洋孤岛悬疑宅邸：失踪三年归来的未婚妻遭家族怀疑，唯有男主在揭开绑架真相后崩塌忏悔。",
-              "opening_hook_15s": "暴雨雷光照亮地下室铁门，她浑身发抖缩在角落，推门进来的男人却冷冷丢下验伤报告。",
-              "horizontal_pacing_note": "注意欧美雷区：男主悔改线需严控“零家暴零羞辱”，将冲突转为信息差误会与外部凶手设局。"
-            }
-          },
-          {
-            "title": "丈夫的陷阱",
-            "platform": "河马剧场",
-            "genres": [
-              "出轨",
-              "悬疑穿越",
-              "重逢复仇"
-            ],
-            "heat_score": 87,
-            "heat_label": "河马高热婚姻悬疑复仇",
-            "plot_hook": "看似模范婚姻实则暗藏杀局，妻子识破丈夫与闺蜜联合骗保阴谋后将计就计。",
-            "us_adaptation": {
-              "us_title_idea": "My Husband's Perfect Life Insurance Trap（模范丈夫的完美骗保杀局）",
-              "identity_setting_swap": "佛罗里达海滨别墅，妻子无意发现丈夫替自己偷偷加购千万意外险且刹车油管被人为动过。",
-              "opening_hook_15s": "丈夫温柔替她系上安全带微笑挥手，她在后视镜里看见他手机弹出“已出发，准备动手”。",
-              "horizontal_pacing_note": "经典好莱坞家庭惊悚片质感，悬念钩子密集，完播率极其优秀。"
-            }
-          },
-          {
-            "title": "猛虎出山，我的女儿你也敢碰",
-            "platform": "河马剧场",
-            "genres": [
-              "亲情",
-              "萌宝",
-              "逆袭"
-            ],
-            "heat_score": 92,
-            "heat_label": "河马剧场爆款护娃父爱爽剧",
-            "plot_hook": "隐退巅峰强者为守护亲生女儿重出江湖，女儿遭霸凌羞辱瞬间触发雷霆反击。",
-            "us_adaptation": {
-              "us_title_idea": "Nobody Touches My Daughter（谁敢动我的女儿）",
-              "identity_setting_swap": "美国退伍特战老兵在修车厂隐姓埋名，女儿在贵族学校被霸凌住院后，他重新拨通五角大楼暗线。",
-              "opening_hook_15s": "医院走廊上校董嚣张把医药费支票扔地上，父亲摘下满是油污的手套，袖口露出传奇特战勋章刺青。",
-              "horizontal_pacing_note": "硬汉护女+《飓风营救》式压迫感横屏剪辑，天然契合欧美男频爆款偏好。"
-            }
-          },
-          {
-            "title": "帝",
-            "platform": "河马剧场",
-            "genres": [
-              "玄幻",
-              "重逢复仇",
-              "逆袭"
-            ],
-            "heat_score": 92,
-            "heat_label": "河马102集常青复仇爆款",
-            "plot_hook": "遭灭门陷害的男主历经磨难登顶绝世巅峰，归来见家人受辱随即铁血复仇。",
-            "us_adaptation": {
-              "us_title_idea": "The Exiled King Returns for Blood（被放逐的王者归来清算）",
-              "identity_setting_swap": "架空欧美帝国王室，男主被陷害流放极北冰原三年觉醒王血，率铁骑踏破王城救出妻妹。",
-              "opening_hook_15s": "刑场断头台前铁骑踏雪破门，黑袍男人摘下面具，敌国将军吓得当场跌落马下。",
-              "horizontal_pacing_note": "强史诗冷峻色调，横屏远景展现铁骑与大殿对峙，每15分钟一段高燃破关。"
-            }
-          },
-          {
-            "title": "我的巅峰人生",
-            "platform": "河马剧场",
-            "genres": [
-              "马甲",
-              "扮猪吃虎",
-              "逆袭"
-            ],
-            "heat_score": 90,
-            "heat_label": "河马97集高播男频常青榜",
-            "plot_hook": "顶豪继承人为家族试炼伪装成贫困生受尽白眼，身份揭晓瞬间开启全员跪舔打脸。",
-            "us_adaptation": {
-              "us_title_idea": "The Broke Intern Actually Owns the Tower（那个穷实习生其实是整栋楼的主人）",
-              "identity_setting_swap": "纽约曼哈顿摩天楼投行实习生，穿打折西装挤地铁被富二代同事踩踏，季度大会上亲自接管主席位。",
-              "opening_hook_15s": "总监把咖啡泼在穷实习生旧鞋上逼他辞职，下一秒物业总监冲进会议室颤抖着递出整栋大厦转让权。",
-              "horizontal_pacing_note": "“穷酸工位 vs 顶层全景总裁办”横屏视觉反差强烈，百试百灵的欧美高点击母题。"
-            }
-          },
-          {
-            "title": "女儿在楼道里啃馒头，我不忍了",
+            "title": "知道我身份后你哭什么",
             "platform": "抖音",
             "genres": [
-              "亲情",
-              "萌宝",
+              "马甲",
+              "都市",
               "逆袭"
             ],
-            "heat_score": 95,
-            "heat_label": "抖音亲情虐心爆款（热度5.6亿+）",
-            "plot_hook": "出差归来的家长惊见年幼女儿被恶毒亲属关在门外啃冷馒头，瞬间爆发雷霆反击。",
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "出轨背叛反杀"
+            ],
+            "heat_score": 96,
+            "heat_label": "DataEye抖音端原生月榜TOP1（月增2亿）",
+            "plot_hook": "主角隐身守护伴侣惨遭嫌弃背叛，亮出顶级真实身份后对方痛哭悔恨为时已晚。",
             "us_adaptation": {
-              "us_title_idea": "Found My Daughter Eating Bread in the Cold Hallway（看见女儿蹲在冷楼道啃面包，我彻底不忍了）",
-              "identity_setting_swap": "芝加哥公寓楼道：刚从海外回来的母亲看见女儿被继母锁在门外吃冷硬面包，里面正开生日派对。",
-              "opening_hook_15s": "推开安全门她愣住——穿破薄衫的小女孩瑟瑟发抖抱着一块冷面包，一墙之隔却传来笑声与生日歌。",
-              "horizontal_pacing_note": "严格守住欧美红线（零直接暴力虐童，只用门内外冷暖对比与冷面包视觉冲击引爆愤怒）。"
+              "us_title_idea": "Too Late to Cry Once You Know Who I Am（知道我的身份后你哭什么）",
+              "identity_setting_swap": "硅谷创投圈：隐形投资人丈夫被踢出门，十分钟后坐上融资大会主评审椅。",
+              "opening_hook_15s": "前妻把旧行李箱踹下台阶，下一秒她跪求的神秘金主摘下墨镜。",
+              "horizontal_pacing_note": "极致悔恨美学，中段一次性揭晓全场石化。"
             }
           },
           {
@@ -3581,14 +4749,62 @@
               "都市",
               "逆袭"
             ],
+            "tropes": [
+              "隐形首富/装穷掉马",
+              "出轨背叛反杀"
+            ],
             "heat_score": 95,
             "heat_label": "DataEye端原生月增2亿（累计2.9亿）",
-            "plot_hook": "前任嫌贫爱富攀附假阔少，主角不再隐藏顶级身家，当场让假阔少与前任双双破产崩溃。",
+            "plot_hook": "前任嫌贫爱富攀附假阔少，主角不再隐藏顶级身家当场让二人破产崩溃。",
             "us_adaptation": {
-              "us_title_idea": "She Chose the Fake Rich Guy Over the Owner（她甩了我选假富二代，结果我是庄园主人）",
-              "identity_setting_swap": "迈阿密游艇派对，前女友挽着炫富租车男羞辱低调男主，结果男主才是游艇俱乐部与车队幕后老板。",
-              "opening_hook_15s": "假阔少举着租来的劳斯莱斯钥匙大笑嘲讽，俱乐部总经理快步鞠躬：“先生，您刚批了那辆车的收回令。”",
-              "horizontal_pacing_note": "直爽打脸无尿点，节奏紧凑适配10–15分钟YouTube高留存合集。"
+              "us_title_idea": "She Chose the Fake Rich Guy Over the Owner（她甩我选假富二代，结果我是庄园主人）",
+              "identity_setting_swap": "迈阿密游艇派对，前女友挽炫富租车男羞辱低调男主，结果男主才是车队老板。",
+              "opening_hook_15s": "假阔少举租来的劳斯莱斯钥匙嘲讽，经理躬身：“先生，您刚批了收回令。”",
+              "horizontal_pacing_note": "直爽打脸无尿点，节奏紧凑适合10–15分钟爆款。"
+            }
+          },
+          {
+            "title": "女儿在楼道里啃馒头，我不忍了",
+            "platform": "抖音",
+            "genres": [
+              "亲情",
+              "萌宝",
+              "逆袭"
+            ],
+            "tropes": [
+              "萌宝/弃婴/带球跑",
+              "恶毒继母/婆家打脸"
+            ],
+            "heat_score": 95,
+            "heat_label": "抖音亲情虐心爆款（热度5.6亿+）",
+            "plot_hook": "出差归来的家长惊见年幼女儿被恶毒亲属关在门外啃冷馒头，瞬间雷霆反击。",
+            "us_adaptation": {
+              "us_title_idea": "Found My Daughter Eating Bread in the Cold Hallway（看见女儿冷楼道啃面包我不忍了）",
+              "identity_setting_swap": "芝加哥公寓楼道：刚归国的母亲见女儿被继母锁门外，门内正开生日派对。",
+              "opening_hook_15s": "穿薄衫的小女孩抱冷面包发抖，一墙之隔却传来笑声与生日歌。",
+              "horizontal_pacing_note": "严守零直接暴力虐童红线，用冷暖门内外对比引爆愤怒。"
+            }
+          },
+          {
+            "title": "我在八零年代当后妈",
+            "platform": "抖音",
+            "genres": [
+              "年代",
+              "闪婚",
+              "大女主"
+            ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "契约闪婚/替嫁"
+            ],
+            "heat_score": 95,
+            "heat_label": "抖音现象级年代大女主爆款（单日充值破2000万）",
+            "plot_hook": "现代女大学生穿回八零年代当后妈，嘴毒手稳手撕极品亲戚并征服帅气养猪场老板。",
+            "us_adaptation": {
+              "us_title_idea": "1985 Stepmom Rules the Ranch（穿越1985农场后妈整顿全家）",
+              "identity_setting_swap": "1985年美国蒙大拿州牧场，都市女孩嫁给憨厚帅气农场主，霸气护住继子继女。",
+              "opening_hook_15s": "贪婪亲戚上门抢地契，新后妈拎起铸铁锅挡门前一步不让。",
+              "horizontal_pacing_note": "明媚西部牧场风+爽快嘴替喜剧，欧美老少咸宜。"
             }
           },
           {
@@ -3599,50 +4815,62 @@
               "都市",
               "逆袭"
             ],
+            "tropes": [
+              "恶毒继母/婆家打脸",
+              "隐形首富/装穷掉马"
+            ],
             "heat_score": 94,
             "heat_label": "抖音热播单周增1.4亿（累计15.7亿+）",
-            "plot_hook": "性格泼辣果断的大女主整顿烂摊子家庭，把混账亲戚收拾得服服帖帖带着全家发家致富。",
+            "plot_hook": "性格果断的大女主整顿烂摊子家庭，把混账亲戚收拾得服服帖帖发家致富。",
             "us_adaptation": {
               "us_title_idea": "The Boss Wife Takes Over the Chaos（硬核主妇亲自接管一团糟的家）",
-              "identity_setting_swap": "美国中产郊区家庭，一直被吸血的家庭主妇觉醒接管丈夫濒危汽修连锁店，铁腕清退偷懒小叔子。",
-              "opening_hook_15s": "小叔子翘着腿伸手要零花钱，她直接把财务账本和一把铁扳手拍在桌上：“明天起干活领薪，不然滚。”",
-              "horizontal_pacing_note": "市井爽感极强、台词干脆利落，非常讨喜欧美大众家庭观众。"
+              "identity_setting_swap": "美国中产郊区主妇觉醒接管汽修连锁店，铁腕清退偷懒小叔子。",
+              "opening_hook_15s": "小叔子翘腿伸手要钱，她把账本和铁扳手拍在桌上：“干活领薪，不然滚。”",
+              "horizontal_pacing_note": "台词干脆利落，极具美式家庭喜剧爽感。"
             }
           },
           {
-            "title": "重生后我报复了渣男全家",
+            "title": "双面千金归来",
+            "platform": "抖音",
+            "genres": [
+              "千金",
+              "重逢复仇",
+              "豪门"
+            ],
+            "tropes": [
+              "真假千金/流落继承人",
+              "隐形首富/装穷掉马"
+            ],
+            "heat_score": 90,
+            "heat_label": "抖音真假千金高热爆款",
+            "plot_hook": "曾被抛弃的真千金带着多重顶级马甲强势归来，把冒牌假千金彻底踩在脚下。",
+            "us_adaptation": {
+              "us_title_idea": "The Rejected Daughter Owns the Gala（被赶出家门的真千金掌控晚宴）",
+              "identity_setting_swap": "旧金山慈善晚宴，假千金当众羞辱，却被顶级拍卖师喊出女主才是幕后主人。",
+              "opening_hook_15s": "保安伸手赶人之际，拍卖台大屏突然亮起她的神秘家族徽章。",
+              "horizontal_pacing_note": "宴会大厅横屏群像戏最具戏剧张力。"
+            }
+          },
+          {
+            "title": "重生之我在豪门当团宠",
             "platform": "抖音",
             "genres": [
               "重生",
-              "出轨",
-              "重逢复仇"
+              "团宠",
+              "豪门"
+            ],
+            "tropes": [
+              "重生/二世改命",
+              "真假千金/流落继承人"
             ],
             "heat_score": 89,
-            "heat_label": "抖音80集高热复仇大剧",
-            "plot_hook": "前世被渣男全家吸干榨净悲惨离世，重生回到婚前第一天果断断舍离并反手掀翻全家。",
+            "heat_label": "抖音重生甜宠爆款",
+            "plot_hook": "前世被骗惨死的真千金重生后直接认祖归宗，被全家五个大佬哥哥宠上天。",
             "us_adaptation": {
-              "us_title_idea": "Reborn to Expose My Fiancé's Greedy Family（重生回订婚前，我曝光渣男贪婪全家）",
-              "identity_setting_swap": "芝加哥医院惊醒回到婚前一个月，女主收回房产首付与联合担保，冷眼看渣男全家狗咬狗崩盘。",
-              "opening_hook_15s": "她微笑把香槟倒进准婆婆手里，下一秒手机弹出“全部共同账户已冻结”提示音。",
-              "horizontal_pacing_note": "每10分钟完成一次“反派伸手→当场打断”的快节奏正反馈。"
-            }
-          },
-          {
-            "title": "期满之日，举世皆惊",
-            "platform": "抖音",
-            "genres": [
-              "马甲",
-              "重逢复仇",
-              "都市"
-            ],
-            "heat_score": 88,
-            "heat_label": "全网高热隐忍归来复仇",
-            "plot_hook": "为履行承诺隐姓埋名受屈三年，契约期满之日顶级权势集结降临震翻全城。",
-            "us_adaptation": {
-              "us_title_idea": "When My Three-Year Vow Ends, They All Kneel（三年隐忍期满，全城权贵齐跪）",
-              "identity_setting_swap": "西雅图：退伍暗影顾问为报救命恩隐藏身份当三年普通女婿，离婚日也是保密协议解除日。",
-              "opening_hook_15s": "日历撕下最后一张“365天”，岳母刚把离婚纸拍脸上，天空中三架黑色直升机同时压低盘旋。",
-              "horizontal_pacing_note": "横屏极佳的倒计时悬念感与直升机/车队收场史诗感。"
+              "us_title_idea": "Reborn Heiress Spoiled by Five Mafia Brothers（重生真千金被五个大佬哥哥宠翻）",
+              "identity_setting_swap": "芝加哥豪门家族五兄弟集体护短，谁敢欺负妹妹直接封杀。",
+              "opening_hook_15s": "重生回到孤儿院门口，五辆防弹豪车同时停下接她回家。",
+              "horizontal_pacing_note": "爽甜节奏明快，适合轻松连看。"
             }
           }
         ]
