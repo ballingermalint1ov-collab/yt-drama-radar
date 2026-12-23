@@ -44,6 +44,7 @@ SNAPSHOTS_DIR = DATA_DIR / "snapshots"
 EXT_DIR = ROOT_DIR / "chrome-extension"
 
 SEED_KEYWORDS_PATH = SCRAPER_DIR / "seed_keywords.json"
+SEED_CHANNELS_PATH = SCRAPER_DIR / "seed_channels.json"
 DOMESTIC_POOL_PATH = SCRAPER_DIR / "domestic_pool.json"
 CHANNELS_POOL_PATH = DATA_DIR / "channels_pool.json"
 
@@ -81,6 +82,7 @@ SP_WEEK_LONG_VIEWS = make_sp_params(sort=3, upload_date=3, duration=2)  # >20m, 
 SP_WEEK_MED_VIEWS = make_sp_params(sort=3, upload_date=3, duration=3)   # 4-20m, week, views
 SP_TODAY_VIEWS = make_sp_params(sort=3, upload_date=2, duration=0)      # today, views
 SP_TODAY_LONG_VIEWS = make_sp_params(sort=3, upload_date=2, duration=2) # >20m, today, views
+SP_MONTH_LONG_VIEWS = make_sp_params(sort=3, upload_date=4, duration=2) # >20m, month, views
 
 
 def load_json(path: Path, default: Any = None) -> Any:
@@ -965,36 +967,35 @@ def build_domestic_top3_adaptation(
     top3_genres: list[str],
     domestic_pool: list[dict[str, Any]],
 ) -> dict[str, Any]:
-    platforms = ["红果短剧", "河马剧场", "抖音"]
+    # Strictly 红果短剧 + 抖音 only (河马剧场 removed)
+    quotas = [("红果短剧", 8), ("抖音", 7)]
     used_titles: set[str] = set()
     groups: list[dict[str, Any]] = []
 
+    clean_pool = [d for d in domestic_pool if d.get("platform") in {"红果短剧", "抖音"}]
     for rank_idx, target_genre in enumerate(top3_genres[:3], start=1):
         selected: list[dict[str, Any]] = []
-        platform_counts: dict[str, int] = {p: 0 for p in platforms}
+        platform_counts: dict[str, int] = {"红果短剧": 0, "抖音": 0}
 
-        # Score pool items for this genre: exact primary match first, then secondary tag match, then broad fallback
-        for plat in platforms:
+        for plat, quota in quotas:
             exact = [
-                d for d in domestic_pool
+                d for d in clean_pool
                 if d.get("platform") == plat
                 and d.get("title") not in used_titles
                 and target_genre in (d.get("genres") or [])
             ]
-            # Sort primary tag match first
             exact.sort(key=lambda d: (0 if (d.get("genres") or [""])[0] == target_genre else 1, -int(d.get("heat_score", 0))))
-            picks = exact[:5]
+            picks = exact[:quota]
 
-            if len(picks) < 5:
-                # Try related cluster matching
+            if len(picks) < quota:
                 related = [
-                    d for d in domestic_pool
+                    d for d in clean_pool
                     if d.get("platform") == plat
                     and d.get("title") not in used_titles
                     and d not in picks
                 ]
                 related.sort(key=lambda d: -int(d.get("heat_score", 0)))
-                picks.extend(related[: 5 - len(picks)])
+                picks.extend(related[: quota - len(picks)])
 
             for item in picks:
                 used_titles.add(item["title"])
@@ -1014,9 +1015,276 @@ def build_domestic_top3_adaptation(
 
     total_dramas = sum(g["actual_count"] for g in groups)
     return {
-        "basis": "基于 YouTube 近 7 天（主盘）最爆火前三题材匹配国内红果短剧 / 河马剧场 / 抖音高热爆剧",
+        "basis": "基于 YouTube 近 7 天（主盘）最爆火前三题材匹配国内红果短剧（8部）+ 抖音（7部）高热爆剧（已移除河马剧场）",
         "total_dramas": total_dramas,
         "groups": groups,
+    }
+
+
+def extract_plot_dna(item: dict[str, Any], seed_cfg: dict[str, Any]) -> list[str]:
+    tropes_cfg: dict[str, Any] = seed_cfg.get("plot_dna_tropes") or {}
+    text = f"{item.get('title', '')} {item.get('synopsis', '')} {' '.join(item.get('genres') or [])}"
+    hits: list[tuple[int, str]] = []
+    for name, info in tropes_cfg.items():
+        pts = 0
+        for pat in (info.get("patterns") or []):
+            try:
+                if re.search(pat, item.get("title", ""), re.I):
+                    pts += 3
+                elif re.search(pat, text, re.I):
+                    pts += 1
+            except re.error:
+                continue
+        if pts > 0:
+            hits.append((pts, name))
+    hits.sort(key=lambda x: (-x[0], x[1]))
+    return [name for _, name in hits[:4]] or ["冷面霸总破防"]
+
+
+def scrape_cn_mirror_hits(
+    session: requests.Session,
+    cn_query: str,
+    platform_hint: str,
+    tropes: list[str],
+    genres: list[str],
+) -> list[dict[str, Any]]:
+    """Live-search YouTube Chinese short-drama mirrors for hottest 红果/抖音 dramas."""
+    out: list[dict[str, Any]] = []
+    try:
+        payload = {
+            "context": {
+                "client": {
+                    "clientName": "WEB",
+                    "clientVersion": "2.20260101.00.00",
+                    "hl": "en",
+                    "gl": "HK",
+                }
+            },
+            "query": cn_query,
+            "params": SP_MONTH_LONG_VIEWS,
+        }
+        data = innertube_post(session, "search", payload, timeout=10)
+        renderers: list[dict[str, Any]] = []
+        extract_video_renderers(
+            data.get("contents", {}).get("twoColumnSearchResultsRenderer", {}),
+            renderers,
+        )
+        for v in renderers[:10]:
+            vid = v.get("videoId")
+            if not vid:
+                continue
+            raw_title = "".join(r.get("text", "") for r in (v.get("title") or {}).get("runs", [])).strip()
+            if not re.search(r"[\u4e00-\u9fff]", raw_title):
+                continue
+            if re.search(r"(解说|盘点|教程|新闻|banned|harsh\s*truths|分析|测评|怎么拍)", raw_title, re.I):
+                continue
+            views_txt = (v.get("viewCountText") or {}).get("simpleText", "")
+            views = parse_view_count_text(views_txt)
+            if views < 10000:
+                continue
+            pub_txt = (v.get("publishedTimeText") or {}).get("simpleText", "")
+            book_match = re.search(r"《([^《》]{2,20})》", raw_title)
+            clean_title = book_match.group(1).strip() if book_match else re.sub(r"【[^】]*】|\s*#.*$", "", raw_title).strip()[:28]
+            plat = platform_hint
+            if "红果" in raw_title or "紅果" in raw_title:
+                plat = "红果短剧"
+            elif "抖音" in raw_title:
+                plat = "抖音"
+            out.append(
+                {
+                    "title": clean_title,
+                    "platform": plat,
+                    "source_type": "实时抓取",
+                    "ref_url": f"https://www.youtube.com/watch?v={vid}",
+                    "views": views,
+                    "heat_score": min(99, 75 + int(min(24, views / 50000))),
+                    "heat_label": f"实时热播 {format_views(views)}（{pub_txt or '近1月'}）",
+                    "genres": genres[:3],
+                    "tropes": tropes[:3],
+                    "plot_hook": raw_title[:85],
+                    "us_adaptation": {
+                        "us_title_idea": f"US Adaptation of '{clean_title}'（对标爆款实时美式改编）",
+                        "identity_setting_swap": f"保留「{' / '.join(tropes[:2])}」核心爽点，角色与场地100%替换为纯美都市/庄园/职场环境。",
+                        "opening_hook_15s": "提炼原片前30秒最强情绪冲突做0–3秒静音可视大钩子。",
+                        "horizontal_pacing_note": "适配16:9横屏长片，每10–12分钟设一次打脸或反转小高潮。",
+                    },
+                }
+            )
+    except Exception:
+        pass
+    return out
+
+
+def scrape_gnews_hot_titles(session: requests.Session) -> list[dict[str, Any]]:
+    """Fetch recent Chinese industry news RSS for newly trending 红果/抖音 drama titles."""
+    out: list[dict[str, Any]] = []
+    try:
+        q = requests.utils.quote("红果短剧 热播榜 OR 抖音短剧 爆款")
+        r = session.get(
+            f"https://news.google.com/rss/search?q={q}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+            headers=WEB_HEADERS,
+            timeout=8,
+        )
+        if not r.ok or not r.text:
+            return out
+        root = ET.fromstring(r.text)
+        seen: set[str] = set()
+        for item in root.findall("./channel/item")[:20]:
+            title_el = item.find("title")
+            link_el = item.find("link")
+            pub_el = item.find("pubDate")
+            headline = (title_el.text or "").strip() if title_el is not None else ""
+            if not headline:
+                continue
+            plat = "红果短剧" if "红果" in headline else ("抖音" if "抖音" in headline else "红果短剧")
+            for m in re.findall(r"《([^《》]{2,18})》", headline):
+                if m in seen:
+                    continue
+                seen.add(m)
+                out.append(
+                    {
+                        "title": m,
+                        "platform": plat,
+                        "source_type": "热榜资讯",
+                        "ref_url": (link_el.text or "").strip() if link_el is not None else "",
+                        "views": 0,
+                        "heat_score": 88,
+                        "heat_label": f"行业热榜提及（{(pub_el.text or '')[:16]}）",
+                        "genres": ["逆袭", "豪门"],
+                        "tropes": [],
+                        "plot_hook": headline[:90],
+                        "us_adaptation": {
+                            "us_title_idea": f"US Trend Pick: {m}（热榜新锐美式化）",
+                            "identity_setting_swap": "提取该热榜剧核心反差人设，全面切换为美国本土家庭/职场/豪门语境。",
+                            "opening_hook_15s": "首帧直接抛出极端身份反差或当众冲突事件。",
+                            "horizontal_pacing_note": "先用10–15分钟横屏试点测CTR与前30秒留存。",
+                        },
+                    }
+                )
+    except Exception:
+        pass
+    return out
+
+
+def build_dark_horse_matches(
+    session: requests.Session,
+    top30_3d: list[dict[str, Any]],
+    top30_7d: list[dict[str, Any]],
+    trend_comparison: dict[str, Any],
+    domestic_pool: list[dict[str, Any]],
+    seed_cfg: dict[str, Any],
+) -> dict[str, Any]:
+    rising_set = {x["genre"] for x in (trend_comparison.get("rising_stars") or [])}
+    source_pool = list(top30_3d) if len(top30_3d) >= 5 else list(top30_7d)
+    tropes_cfg: dict[str, Any] = seed_cfg.get("plot_dna_tropes") or {}
+
+    scored_dh: list[tuple[float, dict[str, Any]]] = []
+    for it in source_pool:
+        hrs = max(2.0, float(it.get("hours_ago") or 24.0))
+        vph = float(it.get("views") or 0) / hrs
+        boost = 1.35 if any(g in rising_set for g in (it.get("genres") or [])) else 1.0
+        scored_dh.append((vph * boost, it))
+    scored_dh.sort(key=lambda x: -x[0])
+    dark_horses = scored_dh[:5]
+
+    clean_pool = [d for d in domestic_pool if d.get("platform") in {"红果短剧", "抖音"}]
+    gnews_hits = scrape_gnews_hot_titles(session)
+
+    items_out: list[dict[str, Any]] = []
+    for idx, (vph, dh) in enumerate(dark_horses, start=1):
+        dna = extract_plot_dna(dh, seed_cfg)
+        dh_genres = list(dh.get("genres") or [])
+        cn_kw_parts = []
+        for t in dna[:2]:
+            ck = (tropes_cfg.get(t) or {}).get("cn_query", "")
+            if ck:
+                cn_kw_parts.append(ck.split()[0])
+        g0 = dh_genres[0] if dh_genres else "豪门"
+        kw1 = cn_kw_parts[0] if cn_kw_parts else g0
+
+        # Live scrape Chinese mirrors using crisp 3-word queries for high hit rate
+        live_hits: list[dict[str, Any]] = []
+        live_hits.extend(scrape_cn_mirror_hits(session, f"红果短剧 {kw1} 全集", "红果短剧", dna, dh_genres))
+        live_hits.extend(scrape_cn_mirror_hits(session, f"抖音 短剧 {kw1} 全集", "抖音", dna, dh_genres))
+        if len(live_hits) < 3:
+            live_hits.extend(scrape_cn_mirror_hits(session, f"{g0} {kw1} 短剧 全集", "红果短剧", dna, dh_genres))
+        time.sleep(0.1)
+
+        # Combine pool + live hits + news mentions (dedupe by title)
+        combined: dict[str, dict[str, Any]] = {}
+        for d in clean_pool:
+            entry = dict(d)
+            entry.setdefault("source_type", "热榜底库")
+            entry.setdefault("ref_url", "")
+            combined[d["title"]] = entry
+        for h in live_hits:
+            if h["title"] not in combined:
+                combined[h["title"]] = h
+        for n in gnews_hits[:5]:
+            if n["title"] not in combined:
+                combined[n["title"]] = n
+
+        # Similarity scoring: Plot-DNA (50%) + Genre overlap (35%) + Heat (15%)
+        ranked_matches: list[tuple[float, dict[str, Any]]] = []
+        for cand in combined.values():
+            c_tropes = set(cand.get("tropes") or [])
+            c_genres = set(cand.get("genres") or [])
+            shared_t = [t for t in dna if t in c_tropes]
+            shared_g = [g for g in dh_genres if g in c_genres]
+            dna_score = (len(shared_t) / max(1, len(dna))) * 50.0
+            gen_score = (len(shared_g) / max(1, len(dh_genres))) * 35.0
+            heat_score = (min(100.0, float(cand.get("heat_score") or 80)) / 100.0) * 15.0
+            total = dna_score + gen_score + heat_score
+            # Slight bonus to fresh live-scraped mirror hits that match genre/trope
+            if cand.get("source_type") == "实时抓取" and (shared_t or shared_g):
+                total += 6.0
+            sim_pct = int(min(98, max(52, round(total))))
+            row = dict(cand)
+            row["similarity_pct"] = sim_pct
+            row["shared_tropes"] = shared_t if shared_t else dna[:1]
+            row["shared_genres"] = shared_g if shared_g else dh_genres[:1]
+            ranked_matches.append((total, row))
+
+        ranked_matches.sort(key=lambda x: (-x[0], -int(x[1].get("heat_score") or 0)))
+
+        # Balance: up to 3 红果短剧 + 3 抖音 = 6 matches per dark horse (preferring at least 1 live hit if available)
+        chosen: list[dict[str, Any]] = []
+        chosen_titles: set[str] = set()
+        for plat in ("红果短剧", "抖音"):
+            plat_list = [x[1] for x in ranked_matches if x[1].get("platform") == plat and x[1]["title"] not in chosen_titles]
+            live_first = [x for x in plat_list if x.get("source_type") == "实时抓取"][:2]
+            picks = list(live_first)
+            for p in plat_list:
+                if len(picks) >= 3:
+                    break
+                if p["title"] not in {z["title"] for z in picks}:
+                    picks.append(p)
+            for p in picks:
+                chosen_titles.add(p["title"])
+                chosen.append(p)
+
+        chosen.sort(key=lambda x: -int(x.get("similarity_pct") or 0))
+        items_out.append(
+            {
+                "dark_horse_rank": idx,
+                "video_id": dh.get("video_id", ""),
+                "title": dh.get("title", ""),
+                "url": dh.get("url", ""),
+                "language": dh.get("language", "EN"),
+                "views_display": dh.get("views_display", ""),
+                "hours_ago": dh.get("hours_ago", 0),
+                "views_per_hour_display": format_views(int(vph)) + "/h",
+                "genres": dh_genres,
+                "plot_dna_tropes": dna,
+                "live_hits_found": len(live_hits),
+                "matched_dramas": chosen,
+            }
+        )
+
+    return {
+        "basis": "按「每小时播放增速 × 后起之秀题材加权」自动锁定 YouTube 英语/西语 Top 5 黑马剧，提取双语剧情母题指纹（Plot DNA）并实时反查最相似的红果短剧 + 抖音爆剧（已完全移除河马剧场）",
+        "gnews_hot_count": len(gnews_hits),
+        "items": items_out,
     }
 
 
@@ -1097,7 +1365,17 @@ def render_markdown(report: dict[str, Any]) -> str:
                 f"| {it['rank']} | [{t}]({it['url']}) | {ch} | {it['publish_date']} | {it['language']} | {it['views_display']} | {it['duration_display']} | {gs} |"
             )
 
-    lines.extend(["", "## 五、国内同题材 45 部爆剧（红果 / 河马 / 抖音）及欧美改造规划"])
+    lines.extend(["", "## 五、黑马剧剧情母题反查：最相似红果 / 抖音最火爆剧"])
+    for dh in (report.get("dark_horse_matches") or {}).get("items", []):
+        lines.extend([
+            "",
+            f"### 黑马 #{dh['dark_horse_rank']} [{dh['language']}] {dh['title']}（{dh['views_per_hour_display']}）",
+            f"- 母题指纹：{' / '.join(dh.get('plot_dna_tropes') or [])}",
+        ])
+        for m in dh.get("matched_dramas", []):
+            lines.append(f"- **[{m['platform']} · {m.get('source_type','热榜底库')} · 相似{m.get('similarity_pct',0)}%] 《{m['title']}》**（{m.get('heat_label','')}）")
+
+    lines.extend(["", "## 六、国内同题材 45 部爆剧（红果 8 + 抖音 7 / 题材）及欧美改造规划"])
     for grp in dom.get("groups", []):
         lines.extend(["", f"### Top {grp['genre_rank']} 题材：{grp['genre']}（{grp['actual_count']} 部）"])
         for i, d in enumerate(grp.get("dramas", []), start=1):
@@ -1143,6 +1421,7 @@ def main() -> int:
     date_str = now_sh.strftime("%Y-%m-%d")
 
     seed_cfg = load_json(SEED_KEYWORDS_PATH)
+    seed_channels_data = load_json(SEED_CHANNELS_PATH, default={"channels": []})
     domestic_pool = load_json(DOMESTIC_POOL_PATH, default=[])
     channels_pool = load_json(CHANNELS_POOL_PATH, default={"updated_at": "", "channels": []})
 
@@ -1185,18 +1464,26 @@ def main() -> int:
             if done_idx % 5 == 0 or done_idx == len(queries):
                 print(f"  search progress: {done_idx}/{len(queries)} -> {len(candidates)} unique candidates", flush=True)
 
-    ch_list = [
-        c for c in (channels_pool.get("channels") or [])
-        if c.get("channel_id") and c.get("language", "EN") in allowed_langs
-    ][:30]
-    print(f"[2/5] Scanning known EN/ES channel pool ({len(ch_list)} channels, 4 workers)...", flush=True)
+    # Always prioritize verified 54 mega EN/ES seed channels + top active discovered EN/ES channels
+    merged_ch: dict[str, dict[str, Any]] = {}
+    for c in (seed_channels_data.get("channels") or []):
+        cid = c.get("channel_id")
+        if cid and c.get("language", "EN") in allowed_langs:
+            merged_ch[cid] = c
+    for c in (channels_pool.get("channels") or []):
+        cid = c.get("channel_id")
+        if cid and cid not in merged_ch and c.get("language", "EN") in allowed_langs:
+            merged_ch[cid] = c
+    ch_list = list(merged_ch.values())[:65]
+    seed_ch_count = len(seed_channels_data.get("channels") or [])
+    print(f"[2/5] Scanning mega + discovered EN/ES channel pool ({len(ch_list)} channels, {seed_ch_count} seeded, 6 workers)...", flush=True)
 
     def run_channel_task(ch: dict[str, Any]) -> list[dict[str, Any]]:
         sess = get_thread_session()
         return scan_known_channels(sess, {"channels": [ch]}, max_channels=1)
 
     if ch_list:
-        with ThreadPoolExecutor(max_workers=4) as ex:
+        with ThreadPoolExecutor(max_workers=6) as ex:
             futs = [ex.submit(run_channel_task, ch) for ch in ch_list]
             for fut in as_completed(futs):
                 for r in fut.result():
@@ -1313,10 +1600,18 @@ def main() -> int:
         )
         return 1
 
-    print(f"[4/5] Analyzing genres, 3d vs 7d rising stars, and domestic top-3 adaptations (3d={len(top30_3d)}, 7d={len(top30_7d)})...", flush=True)
+    print(f"[4/5] Analyzing genres, 3d vs 7d rising stars, dark-horse reverse lookup & 红果/抖音 top-3 (3d={len(top30_3d)}, 7d={len(top30_7d)})...", flush=True)
     genre_analysis, trend_comparison = analyze_genres_and_trends(top30_3d, top30_7d)
     basis_genres = [x["genre"] for x in genre_analysis["top3_7d"]] or [x["genre"] for x in genre_analysis["top3_3d"]]
     domestic_top3 = build_domestic_top3_adaptation(basis_genres, domestic_pool)
+    dark_horse_matches = build_dark_horse_matches(
+        get_thread_session(),
+        top30_3d,
+        top30_7d,
+        trend_comparison,
+        domestic_pool,
+        seed_cfg,
+    )
 
     updated_pool = update_channels_pool(channels_pool, verified, now_sh.isoformat())
     report: dict[str, Any] = {
@@ -1331,13 +1626,15 @@ def main() -> int:
             "orientation": "horizontal (width > height)",
             "candidates_scanned": len(candidates),
             "verified_total": len(verified),
+            "seed_channels_count": seed_ch_count,
             "channel_pool_size": len(updated_pool["channels"]),
-            "source_summary": f"面向 YouTube 全网公开频道 {len(queries)} 组英语/西班牙语关键词矩阵 + {len(ch_list)} 个历史追踪频道采集，仅保留英语 (EN) / 西班牙语 (ES)、>=10 分钟、横屏（width>height）短剧。",
+            "source_summary": f"置顶 {seed_ch_count} 个英/西头部大号 + {len(queries)} 组英语/西班牙语关键词全网扫盘，仅保留 EN/ES、>=10 分钟、横屏（width>height）短剧，并对黑马剧实时反查红果/抖音最相似爆剧。",
         },
         "yt_top30_3d": top30_3d,
         "yt_top30_7d": top30_7d,
         "genre_analysis": genre_analysis,
         "trend_comparison": trend_comparison,
+        "dark_horse_matches": dark_horse_matches,
         "domestic_top3_adaptation": domestic_top3,
     }
     optional_llm_enrich(report)

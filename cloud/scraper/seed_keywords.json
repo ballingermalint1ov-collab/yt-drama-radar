@@ -265,5 +265,55 @@
     "扮猪吃虎": ["pretended to be", "faked being", "mocked", "laughed at", "looked down", "card bounced", "poor beggar", "homeless", "\\bblind\\b", "\\bmute\\b", "扮猪吃虎", "装傻", "装瞎", "装穷", "装残", "乞丐", "保安", "保洁", "外卖"],
     "团宠": ["spoiled", "pampered", "darling", "adored", "cherished", "five brothers", "seven brothers", "whole family loves", "团宠", "宠翻", "掌心宠", "宠溺", "溺爱", "小福星"],
     "大女主": ["she conquered", "\\bqueen\\b", "empress", "boss lady", "female ceo", "strong woman", "ruthless woman", "glow up", "ugly duckling", "plus-size", "大女主", "女王", "女强", "逆袭女王", "大码", "胖妻", "肥妻", "整容", "变美"]
+  },
+  "plot_dna_tropes": {
+    "契约闪婚/替嫁": {
+      "patterns": ["contract\\s*marriage", "flash\\s*marriage", "arranged\\s*(marriage|wife)", "fake\\s*(bride|wife|marriage)", "wrong\\s*bride", "matrimonio\\s*por\\s*contrato", "boda\\s*falsa", "esposa\\s*falsa", "3\\s*meses", "闪婚", "契约婚姻", "替嫁", "错嫁", "先婚后爱"],
+      "cn_query": "闪婚 契约婚姻 替嫁"
+    },
+    "隐形首富/装穷掉马": {
+      "patterns": ["hidden\\s*identity", "secret\\s*identity", "secretly\\s*a?\\s*(billionaire|millionaire|ceo|heir|owner)", "pretended\\s*to\\s*be", "turns\\s*out\\s*to\\s*be", "waitress|janitor|delivery|cleaner|chofer|chauffeur|guard|mechanic", "humiliated|mocked|laughed\\s*at|dumped", "en\\s*realidad\\s+era", "resultó\\s+ser", "马甲", "装穷", "隐藏身份", "摊牌", "首富", "保姆", "保安", "司机"],
+      "cn_query": "装穷 隐藏身份 首富 马甲"
+    },
+    "出轨背叛反杀": {
+      "patterns": ["cheat|cheating|cheated|affair|mistress|betray|betrayed|infiel|traici[oó]n|amante|engañó|ex[-\\s]*(husband|wife|boyfriend|fiancé)|seduced\\s*his\\s*father", "出轨", "背叛", "小三", "复仇", "渣男", "离婚"],
+      "cn_query": "出轨 背叛 复仇 反杀"
+    },
+    "冷面霸总破防": {
+      "patterns": ["cold\\s*ceo", "ruthless\\s*(ceo|billionaire|boss)", "feared\\s*the\\s*(cold\\s*)?ceo", "ceo\\s*fr[ií]o", "addicted|obsessed|fell\\s*for|can't\\s*resist|spoiled\\s*rotten", "冷面", "高冷", "霸总", "独宠", "失控", "偏执"],
+      "cn_query": "冷面 霸总 独宠 甜宠"
+    },
+    "萌宝/弃婴/带球跑": {
+      "patterns": ["abandoned\\s*as\\s*a\\s*baby", "secret\\s*(baby|child)", "\\btwins?\\b|triplets|pregnant|embarazada|bebé|bebe|niñ[oa]|son\\s*went\\s*viral", "萌宝", "萌娃", "四胞胎", "双胞胎", "怀孕", "带球跑", "弃婴", "孩子"],
+      "cn_query": "萌宝 怀孕 带崽归来"
+    },
+    "恶毒继母/婆家打脸": {
+      "patterns": ["stepmom|stepmother|mother[-\\s]*in[-\\s]*law|in[-\\s]*laws|kicked\\s*(him|her|me)\\s*out|toxic\\s*family|madrastra|suegra|familia\\s*cruel|echó\\s*de\\s*casa", "继母", "后妈", "婆家", "婆婆", "断绝关系", "赶出家门", "掀桌"],
+      "cn_query": "后妈 恶毒婆家 断亲 打脸"
+    },
+    "真假千金/流落继承人": {
+      "patterns": ["heiress|real\\s*daughter|fake\\s*daughter|lost\\s*daughter|switched\\s*at\\s*birth|heredera|hija\\s*(verdadera|falsa|perdida)|plus[-\\s]*size\\s*bride", "真千金", "假千金", "千金", "继承人", "认亲", "调包"],
+      "cn_query": "真假千金 归来 认亲"
+    },
+    "重生/二世改命": {
+      "patterns": ["reborn|rebirth|second\\s*chance|past\\s*life|started\\s*over|went\\s*back|renaci[oó]|segunda\\s*oportunidad|vidas\\s*pasadas", "重生", "重活一世", "前世", "穿越", "改命"],
+      "cn_query": "重生 逆袭 改命"
+    },
+    "狼人/阿尔法/奇幻": {
+      "patterns": ["alpha|werewolf|lycan|luna|mating\\s*contract|rejected\\s*mate|vampire|fantasy|magic|curse|alfa|hombre\\s*lobo|vampiro|maldici[oó]n", "狼人", "阿尔法", "玄幻", "异能", "魔法", "诅咒", "仙尊"],
+      "cn_query": "玄幻 异能 狼人 奇幻"
+    },
+    "黑帮教父/禁忌恋": {
+      "patterns": ["mafia|don|cartel|godfather|forbidden|stepbrother|uncle|bodyguard|seduced\\s*his\\s*father|mafioso|prohibid[oa]|jefe\\s*de\\s*la\\s*mafia", "黑帮", "教父", "禁忌", "偏执", "保镖"],
+      "cn_query": "黑帮 禁忌恋 教父 强拉扯"
+    },
+    "绝症/虐心追悔": {
+      "patterns": ["dying|cancer|terminal|leukemia|regret|begged|knees|crying|died|cáncer|muriendo|arrepentid[oa]|suplicó|de\\s*rodillas", "绝症", "癌症", "死心", "追悔", "追妻火葬场", "虐恋"],
+      "cn_query": "虐恋 离婚 追妻火葬场"
+    },
+    "破镜重圆/多年重逢": {
+      "patterns": ["years\\s*later|waited\\s*\\d+\\s*years|first\\s*love|reunited|ex[-\\s]*(husband|wife)|años\\s*después|primer\\s*amor|reencuentro", "多年后", "重逢", "破镜重圆", "初恋", "前夫", "复婚"],
+      "cn_query": "重逢 破镜重圆 复婚"
+    }
   }
 }

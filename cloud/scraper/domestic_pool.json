@@ -3,854 +3,930 @@
     "title": "盛夏芬德拉",
     "platform": "红果短剧",
     "genres": ["总裁", "豪门", "心动拉扯"],
+    "tropes": ["冷面霸总破防", "契约闪婚/替嫁"],
     "heat_score": 99,
     "heat_label": "红果现象级爆款（播放破44亿）",
     "plot_hook": "自由摄影师被迫联姻冷面总裁，男主以极致尊重与克制细节化解戒心，先婚后爱情绪张力拉满。",
     "us_adaptation": {
       "us_title_idea": "Contracted to the Quiet Billionaire（与寡言亿万富翁的契约婚）",
       "identity_setting_swap": "纽约独立纪实摄影师 × 曼哈顿风投家族继承人，联姻场域改为家族艺术基金会晚宴。",
-      "opening_hook_15s": "暴雨夜高定礼服被撕破，冷面男主无声脱下西装裹住她，下一秒直接亮出婚前协议：“你只管自由，风浪归我。”",
-      "horizontal_pacing_note": "16:9横屏放大电影级光影与眼神拉扯，每10分钟设一个“边界打破→心动升温→家族阻击”三拍小高潮。"
+      "opening_hook_15s": "暴雨夜高定礼服被撕破，冷面男主无声脱下西装裹住她，下一秒亮出婚前协议。",
+      "horizontal_pacing_note": "16:9横屏放大电影级光影与眼神拉扯，每10分钟设一个边界打破→心动升温节点。"
     }
   },
   {
     "title": "好一个乖乖女",
     "platform": "红果短剧",
     "genres": ["重逢复仇", "豪门", "总裁"],
+    "tropes": ["恶毒继母/婆家打脸", "冷面霸总破防"],
     "heat_score": 98,
     "heat_label": "红果历史收藏TOP级爆款",
-    "plot_hook": "表面温顺的豪门养女隐忍多年，在婚礼现场撕碎假面当众反杀家族伪善者，借力冷面总裁完成救赎。",
+    "plot_hook": "表面温顺的豪门养女隐忍多年，婚礼现场撕碎假面当众反杀家族伪善者，借力冷面总裁完成救赎。",
     "us_adaptation": {
       "us_title_idea": "The Good Girl's Wedding Takedown（乖乖女的婚礼清算）",
-      "identity_setting_swap": "波士顿老钱家族寄养侄女 × 华尔街神秘收购官，家族压迫线转为信托基金侵占案。",
-      "opening_hook_15s": "教堂大屏突然把新娘婚纱照切成继母转移资产的银行铁证，她微笑拔掉麦克风线转身挽住门外黑衣财阀。",
-      "horizontal_pacing_note": "用J-Cut婚礼钟声衔接过去虐待闪回，横屏中景凸显全场宾客震惊群像与女主孤身立场的强大气场。"
+      "identity_setting_swap": "波士顿老钱家族寄养侄女 × 华尔街收购官，压迫线转为信托基金侵占案。",
+      "opening_hook_15s": "教堂大屏突然切成继母转移资产的银行铁证，她微笑拔掉麦线转身挽住黑衣财阀。",
+      "horizontal_pacing_note": "J-Cut婚礼钟声衔接过去虐待闪回，横屏中景凸显全场宾客震惊群像。"
     }
   },
   {
     "title": "十八岁太奶奶驾到，重整家族荣耀5",
     "platform": "红果短剧",
     "genres": ["豪门", "重生", "大女主"],
+    "tropes": ["重生/二世改命", "恶毒继母/婆家打脸"],
     "heat_score": 97,
     "heat_label": "首日热度1.2亿（红果登顶）",
-    "plot_hook": "百岁家族奠基人魂穿18岁少女身体，以绝对辈分与顶级商业手腕整顿不肖子孙、手撕势利亲戚。",
+    "plot_hook": "百岁家族奠基人魂穿18岁少女，以绝对辈分与顶级商业手腕整顿不肖子孙、手撕势利亲戚。",
     "us_adaptation": {
       "us_title_idea": "Grandma Reborn as a Teen Heiress（首富奶奶重生十八岁整顿家族）",
-      "identity_setting_swap": "1950年代华尔街女亨魂穿现代叛逆女大学生，用老派狠辣商业铁律拯救濒危家族银行。",
-      "opening_hook_15s": "18岁少女一脚踹开董事会大门，精准叫出白发董事长童年乳名与保险箱暗码，全场高管集体石化。",
-      "horizontal_pacing_note": "横屏构图打造董事会长桌“一人镇全场”的喜剧爽感，前15分钟完成第一波不肖子孙清算。"
+      "identity_setting_swap": "1950年代华尔街女亨魂穿叛逆女大学生，用老派狠辣商业铁律拯救家族银行。",
+      "opening_hook_15s": "18岁少女一脚踹开董事会大门，精准叫出白发董事长童年乳名与保险箱暗码。",
+      "horizontal_pacing_note": "横屏构图打造长桌一人镇全场喜剧爽感，前15分钟完成首波清算。"
     }
   },
   {
     "title": "少夫人来自东北3",
     "platform": "红果短剧",
     "genres": ["豪门", "都市", "大女主"],
+    "tropes": ["恶毒继母/婆家打脸", "契约闪婚/替嫁"],
     "heat_score": 96,
     "heat_label": "首日热度8752万（三季破60亿）",
-    "plot_hook": "直爽泼辣的草根女孩嫁入高冷豪门，用市井烟火气与反套路幽默逐个收服挑剔家族成员。",
+    "plot_hook": "直爽泼辣的草根女孩嫁入高冷豪门，用市井烟火气与反套路幽默逐个收服挑剔家族。",
     "us_adaptation": {
       "us_title_idea": "Texas Waitress Rules the Boston Mansion（德州女汉子整顿波士顿豪门）",
-      "identity_setting_swap": "得州卡车小镇直爽女厨师 × 波士顿傲慢老钱家族，用美式烤肉直球文化撞碎冷漠贵族规矩。",
-      "opening_hook_15s": "婆婆端着银盘刁难她切牛排礼仪，她直接抄起铸铁锅煎出满屋香气，挑剔管家当场咽口水破功。",
-      "horizontal_pacing_note": "双人冷暖色调对比：女主自带暖黄活力，豪门厅堂冰冷蓝灰，随着剧情暖色逐步吞没整栋庄园。"
+      "identity_setting_swap": "得州直爽女厨师 × 波士顿傲慢老钱家族，用美式烤肉直球撞碎贵族规矩。",
+      "opening_hook_15s": "婆婆刁难切牛排礼仪，她直接抄铸铁锅煎出满屋香气，挑剔管家当场咽口水。",
+      "horizontal_pacing_note": "暖黄活力 vs 冰冷蓝灰豪门，随着剧情暖色逐步吞没整栋庄园。"
     }
   },
   {
     "title": "错嫁有喜",
     "platform": "红果短剧",
     "genres": ["闪婚", "豪门", "总裁"],
+    "tropes": ["契约闪婚/替嫁", "冷面霸总破防"],
     "heat_score": 96,
     "heat_label": "全网播放破30亿现象级爆款",
     "plot_hook": "乌龙替嫁误入顶豪庄园，冷面总裁识破真相却将计就计极致护妻，先婚后爱爽甜双在线。",
     "us_adaptation": {
       "us_title_idea": "Married the Wrong Billionaire Brother（错嫁了更狠的亿万哥哥）",
-      "identity_setting_swap": "芝加哥建筑设计师替继妹赴婚约，误嫁家族真正掌权的大哥，全程零误会高糖反击绿茶。",
-      "opening_hook_15s": "她推开婚礼化妆间想逃婚，却被轮椅阴影里的黑衣男人一把扣住手腕：“跑什么？真正的新郎是我。”",
-      "horizontal_pacing_note": "每12分钟设置一次“继妹挑衅→总裁当众撑腰”闭环，保证横屏长片留存曲线不下滑。"
+      "identity_setting_swap": "芝加哥建筑设计师替继妹赴婚约，误嫁家族真正掌权的大哥，全程高糖护短。",
+      "opening_hook_15s": "推开化妆间想逃婚，被阴影里的黑衣男人扣住手腕：“真正的新郎是我。”",
+      "horizontal_pacing_note": "每12分钟设置一次继妹挑衅→总裁当众撑腰闭环。"
+    }
+  },
+  {
+    "title": "云渺",
+    "platform": "红果短剧",
+    "genres": ["玄幻", "大女主", "逆袭"],
+    "tropes": ["狼人/阿尔法/奇幻", "隐形首富/装穷掉马"],
+    "heat_score": 96,
+    "heat_label": "红果现象级奇幻大女主系列",
+    "plot_hook": "失忆千年神秘强者游走现代豪门，以绝世玄术平定因果、收服权贵，反差气场极强。",
+    "us_adaptation": {
+      "us_title_idea": "The Immortal Lady Walks Into Manhattan（永生女王踏入曼哈顿豪门）",
+      "identity_setting_swap": "东方玄幻→欧美古老血脉/秘术女伯爵现身现代纽约，帮顶豪破解家族诅咒。",
+      "opening_hook_15s": "拍卖会上古董怀表突然渗出金雾，黑衣女子指尖一弹，全场玻璃吊灯瞬间静止。",
+      "horizontal_pacing_note": "单元剧破局节奏极适合YouTube横屏长片连播。"
+    }
+  },
+  {
+    "title": "念念有词",
+    "platform": "红果短剧",
+    "genres": ["闪婚", "豪门", "心动拉扯"],
+    "tropes": ["契约闪婚/替嫁", "冷面霸总破防"],
+    "heat_score": 95,
+    "heat_label": "红果破10亿高甜爆款",
+    "plot_hook": "古灵精怪穿书女孩闪婚失语冷面霸总，靠真诚碎碎念融化冰山男主，全程反差甜炸。",
+    "us_adaptation": {
+      "us_title_idea": "Married the Mute Billionaire by Mistake（错嫁失语亿万总裁后被宠上天）",
+      "identity_setting_swap": "话痨纽约女插画师 × 患有创伤失语症的科技豪门继承人，以温暖打破家族冰封。",
+      "opening_hook_15s": "家族逼婚现场她挽住沉默男人手臂：“别怕，他不爱说话我替他吵赢全场。”",
+      "horizontal_pacing_note": "轻喜剧双人横屏同框反差，极其讨喜欧美女性受众。"
+    }
+  },
+  {
+    "title": "家里家外",
+    "platform": "红果短剧",
+    "genres": ["亲情", "年代", "都市"],
+    "tropes": ["恶毒继母/婆家打脸", "萌宝/弃婴/带球跑"],
+    "heat_score": 95,
+    "heat_label": "红果年度口碑亲情天花板（播放破10亿）",
+    "plot_hook": "八十年代重组家庭充满温暖与坚韧，用真实烟火气与护短亲情戳中全网泪点。",
+    "us_adaptation": {
+      "us_title_idea": "Blended Under One Warm Roof (1988)（八十年代重组之家的温暖守护）",
+      "identity_setting_swap": "1988年美国宾州小镇，善良单亲厨娘与老实工人重组家庭共同抗击外界偏见。",
+      "opening_hook_15s": "暴雨夜两个孩子浑身湿透躲在屋檐下，她推开木门递出热汤：“以后这就是你们家。”",
+      "horizontal_pacing_note": "胶片暖色调+美式民谣，直击YouTube家庭治愈受众。"
+    }
+  },
+  {
+    "title": "深情诱引",
+    "platform": "红果短剧",
+    "genres": ["虐恋", "破镜重圆", "总裁"],
+    "tropes": ["绝症/虐心追悔", "破镜重圆/多年重逢"],
+    "heat_score": 94,
+    "heat_label": "红果热播高张力婚恋虐恋",
+    "plot_hook": "冷战离婚之际女主遭遇意外重创，男主幡然醒悟开始疯狂追妻火葬场与双向救赎。",
+    "us_adaptation": {
+      "us_title_idea": "Too Late to Keep the Surgeon's Wife（离婚签字夜冷面医生彻底失控）",
+      "identity_setting_swap": "波士顿顶级医院眼科医生男主 × 设计师妻子，严控零家暴，以误会与冷落引爆追悔。",
+      "opening_hook_15s": "她把离婚协议和钥匙轻轻放在诊室桌面，转身晕倒在急诊走廊，监护仪骤响。",
+      "horizontal_pacing_note": "冷青医院走廊对比温暖旧日闪回，强化情感张力。"
+    }
+  },
+  {
+    "title": "夫人她专治不服",
+    "platform": "红果短剧",
+    "genres": ["大女主", "闪婚", "豪门"],
+    "tropes": ["契约闪婚/替嫁", "冷面霸总破防"],
+    "heat_score": 94,
+    "heat_label": "红果大女主爽甜爆款",
+    "plot_hook": "战力天花板大女主联姻表面纨绔豪门少爷，夫妻联手整顿豪门与挑衅者。",
+    "us_adaptation": {
+      "us_title_idea": "My Rebel Wife Tames the Mafia Heir（我的狠辣闪婚妻专治不服）",
+      "identity_setting_swap": "退役特工女保镖被迫契约嫁给芝加哥叛逆继承人，反手把敌对帮派收拾服帖。",
+      "opening_hook_15s": "三个混混堵门羞辱少爷，新娘子单手甩脱高跟鞋三秒放倒全场，淡定递上湿巾。",
+      "horizontal_pacing_note": "双强夫妇反差幽默+干脆动作特写。"
+    }
+  },
+  {
+    "title": "老千",
+    "platform": "红果短剧",
+    "genres": ["逆袭", "重逢复仇", "商战"],
+    "tropes": ["隐形首富/装穷掉马", "出轨背叛反杀"],
+    "heat_score": 93,
+    "heat_label": "红果男频高分口碑爽剧",
+    "plot_hook": "曾因赌局家破人亡的天才主角隐忍多年，以反千设局亲手掀翻幕后黑庄集团。",
+    "us_adaptation": {
+      "us_title_idea": "The Card Shark's Final Trap in Vegas（拉斯维加斯反千者的终极杀局）",
+      "identity_setting_swap": "拉斯维加斯地下牌局，失踪十年的算牌天才化身普通荷官潜入仇敌赌场反杀。",
+      "opening_hook_15s": "全场嘲笑他只剩最后一个筹码，他闭眼翻开底牌瞬间让赌场老板当场瘫软。",
+      "horizontal_pacing_note": "《十一罗汉》级横屏悬疑博弈质感，高潮反转密布。"
     }
   },
   {
     "title": "东北爱情往事：闪婚玫瑰",
     "platform": "红果短剧",
     "genres": ["闪婚", "年代", "心动拉扯"],
+    "tropes": ["契约闪婚/替嫁", "黑帮教父/禁忌恋"],
     "heat_score": 93,
-    "heat_label": "上线数日播放破2.8亿口碑黑马",
-    "plot_hook": "90年代小城逃婚女子被硬汉救下，签下三年契约闪婚，在时代浪潮与烟火日常中相守相爱。",
+    "heat_label": "红果口碑黑马（数日破2.8亿）",
+    "plot_hook": "90年代逃婚女子被硬汉救下，签下三年契约闪婚，在时代浪潮与烟火日常中相守。",
     "us_adaptation": {
-      "us_title_idea": "1992 Runaway Bride and the Mechanic（九零年代：逃婚新娘闪婚修车硬汉）",
-      "identity_setting_swap": "1992年美国俄亥俄工业小镇，逃离包办婚约的护士与退伍修车厂硬汉闪婚共度经济寒冬。",
-      "opening_hook_15s": "雨夜公路她拎着破婚纱拦下皮卡，硬汉递过一条毛巾和一张结婚申请：“躲风头可以，当假夫妻算你欠我。”",
-      "horizontal_pacing_note": "复古胶片颗粒感+美式乡村蓝调配乐，用横屏宽画幅拍出年代公路浪漫电影质感。"
+      "us_title_idea": "1992 Runaway Bride and the Mechanic（九零年代逃婚新娘闪婚修车硬汉）",
+      "identity_setting_swap": "1992年俄亥俄工业小镇，逃婚护士 × 退伍修车硬汉假结婚共渡寒冬。",
+      "opening_hook_15s": "雨夜公路她拎破婚纱拦下皮卡，硬汉递来毛巾和结婚申请：“躲风头可以，当假夫妻。”",
+      "horizontal_pacing_note": "复古胶片颗粒感+蓝调配乐打造公路浪漫电影。"
+    }
+  },
+  {
+    "title": "一品布衣",
+    "platform": "红果短剧",
+    "genres": ["逆袭", "古风", "重生"],
+    "tropes": ["重生/二世改命", "隐形首富/装穷掉马"],
+    "heat_score": 93,
+    "heat_label": "红果男频长篇高热爆款",
+    "plot_hook": "现代工程师魂穿古代寒门布衣，从底层挣扎崛起护家人、破权谋、登顶巅峰。",
+    "us_adaptation": {
+      "us_title_idea": "An Engineer Reborn in a Broken Kingdom（现代工程师穿越废土王国逆袭）",
+      "identity_setting_swap": "欧美中世纪领主城堡背景，落魄工匠靠现代工程与商业头脑从贫民逆袭成公爵。",
+      "opening_hook_15s": "城门税吏当众踢翻他的破木车，下一秒他掏出简易水车图纸震住微服巡查的公主。",
+      "horizontal_pacing_note": "爽感阶梯递进，欧美古装/奇幻男频受众通吃。"
     }
   },
   {
     "title": "重生90之逆袭女神",
     "platform": "红果短剧",
     "genres": ["重生", "年代", "逆袭"],
+    "tropes": ["重生/二世改命", "出轨背叛反杀"],
     "heat_score": 92,
     "heat_label": "2026开年年代商战爆款",
-    "plot_hook": "女主携前世记忆回到90年代抢先创业，从地摊做到商业帝国，手撕渣男绿茶逆天改命。",
+    "plot_hook": "女主携前世记忆回到90年代抢先创业，从地摊做到商业帝国，手撕渣男逆天改命。",
     "us_adaptation": {
-      "us_title_idea": "Reborn in 1995 to Own Wall Street（重生1995：我要买下整条华尔街）",
-      "identity_setting_swap": "被前夫卷款抛弃的女会计重生回1995年硅谷与互联网泡沫前夜，抢先布局科技股与电商仓。",
-      "opening_hook_15s": "医院签字板上她刚闭眼，下一秒惊醒在1995年出租屋，窗外前夫正求她抵押房子赌骗局股票。",
-      "horizontal_pacing_note": "用“1995老式CRT行情屏→纽约摩天楼落地窗”的横屏转场可视化财富跃迁爽感。"
+      "us_title_idea": "Reborn in 1995 to Own Wall Street（重生1995买下整条华尔街）",
+      "identity_setting_swap": "被前夫卷款抛弃的女会计重生回1995年硅谷前夜，抢先布局科技股逆袭。",
+      "opening_hook_15s": "病院闭眼后惊醒在1995年出租屋，窗外前夫正催她抵押房子赌骗局股票。",
+      "horizontal_pacing_note": "老式CRT行情屏→曼哈顿摩天楼横屏转场可视化财富跃迁。"
+    }
+  },
+  {
+    "title": "娇莺",
+    "platform": "红果短剧",
+    "genres": ["豪门", "禁忌恋", "重逢复仇"],
+    "tropes": ["黑帮教父/禁忌恋", "恶毒继母/婆家打脸"],
+    "heat_score": 92,
+    "heat_label": "红果高热强拉扯复古爽剧",
+    "plot_hook": "落魄千金遭逢剧变，转手借力家族最危险的掌控者复仇夺回属于自己的一切。",
+    "us_adaptation": {
+      "us_title_idea": "The Fallen Heiress and the Ruthless Don（落魄千金借刀黑帮教父复仇）",
+      "identity_setting_swap": "1940年代芝加哥暗黑家族，被未婚夫背叛的千金深夜敲开城市地下教父大门。",
+      "opening_hook_15s": "暴雨夜她浑身湿透跪在黑帮酒廊台阶，抬头直视男人：“嫁你，换我前夫全家破产。”",
+      "horizontal_pacing_note": "黑金复古打光+《浴血黑帮》氛围感极具点击率。"
     }
   },
   {
     "title": "萌宝来袭，总裁爹爹别想逃！",
     "platform": "红果短剧",
     "genres": ["萌宝", "总裁", "亲情"],
+    "tropes": ["萌宝/弃婴/带球跑", "冷面霸总破防"],
     "heat_score": 91,
     "heat_label": "红果萌宝高热榜常驻",
-    "plot_hook": "单亲妈妈因孩子重病回国求医，冷面总裁献血意外发现亲生骨肉，天才萌宝助攻父母破镜重圆。",
+    "plot_hook": "单亲妈妈带病重萌宝求医，冷面总裁献血意外发现亲生骨肉，萌宝助攻破镜重圆。",
     "us_adaptation": {
       "us_title_idea": "The Billionaire's Secret Little Matchmaker（亿万总裁的秘密小萌娃红娘）",
-      "identity_setting_swap": "西雅图儿童插画师带患罕见病萌宝返美就医，医院DNA匹配撞上航空巨头CEO生父。",
-      "opening_hook_15s": "五岁小女孩偷偷把CEO的法拉利钥匙藏进书包，仰头严肃递出名片：“想拿钥匙，先娶我妈妈。”",
-      "horizontal_pacing_note": "横屏低机位平视拍摄萌宝表情特写，把“父女相似微动作”做成天然情感催泪点。"
+      "identity_setting_swap": "西雅图插画师带患病萌宝就医，医院DNA匹配撞上航空巨头CEO生父。",
+      "opening_hook_15s": "五岁女孩偷偷藏起法拉利钥匙，仰头严肃递名片：“想拿钥匙，先娶我妈妈。”",
+      "horizontal_pacing_note": "低机位平视拍摄萌宝微表情，天然戳中欧美家长泪点。"
     }
   },
   {
     "title": "五年后带崽归来闯豪门",
     "platform": "红果短剧",
     "genres": ["萌宝", "豪门", "重逢复仇"],
+    "tropes": ["萌宝/弃婴/带球跑", "隐形首富/装穷掉马"],
     "heat_score": 91,
     "heat_label": "红果带娃归来高频爆款",
-    "plot_hook": "新婚夜遭算计远走他乡独自产下四胞胎，五年后女主携医术马甲与天才萌宝杀回豪门清算旧账。",
+    "plot_hook": "新婚夜遭算计远走产下四胞胎，五年后女主携医术马甲与天才萌宝杀回豪门。",
     "us_adaptation": {
-      "us_title_idea": "Four Tiny Geniuses and Their Surgeon Mom（天才四胞胎带外科女神医杀回豪门）",
-      "identity_setting_swap": "洛杉矶顶豪前妻化身瑞士归国首席神经外科医生，带着黑客/谈判/医学天赋四胞胎重返加州庄园。",
-      "opening_hook_15s": "机场安检口四个长得一模一样的萌娃齐刷刷戴上墨镜，大宝直接黑掉前夫公司的机场接机巨屏。",
-      "horizontal_pacing_note": "四胞胎分线剪辑适合16:9宽屏并列构图，每集安排一次“萌宝设局+女主亮刀”双爽节拍。"
+      "us_title_idea": "Four Tiny Geniuses and Their Surgeon Mom（天才四胞胎带神医妈妈杀回豪门）",
+      "identity_setting_swap": "前妻化身瑞士归国神经外科首席医生，带天才四胞胎重返加州顶豪庄园。",
+      "opening_hook_15s": "机场四个一模一样的萌娃齐戴墨镜，大宝直接黑掉前夫公司的机场接机巨屏。",
+      "horizontal_pacing_note": "四胞胎分线剪辑极适合16:9宽屏并列构图。"
     }
   },
   {
     "title": "季总和他的萌宝小红娘",
     "platform": "红果短剧",
     "genres": ["萌宝", "重生", "破镜重圆"],
-    "heat_score": 89,
+    "tropes": ["萌宝/弃婴/带球跑", "重生/二世改命"],
+    "heat_score": 90,
     "heat_label": "红果重生+萌宝双钩子爆款",
-    "plot_hook": "男主重生后痛改前非以失忆靠近母女，萌宝女儿化身头号助攻，弥补前世遗憾双向奔赴。",
+    "plot_hook": "男主重生后痛改前非装失忆靠近母女，女儿化身头号小红娘弥补前世遗憾。",
     "us_adaptation": {
       "us_title_idea": "Second Chance Dad Meets His Little Cupid（重生老爸追回妻女全靠小爱神）",
-      "identity_setting_swap": "迈阿密游艇大亨车祸重生回妻子提离婚当天，装作失忆搬进她公寓楼下学做早餐赎罪。",
-      "opening_hook_15s": "雨夜车祸爆炸白光一闪，他猛地惊醒在女儿五岁生日派对门外，手里捏着前世没敢送出的离婚撤回书。",
-      "horizontal_pacing_note": "前世冷青色闪回 vs 今生暖金色日常形成强烈横屏色温反差，拉满救赎共情。"
+      "identity_setting_swap": "迈阿密游艇大亨车祸重生回提离婚当天，搬进公寓楼下学做早餐赎罪。",
+      "opening_hook_15s": "爆炸白光一闪他惊醒在女儿生日派对门外，手里紧捏前世没敢递出的撤回书。",
+      "horizontal_pacing_note": "前世冷青色 vs 今生暖金色强化救赎共情。"
+    }
+  },
+  {
+    "title": "引她入室",
+    "platform": "红果短剧",
+    "genres": ["出轨", "悬疑穿越", "重逢复仇"],
+    "tropes": ["出轨背叛反杀", "恶毒继母/婆家打脸"],
+    "heat_score": 92,
+    "heat_label": "红果现象级女性反杀复仇爆款",
+    "plot_hook": "全职太太发现丈夫出轨转移巨额资产后，反向联合聪明保姆与神秘帮手设局反杀。",
+    "us_adaptation": {
+      "us_title_idea": "I Hired My Husband's Karma（我请来的保姆亲手葬送出轨丈夫）",
+      "identity_setting_swap": "比佛利山庄豪宅：高智商主妇与神秘女管家联手做局，反吞渣夫与情妇转移的信托。",
+      "opening_hook_15s": "她亲手替丈夫系好领带微笑送出门，转身对保姆轻声说：“开始第二步。”",
+      "horizontal_pacing_note": "《消失的爱人》式悬疑配乐，反转密集无尿点。"
+    }
+  },
+  {
+    "title": "执笔",
+    "platform": "红果短剧",
+    "genres": ["悬疑穿越", "大女主", "重生"],
+    "tropes": ["重生/二世改命", "狼人/阿尔法/奇幻"],
+    "heat_score": 91,
+    "heat_label": "高口碑觉醒逆命代表作",
+    "plot_hook": "女主惊觉自己只是小说里注定悲惨的恶毒女配，抢过命运之笔亲手重写结局。",
+    "us_adaptation": {
+      "us_title_idea": "The Villainess Stole the Author's Pen（恶毒女配抢过作者之笔重写命运）",
+      "identity_setting_swap": "欧美奇幻宫廷/豪门小说觉醒设定，女配拒绝当工具人当众撕毁剧本。",
+      "opening_hook_15s": "半空中突然浮现金色命运文字判她今晚惨死，她伸手一把扯碎文字冷笑改写。",
+      "horizontal_pacing_note": "高概念视觉特效非常适合YouTube横屏吸睛封面。"
     }
   },
   {
     "title": "修仙满级回现代，我让全家横着走",
     "platform": "红果短剧",
     "genres": ["玄幻", "逆袭", "都市"],
+    "tropes": ["狼人/阿尔法/奇幻", "隐形首富/装穷掉马"],
     "heat_score": 94,
     "heat_label": "红果热播榜热度6338万（TOP8）",
     "plot_hook": "满级强者重返现代都市，遭势利亲戚轻视后以绝对实力降维打脸、护全家周全。",
     "us_adaptation": {
       "us_title_idea": "Godlike Heir Returns to Rule the City（逆天继承人归来主宰都市）",
-      "identity_setting_swap": "芝加哥家族庄园，东方修仙转为古老星象能量与徒手控场奇观，剔除炼丹/作揖等东方词。",
-      "opening_hook_15s": "势利堂哥砸碎主角旧木牌瞬间，整栋玻璃大厦吊灯轰然震碎，主角单手凌空接住飞溅水晶杯。",
-      "horizontal_pacing_note": "16:9宽屏呈现城市天际线级能量冲击波与全场惊呆景深，突出好莱坞视效质感。"
+      "identity_setting_swap": "芝加哥家族庄园，东方修仙转为古老星象能量与徒手控场奇观。",
+      "opening_hook_15s": "势利堂哥砸碎旧木牌瞬间，整栋大厦吊灯轰然震碎，他单手凌空接住水晶杯。",
+      "horizontal_pacing_note": "16:9宽屏呈现城市天际线级冲击波好莱坞视效。"
     }
   },
   {
     "title": "一路砍到裂土封王",
     "platform": "红果短剧",
     "genres": ["逆袭", "头目", "将军"],
+    "tropes": ["隐形首富/装穷掉马", "黑帮教父/禁忌恋"],
     "heat_score": 93,
     "heat_label": "红果热播榜热度6210万（TOP9）",
     "plot_hook": "底层小兵从炮灰一路血战突围，打破阶层封锁最终夺权封王。",
     "us_adaptation": {
       "us_title_idea": "From Street Fighter to Underground King（从街头拳手到地下之王）",
-      "identity_setting_swap": "底特律地下拳馆与跨国私人安保帝国，军功体系改为暗网安保权位阶梯晋升。",
-      "opening_hook_15s": "黑雨夜百名黑衣保镖齐刷刷单膝跪地让出红毯，切字幕“72小时前”他正被踩在泥水笼斗场。",
-      "horizontal_pacing_note": "倒叙冷开场抓死YouTube前30秒留存，打斗采用硬核快剪特写克制血腥。"
+      "identity_setting_swap": "底特律地下拳馆与跨国安保帝国，军功体系改为安保权位晋升。",
+      "opening_hook_15s": "黑雨夜百名保镖齐刷刷跪地让出红毯，黑屏“72小时前”他被踩在泥水笼斗场。",
+      "horizontal_pacing_note": "倒叙冷开场抓死YouTube前30秒留存。"
     }
   },
   {
     "title": "公司负债十亿，妻子却让他掌权",
     "platform": "红果短剧",
     "genres": ["都市", "商战", "逆袭"],
+    "tropes": ["隐形首富/装穷掉马", "契约闪婚/替嫁"],
     "heat_score": 90,
     "heat_label": "红果真人新剧榜热度4549万",
     "plot_hook": "被轻视的丈夫临危受命接盘濒死集团，以隐藏商业天赋力挽狂澜反杀股东。",
     "us_adaptation": {
       "us_title_idea": "Bankrupt Firm Gave the Janitor the Keys（十亿负债公司把钥匙交给了保洁）",
-      "identity_setting_swap": "旧金山濒临破产的家族科技集团，董事会嘲笑女主把总裁印章交给了“没名分的丈夫”。",
-      "opening_hook_15s": "债主带人查封大楼现场，男主把一枚黑色U盘插进投影仪，三分钟内让所有唱衰高管股价腰斩。",
-      "horizontal_pacing_note": "用金融大屏数据暴跌暴涨的横屏视觉奇观替代枯燥口头商战对白。"
+      "identity_setting_swap": "旧金山濒临破产的家族科技集团，董事会嘲笑女主把总裁印章交给了“穷丈夫”。",
+      "opening_hook_15s": "债主查封大楼现场，男主插上黑色U盘三分钟让所有唱衰高管股价腰斩。",
+      "horizontal_pacing_note": "用金融大屏暴跌暴涨横屏奇观替代枯燥口头商战。"
     }
   },
   {
     "title": "藏匿星光",
     "platform": "红果短剧",
     "genres": ["重生", "重逢复仇", "都市"],
-    "heat_score": 88,
+    "tropes": ["重生/二世改命", "出轨背叛反杀"],
+    "heat_score": 89,
     "heat_label": "红果热播都市重生复仇",
-    "plot_hook": "被挚爱与闺蜜联手害死的女主重生归来，冷静布下连环局逐一讨债并遇见真正守护者。",
+    "plot_hook": "被挚爱与闺蜜联手害死的女主重生归来，冷静布连环局逐一讨债。",
     "us_adaptation": {
-      "us_title_idea": "Reborn to Bury My Cheating Ex（重生归来，亲手埋葬出轨前任）",
-      "identity_setting_swap": "洛杉矶时尚公关圈，重生回到订婚夜抓包前，反手把渣男和闺蜜送进税务与舆情风暴。",
-      "opening_hook_15s": "顶楼香槟杯碎裂瞬间她被推下天台，下一秒在订婚宴化妆镜前睁眼，冷笑按下手机录音键。",
-      "horizontal_pacing_note": "冷静克制的女性复仇美学，每一段10分钟小单元收束一个反派小喽啰。"
+      "us_title_idea": "Reborn to Bury My Cheating Ex（重生归来亲手埋葬出轨前任）",
+      "identity_setting_swap": "洛杉矶时尚公关圈，重生回订婚夜抓包前，反手送渣男闺蜜入舆情风暴。",
+      "opening_hook_15s": "天台香槟碎裂她被推下，下一秒在化妆镜前睁眼冷笑按下手机录音键。",
+      "horizontal_pacing_note": "每10分钟小单元收束一名共犯，节奏凌厉。"
     }
   },
   {
     "title": "远嫁被欺我反手掀桌",
     "platform": "红果短剧",
     "genres": ["出轨", "虐恋", "大女主"],
+    "tropes": ["恶毒继母/婆家打脸", "出轨背叛反杀"],
     "heat_score": 89,
     "heat_label": "红果高热女性觉醒反杀",
-    "plot_hook": "孤身远嫁遭婆家与丈夫联手欺凌，女主彻底清醒掀翻餐桌断联离婚，开启高光逆袭。",
+    "plot_hook": "孤身远嫁遭婆家与丈夫联手欺凌，女主彻底清醒掀翻餐桌断联离婚开启逆袭。",
     "us_adaptation": {
       "us_title_idea": "I Flip the Table on My Toxic In-Laws（被恶毒婆家羞辱后我当场掀桌）",
-      "identity_setting_swap": "加州女孩远嫁中西部保守豪门，感恩节晚宴被当众羞辱后反手曝光丈夫婚外账单并拿走赔偿。",
-      "opening_hook_15s": "感恩节长桌婆婆把账单甩在她脸上叫她滚蛋，她面无表情掀起整张白色桌布，冷声丢下律师函。",
-      "horizontal_pacing_note": "家庭餐桌群像极具横屏戏剧张力，精准触发欧美观众对“Toxic In-Laws”的强共鸣。"
+      "identity_setting_swap": "感恩节长桌被婆婆甩账单羞辱后，当场掀桌曝光丈夫婚外账单并索赔。",
+      "opening_hook_15s": "婆婆把账单甩在她脸上喊滚蛋，她面无表情掀起整张白色桌布丢下律师函。",
+      "horizontal_pacing_note": "精准触发欧美观众对 Toxic In-Laws 的强共鸣。"
     }
   },
   {
-    "title": "旷野萤花",
+    "title": "脱缰",
     "platform": "红果短剧",
-    "genres": ["暗恋", "心动拉扯", "豪门"],
-    "heat_score": 87,
-    "heat_label": "红果开播24h冲入真人剧前列",
-    "plot_hook": "多年隐忍暗恋遇上克制温柔守护，豪门外冷内热男主悄然沦陷。",
+    "genres": ["总裁", "禁忌恋", "心动拉扯"],
+    "tropes": ["冷面霸总破防", "黑帮教父/禁忌恋"],
+    "heat_score": 89,
+    "heat_label": "红果高张力都市拉扯爆款",
+    "plot_hook": "克制理性的豪门掌权者遇上倔强不驯的女主，理智防线一步步彻底失控。",
     "us_adaptation": {
-      "us_title_idea": "Wildflowers in His Cold Penthouse（冷面总裁顶楼公寓里的野花）",
-      "identity_setting_swap": "西雅图植物插画师暗恋建筑巨头男主五年，重逢后同住山顶玻璃别墅拉扯升温。",
-      "opening_hook_15s": "暴雨停电的落地窗前，她以为暗恋十年无人知晓，黑暗中他点亮火柴映出他西装内袋里的旧画。",
-      "horizontal_pacing_note": "强氛围电影感打光，适合YouTube高画质横屏爱情长片受众。"
+      "us_title_idea": "Unchained: The Billionaire's Obsession（失控：冷面首富的偏执偏爱）",
+      "identity_setting_swap": "纽约冷峻律师事务所继承人 × 倔强辩护女主，办公室到雨夜公寓极致拉扯。",
+      "opening_hook_15s": "雨夜电梯停电，一向禁欲的总裁一把拉住想离开的她：“这次别想再逃。”",
+      "horizontal_pacing_note": "高对比暗调摄影营造好莱坞爱情惊悚质感。"
     }
   },
   {
-    "title": "流星",
+    "title": "厉总，你找错夫人了",
     "platform": "红果短剧",
-    "genres": ["悬疑穿越", "重逢复仇", "心动拉扯"],
-    "heat_score": 87,
-    "heat_label": "红果高热悬疑复仇拉扯",
-    "plot_hook": "真假身份谜局与宿命重逢交织，男主女主亦敌亦友试探拉扯，共同揭开旧案真相。",
-    "us_adaptation": {
-      "us_title_idea": "Meteor: Love Inside the Murder Case（流星：谋杀案里的危险心动）",
-      "identity_setting_swap": "纽约悬疑调查记者 × 疑点重重的财阀继承人，暴雨夜凶案现场双强交锋。",
-      "opening_hook_15s": "警戒线外她举起相机偷拍，凶手遗落的怀表竟与他手腕上的家族纹章一模一样。",
-      "horizontal_pacing_note": "每10分钟抛出一个新线索反转，用好莱坞悬疑惊悚声效拉高完播率。"
-    }
-  },
-  {
-    "title": "将军将我贬妻为妾，圣旨赐下后他慌了",
-    "platform": "红果短剧",
-    "genres": ["古风", "大女主", "重逢复仇"],
+    "genres": ["替身", "总裁", "马甲"],
+    "tropes": ["真假千金/流落继承人", "冷面霸总破防"],
     "heat_score": 88,
-    "heat_label": "DataEye热力榜前列古装复仇",
-    "plot_hook": "将军功成背信弃义欲贬妻为妾，女主不哭不闹亮出顶格身份恩赐，前夫瞬间追悔莫及。",
+    "heat_label": "红果经典真假救命恩人爆款",
+    "plot_hook": "霸总苦寻多年恩人却被心机女冒名顶替，真相曝光瞬间追悔莫及。",
     "us_adaptation": {
-      "us_title_idea": "Warlord Demoted Me, Then the King Kneeled（将军休妻当天，国王为我下跪）",
-      "identity_setting_swap": "架空欧洲中世纪公爵领地，将军战归带回白月光欲降格王妃，结果女主实为王国唯一女公爵。",
-      "opening_hook_15s": "大殿之上将军把降妾书踩在脚下，下一秒皇家骑兵踹开城门齐呼“恭迎摄政女公爵驾到”。",
-      "horizontal_pacing_note": "欧式古堡礼服与大场面骑兵横屏视觉极度炸裂，海外观众零文化理解门槛。"
+      "us_title_idea": "Billionaire, You Married the Wrong Woman（总裁，你认错救命恩人了）",
+      "identity_setting_swap": "冒牌心机闺蜜窃取信物嫁进纽约豪门，真正救命女主隐身在设计部默默发光。",
+      "opening_hook_15s": "晚宴上他把祖传项链戴给冒牌货，却没看见角落里服务生手腕一模一样的旧疤。",
+      "horizontal_pacing_note": "信息差悬念拉满，揭晓时刻爆发力极强。"
     }
   },
   {
-    "title": "桃烬九重天",
+    "title": "替嫁医妻",
     "platform": "红果短剧",
-    "genres": ["玄幻", "虐恋", "重逢复仇"],
+    "genres": ["神医", "闪婚", "豪门"],
+    "tropes": ["契约闪婚/替嫁", "隐形首富/装穷掉马"],
     "heat_score": 88,
-    "heat_label": "红果古装仙侠复仇天花板",
-    "plot_hook": "深情错付遭灭族献祭，女主浴火重生黑化归来，让曾经负她的三界之主血债血偿。",
+    "heat_label": "红果神医+闪婚高频爆款",
+    "plot_hook": "被迫替嫁给病危财阀的草根女孩，实为隐藏顶级外科天才，一路打脸护夫。",
     "us_adaptation": {
-      "us_title_idea": "Ashes of the Rejected Moon Goddess（被弃月神灰烬重生）",
-      "identity_setting_swap": "欧美狼人与月神神话体系：女主遭阿尔法伴侣剥夺徽记祭祀，浴火觉醒为至高月神。",
-      "opening_hook_15s": "冰原祭坛上伴侣亲手折断她的狼牙项坠，白雪瞬间染成金焰，她睁开鎏金双眼俯视跪地狼群。",
-      "horizontal_pacing_note": "完美嫁接欧美最吸量的Werewolf/Alpha大世界观，横屏奇幻特效极具点击率。"
+      "us_title_idea": "The Substitute Bride Was a Secret Surgeon（替嫁新娘竟是传奇外科天才）",
+      "identity_setting_swap": "波士顿豪门庄园，用现代神经外科急救取代中医针灸，救活昏迷CEO打脸恶毒继妹。",
+      "opening_hook_15s": "所有专家宣布放弃抢救准备拔管，新婚妻子一把扯掉头纱接过手术刀。",
+      "horizontal_pacing_note": "医疗奇迹+豪门爽剧双轮驱动欧美留存。"
     }
   },
   {
     "title": "孤客寻命",
     "platform": "红果短剧",
     "genres": ["玄幻", "扮猪吃虎", "逆袭"],
+    "tropes": ["狼人/阿尔法/奇幻", "隐形首富/装穷掉马"],
     "heat_score": 91,
-    "heat_label": "红果男频漫剧榜TOP1（90亿播）",
-    "plot_hook": "看似病弱短命的边缘少年隐藏绝世命格，一路扮猪吃虎破局杀敌逆转死局。",
+    "heat_label": "红果男频高播爆款",
+    "plot_hook": "看似病弱短命的边缘少年隐藏绝世命格，一路扮猪吃虎破局逆转死局。",
     "us_adaptation": {
       "us_title_idea": "The Cursed Boy With God's Watch（被诅咒少年手握神之怀表）",
-      "identity_setting_swap": "哥特风欧美异能学院，全校嘲笑的“零魔力病弱生”实为唯一能暂停时间并反转死咒之人。",
-      "opening_hook_15s": "沙漏流尽众人都以为他必死，他咳嗽着擦去嘴角水渍，轻轻拨动怀表让整座竞技场倒流十秒。",
-      "horizontal_pacing_note": "适合AI仿真人/动态漫横屏电影，高概念设定最抓YouTube男性核心受众。"
+      "identity_setting_swap": "哥特风欧美异能学院，零魔力病弱生实为唯一能暂停时间之人。",
+      "opening_hook_15s": "沙漏流尽众人都以为他必死，他轻轻拨动怀表让整座竞技场倒流十秒。",
+      "horizontal_pacing_note": "高概念设定最抓YouTube男性核心受众。"
     }
   },
   {
     "title": "战神归来，七个姐姐皆非凡",
     "platform": "红果短剧",
     "genres": ["团宠", "都市", "逆袭"],
+    "tropes": ["隐形首富/装穷掉马", "恶毒继母/婆家打脸"],
     "heat_score": 89,
     "heat_label": "红果高热都市战神团宠",
-    "plot_hook": "失散多年的顶配弟弟强势归来，七位身居各行业巅峰的姐姐集体护短开启全员打脸。",
+    "plot_hook": "失散多年的顶配弟弟强势归来，七位身居各行业巅峰的姐姐集体护短打脸。",
     "us_adaptation": {
       "us_title_idea": "Seven Billionaire Sisters Spoil Their Soldier Brother（七位亿万姐姐宠爆退伍小弟）",
-      "identity_setting_swap": "退伍特种兵回归纽约，七位姐姐分别是华尔街女王、首席外科医生、顶流影后、国防承包商等。",
-      "opening_hook_15s": "势利未婚妻在餐厅羞辱退伍男主买不起单，七辆黑曜石豪车同时堵死整条第五大道。",
-      "horizontal_pacing_note": "每位姐姐自带专属名场面出场，横屏群像豪车阵列拉满极致爽感。"
+      "identity_setting_swap": "退伍特种兵回归纽约，七位姐姐分别是华尔街女王、首席医生、影后等。",
+      "opening_hook_15s": "势利未婚妻在餐厅羞辱男主买不起单，七辆黑曜石豪车同时堵死第五大道。",
+      "horizontal_pacing_note": "横屏群像豪车阵列拉满极致爽感。"
     }
   },
   {
-    "title": "二嫁",
-    "platform": "河马剧场",
-    "genres": ["虐恋", "大女主", "逆袭"],
-    "heat_score": 95,
-    "heat_label": "河马剧场2026 Q1综合热度TOP2",
-    "plot_hook": "女主发现前夫越界后毫不拖泥带水离婚，二嫁更有格局的顶豪男主，前夫追悔莫及却再无机会。",
+    "title": "旷野萤花",
+    "platform": "红果短剧",
+    "genres": ["暗恋", "心动拉扯", "豪门"],
+    "tropes": ["破镜重圆/多年重逢", "冷面霸总破防"],
+    "heat_score": 87,
+    "heat_label": "红果开播24h冲入真人剧前列",
+    "plot_hook": "多年隐忍暗恋遇上克制温柔守护，豪门外冷内热男主悄然沦陷。",
     "us_adaptation": {
-      "us_title_idea": "Remarried to My Ex's Richer Rival（离婚后我二嫁了前夫最怕的死对头）",
-      "identity_setting_swap": "纽约曼哈顿离婚诉讼律师女主，果断踢开出轨前夫后嫁给其公司最大收购方掌门人。",
-      "opening_hook_15s": "前夫甩出离婚协议冷笑她离开自己一无所有，她转身坐进门口宾利，后座正是前夫跪求注资的大佬。",
-      "horizontal_pacing_note": "严守欧美“出轨渣男永不复合”铁律，让二嫁男主的克制尊重与前夫的崩溃形成极致对照。"
+      "us_title_idea": "Wildflowers in His Cold Penthouse（冷面总裁顶楼公寓里的野花）",
+      "identity_setting_swap": "西雅图植物插画师暗恋建筑巨头五年，重逢后同住山顶玻璃别墅升温。",
+      "opening_hook_15s": "停电落地窗前他点亮火柴，微光映出西装内袋珍藏十年的旧画。",
+      "horizontal_pacing_note": "电影感打光适配YouTube高画质爱情长片。"
     }
   },
   {
-    "title": "悲秋误半生",
-    "platform": "河马剧场",
-    "genres": ["出轨", "虐恋", "重逢复仇"],
-    "heat_score": 93,
-    "heat_label": "DataEye热力日榜TOP5",
-    "plot_hook": "妻子发现丈夫长期出轨转移资产后拒绝内耗，冷静收集全套铁证一步步完成绝地反击。",
-    "us_adaptation": {
-      "us_title_idea": "Evidence of a Dying Marriage（出轨丈夫的破产倒计时）",
-      "identity_setting_swap": "旧金山建筑设计师妻子，在结婚十周年晚宴上暗中完成离岸账务追回与股权锁死。",
-      "opening_hook_15s": "她静静站在浴室门外拍下丈夫手机转账记录，擦干眼泪在记事本划掉“结婚纪念日”写上“清算第1天”。",
-      "horizontal_pacing_note": "前半段细腻隐忍积攒压抑情绪，后半段每场法庭/发布会都是高能爆破点。"
-    }
-  },
-  {
-    "title": "妈妈，别回头，一直跑下去",
-    "platform": "河马剧场",
-    "genres": ["亲情", "虐恋", "逆袭"],
-    "heat_score": 95,
-    "heat_label": "首日登顶DataEye热力榜与河马热搜",
-    "plot_hook": "绝境中的母亲用尽全部力量托举孩子逃离窒息家庭与不公命运，催泪情绪爆发力极强。",
-    "us_adaptation": {
-      "us_title_idea": "Run, Mom, Never Look Back（妈妈，别回头，一直跑下去）",
-      "identity_setting_swap": "美国南方小镇单亲母亲带着女儿逃离赌徒父亲与暴力债主，一步步逆袭成顶尖律师保护女儿。",
-      "opening_hook_15s": "暴雨雷鸣的泥泞公路，赤脚母亲背着发烧女儿狂奔，身后车灯刺眼逼近，她死死捂住女儿眼睛。",
-      "horizontal_pacing_note": "极强母爱共情内核天然通吃YouTube欧美家庭受众，用静音画面即可在0-3秒抓泪点。"
-    }
-  },
-  {
-    "title": "猛虎出山，我的女儿你也敢碰",
-    "platform": "河马剧场",
-    "genres": ["亲情", "萌宝", "逆袭"],
-    "heat_score": 92,
-    "heat_label": "河马剧场爆款护娃父爱爽剧",
-    "plot_hook": "隐退巅峰强者为守护亲生女儿重出江湖，女儿遭霸凌羞辱瞬间触发雷霆反击。",
-    "us_adaptation": {
-      "us_title_idea": "Nobody Touches My Daughter（谁敢动我的女儿）",
-      "identity_setting_swap": "美国退伍特战老兵在修车厂隐姓埋名，女儿在贵族学校被霸凌住院后，他重新拨通五角大楼暗线。",
-      "opening_hook_15s": "医院走廊上校董嚣张把医药费支票扔地上，父亲摘下满是油污的手套，袖口露出传奇特战勋章刺青。",
-      "horizontal_pacing_note": "硬汉护女+《飓风营救》式压迫感横屏剪辑，天然契合欧美男频爆款偏好。"
-    }
-  },
-  {
-    "title": "帝",
-    "platform": "河马剧场",
-    "genres": ["玄幻", "重逢复仇", "逆袭"],
-    "heat_score": 92,
-    "heat_label": "河马102集常青复仇爆款",
-    "plot_hook": "遭灭门陷害的男主历经磨难登顶绝世巅峰，归来见家人受辱随即铁血复仇。",
-    "us_adaptation": {
-      "us_title_idea": "The Exiled King Returns for Blood（被放逐的王者归来清算）",
-      "identity_setting_swap": "架空欧美帝国王室，男主被陷害流放极北冰原三年觉醒王血，率铁骑踏破王城救出妻妹。",
-      "opening_hook_15s": "刑场断头台前铁骑踏雪破门，黑袍男人摘下面具，敌国将军吓得当场跌落马下。",
-      "horizontal_pacing_note": "强史诗冷峻色调，横屏远景展现铁骑与大殿对峙，每15分钟一段高燃破关。"
-    }
-  },
-  {
-    "title": "我的巅峰人生",
-    "platform": "河马剧场",
-    "genres": ["马甲", "扮猪吃虎", "逆袭"],
-    "heat_score": 90,
-    "heat_label": "河马97集高播男频常青榜",
-    "plot_hook": "顶豪继承人为家族试炼伪装成贫困生受尽白眼，身份揭晓瞬间开启全员跪舔打脸。",
-    "us_adaptation": {
-      "us_title_idea": "The Broke Intern Actually Owns the Tower（那个穷实习生其实是整栋楼的主人）",
-      "identity_setting_swap": "纽约曼哈顿摩天楼投行实习生，穿打折西装挤地铁被富二代同事踩踏，季度大会上亲自接管主席位。",
-      "opening_hook_15s": "总监把咖啡泼在穷实习生旧鞋上逼他辞职，下一秒物业总监冲进会议室颤抖着递出整栋大厦转让权。",
-      "horizontal_pacing_note": "“穷酸工位 vs 顶层全景总裁办”横屏视觉反差强烈，百试百灵的欧美高点击母题。"
-    }
-  },
-  {
-    "title": "且以深情度此生",
-    "platform": "河马剧场",
-    "genres": ["豪门", "虐恋", "重逢复仇"],
+    "title": "将军将我贬妻为妾，圣旨赐下后他慌了",
+    "platform": "红果短剧",
+    "genres": ["古风", "大女主", "重逢复仇"],
+    "tropes": ["真假千金/流落继承人", "出轨背叛反杀"],
     "heat_score": 88,
-    "heat_label": "河马高热豪门情感复仇",
-    "plot_hook": "豪门恩怨与深情算计交织，女性角色在背叛与爱恨漩涡中挣脱牢笼反向掌控局面。",
+    "heat_label": "红果/DataEye热力榜前列古装复仇",
+    "plot_hook": "将军功成背信弃义欲贬妻为妾，女主不哭不闹亮出顶格身份让前夫追悔莫及。",
     "us_adaptation": {
-      "us_title_idea": "Vows Built on Ash and Silk（灰烬与丝绸上的豪门誓言）",
-      "identity_setting_swap": "比佛利山庄影业家族恩怨，继妹与未婚夫联手夺权，女主以深情做饵反杀全场。",
-      "opening_hook_15s": "雨夜豪宅葬礼上众人抢着瓜分遗嘱，女主摘下黑纱把一份 DNA 报告轻轻放在灵柩前。",
-      "horizontal_pacing_note": "精品剧级美剧构图与低饱和胶片调色，强化暗流涌动的人性博弈。"
-    }
-  },
-  {
-    "title": "囚心",
-    "platform": "河马剧场",
-    "genres": ["虐恋", "悬疑穿越", "破镜重圆"],
-    "heat_score": 88,
-    "heat_label": "河马82集虐恋悬疑爆款",
-    "plot_hook": "女主曾遭囚禁重创，获救后又因深层误会被男主冷落伤害，真相大白后开启极致追悔。",
-    "us_adaptation": {
-      "us_title_idea": "Caged Truth, Broken Vows（囚笼真相与破碎誓言）",
-      "identity_setting_swap": "太平洋孤岛悬疑宅邸：失踪三年归来的未婚妻遭家族怀疑，唯有男主在揭开绑架真相后崩塌忏悔。",
-      "opening_hook_15s": "暴雨雷光照亮地下室铁门，她浑身发抖缩在角落，推门进来的男人却冷冷丢下验伤报告。",
-      "horizontal_pacing_note": "注意欧美雷区：男主悔改线需严控“零家暴零羞辱”，将冲突转为信息差误会与外部凶手设局。"
-    }
-  },
-  {
-    "title": "相见甚欢恨两难",
-    "platform": "河马剧场",
-    "genres": ["重生", "替身", "虐恋"],
-    "heat_score": 86,
-    "heat_label": "河马高热重生替嫁情感剧",
-    "plot_hook": "经历三世重生的养女再次面对替嫁抉择，彻底撕开偏心养父伪善面具反抗宿命。",
-    "us_adaptation": {
-      "us_title_idea": "Three Lives to Refuse His Ring（三世重生，这次我绝不替嫁）",
-      "identity_setting_swap": "伦敦老牌贵族庄园，第三次重生的养女在订婚晚宴当众退回戒指，亲手斩断被当作筹码的命运。",
-      "opening_hook_15s": "银杯摔碎在波斯地毯上，她看着手腕两道前世旧痕，笑着用剪刀剪碎了养父强迫她穿的嫁纱。",
-      "horizontal_pacing_note": "“三世蒙太奇快闪”做横屏冷开场，前60秒信息密度极高。"
-    }
-  },
-  {
-    "title": "夫人娇纵又如何",
-    "platform": "河马剧场",
-    "genres": ["闪婚", "豪门", "心动拉扯"],
-    "heat_score": 87,
-    "heat_label": "河马高热先婚后爱甜宠",
-    "plot_hook": "表面张扬娇纵实则通透的千金闪婚冷峻财阀，两人互相拆台又暗中护短甜度爆表。",
-    "us_adaptation": {
-      "us_title_idea": "My Spoiled Wife Runs the Boardroom（我那娇纵闪婚妻竟掌管董事会）",
-      "identity_setting_swap": "迈阿密海滩豪宅，名媛女主用“叛逆娇纵”伪装隐藏天才并购手腕，反客为主收服冷面老公。",
-      "opening_hook_15s": "所有人都笑总裁娶了个花瓶大小姐，她在拍卖会举牌三千万拿下对手命脉后歪头问老公：“刷你副卡？”",
-      "horizontal_pacing_note": "轻松明快Romantic Comedy节奏，明媚地中海色调很讨喜YouTube女性受众。"
-    }
-  },
-  {
-    "title": "阴差阳错爱上你",
-    "platform": "河马剧场",
-    "genres": ["闪婚", "替身", "总裁"],
-    "heat_score": 86,
-    "heat_label": "河马热播女频契约豪门",
-    "plot_hook": "阴差阳错签下契约婚姻的男女主角在朝夕相处中打破替身误会，双向动心。",
-    "us_adaptation": {
-      "us_title_idea": "Signed as His Stand-In Bride（签下替身新娘契约后他动心了）",
-      "identity_setting_swap": "芝加哥酒店集团CEO雇佣相似容貌女调香师假扮未婚妻出席奶奶寿宴，假戏真做。",
-      "opening_hook_15s": "一张百万支票推过玻璃桌面：“你只需要笑起来像她，三个月后各不相干。”",
-      "horizontal_pacing_note": "每当旧白月光出现即触发“男主当场选现任”的爽甜反转。"
-    }
-  },
-  {
-    "title": "裴少，夫人又离家出走了",
-    "platform": "河马剧场",
-    "genres": ["总裁", "破镜重圆", "心动拉扯"],
-    "heat_score": 87,
-    "heat_label": "河马热门豪门总裁爆款",
-    "plot_hook": "冷傲总裁以为女主离不开自己，直到她真的清空痕迹远走高飞，高高在上的男人彻底慌了。",
-    "us_adaptation": {
-      "us_title_idea": "The Billionaire's Runaway Wife Never Looked Back（总裁太太离家出走后再没回头）",
-      "identity_setting_swap": "西雅图空旷豪宅：她留下婚戒与一份完美离婚书搬去波特兰重拾建筑事业，前夫追到暴雨车站。",
-      "opening_hook_15s": "私人飞机落地他习惯性喊她的名字，却只见衣帽间空无一物，梳妆台上戒指压着一张签完字的离婚纸。",
-      "horizontal_pacing_note": "空镜留白+情绪低谷配乐极具电影感，拉满“追妻火葬场”悬念。"
-    }
-  },
-  {
-    "title": "顾总的幸孕宠妻",
-    "platform": "河马剧场",
-    "genres": ["怀孕", "萌宝", "豪门"],
-    "heat_score": 88,
-    "heat_label": "河马热门豪门孕妻宠爱剧",
-    "plot_hook": "一夜错缘怀上继承人，冷面总裁得知后化身高调宠妻狂魔，全场保驾护航击退恶毒女配。",
-    "us_adaptation": {
-      "us_title_idea": "Expecting the Cold CEO's Heir（怀上冷面总裁的唯一继承人）",
-      "identity_setting_swap": "纽约曼哈顿：普通花艺师发现怀上顶豪独子后本想偷偷离开，却被CEO直接包下整座私立医院护胎。",
-      "opening_hook_15s": "妇产科走廊女配正想推她下楼，四名黑衣保镖瞬间筑成人墙，CEO大步走来：“谁动她，明天破产。”",
-      "horizontal_pacing_note": "孕妇险境钩子务必严控安全红线，多用威慑与护短高糖动作收场。"
-    }
-  },
-  {
-    "title": "我扮管家接站，她真把我当佣人",
-    "platform": "河马剧场",
-    "genres": ["马甲", "都市", "逆袭"],
-    "heat_score": 89,
-    "heat_label": "河马热播榜前列马甲爆款",
-    "plot_hook": "顶级豪门男主亲自扮演管家测试未婚妻人品，结果对方势利嘴脸暴露无遗，反手退婚惊呆全场。",
-    "us_adaptation": {
-      "us_title_idea": "I Played the Butler for My Greedy Fiancée（我假装管家接机测试贪婪未婚妻）",
-      "identity_setting_swap": "洛杉矶私人机场，隐形亿万富翁穿管家制服接站相亲对象，冷眼记录她对“穷佣人”的每句刻薄。",
-      "opening_hook_15s": "未婚妻嫌“管家”拿行李动作慢，一巴掌甩开箱子：“叫你们老板出来见我！”他淡定摘下白手套。",
-      "horizontal_pacing_note": "标准“先抑后扬”社交实验爽感，极适合10–20分钟横屏爆款结构。"
-    }
-  },
-  {
-    "title": "悬我济世",
-    "platform": "河马剧场",
-    "genres": ["神医", "都市", "逆袭"],
-    "heat_score": 87,
-    "heat_label": "河马高热神医逆袭爆款",
-    "plot_hook": "隐世神医入世屡遭庸医与权贵质疑，一次次起死回生当众打脸赢得全城敬畏。",
-    "us_adaptation": {
-      "us_title_idea": "The Fired Med Student Saved the Senator（被开除的医学生救活了参议员）",
-      "identity_setting_swap": "波士顿顶级医院，被导师剽窃论文赶走的年轻外科天才，在急诊大厅用极限手术救回大人物。",
-      "opening_hook_15s": "监护仪拉成直线所有主任放弃抢救，被脱掉白大褂的年轻人冲进手术室：“再给我三分钟！”",
-      "horizontal_pacing_note": "注意替换为纯现代急诊/外科急救医学，剔除针灸摸脉等东方元素，欧美观众超吃医疗爽剧。"
-    }
-  },
-  {
-    "title": "豪门败家子",
-    "platform": "河马剧场",
-    "genres": ["商战", "豪门", "逆袭"],
-    "heat_score": 86,
-    "heat_label": "河马96集都市商战逆袭",
-    "plot_hook": "表面挥霍无度的豪门二世祖，实则每次“败家”都精准踩中未来暴利风口完成家族反转。",
-    "us_adaptation": {
-      "us_title_idea": "The Trust-Fund Idiot Who Accidentally Bought Google（看似败家的富二代其实全盘算好了）",
-      "identity_setting_swap": "纽约家族基金信托考题：老爷子逼孙子赔光一亿美元，结果他每次乱投冷门项目都疯狂翻十倍。",
-      "opening_hook_15s": "家族大会上长老们怒骂他买了一块没人要的荒地，下一秒市政厅宣布新国际机场就建在正中央。",
-      "horizontal_pacing_note": "强反差幽默+商战打脸节奏明快，适合YouTube轻松下饭长片。"
-    }
-  },
-  {
-    "title": "丈夫的陷阱",
-    "platform": "河马剧场",
-    "genres": ["出轨", "悬疑穿越", "重逢复仇"],
-    "heat_score": 87,
-    "heat_label": "河马高热婚姻悬疑复仇",
-    "plot_hook": "看似模范婚姻实则暗藏杀局，妻子识破丈夫与闺蜜联合骗保阴谋后将计就计。",
-    "us_adaptation": {
-      "us_title_idea": "My Husband's Perfect Life Insurance Trap（模范丈夫的完美骗保杀局）",
-      "identity_setting_swap": "佛罗里达海滨别墅，妻子无意发现丈夫替自己偷偷加购千万意外险且刹车油管被人为动过。",
-      "opening_hook_15s": "丈夫温柔替她系上安全带微笑挥手，她在后视镜里看见他手机弹出“已出发，准备动手”。",
-      "horizontal_pacing_note": "经典好莱坞家庭惊悚片质感，悬念钩子密集，完播率极其优秀。"
-    }
-  },
-  {
-    "title": "自坠深渊",
-    "platform": "河马剧场",
-    "genres": ["豪门", "重逢复仇", "逆袭"],
-    "heat_score": 86,
-    "heat_label": "河马热门绝境复仇爽剧",
-    "plot_hook": "被至亲联手推入绝境的主角冷静隐忍重组力量，让曾经算计她的人自食恶果坠入深渊。",
-    "us_adaptation": {
-      "us_title_idea": "Pushed Into the Abyss, Back With Vengeance（被推入深渊后我带着风暴归来）",
-      "identity_setting_swap": "芝加哥房地产世家，女主被陷害入狱三年出狱后，逐一揭穿当年伪证链。",
-      "opening_hook_15s": "监狱铁门在她身后轰然打开，门外记者围堵提问复仇吗，她只淡淡摘下墨镜：“游戏刚开场。”",
-      "horizontal_pacing_note": "冷峻美剧《复仇》风，每15分钟击垮一名核心共犯。"
-    }
-  },
-  {
-    "title": "沉睡恋人",
-    "platform": "河马剧场",
-    "genres": ["闪婚", "豪门", "心动拉扯"],
-    "heat_score": 85,
-    "heat_label": "河马热门隐形豪门先婚后爱",
-    "plot_hook": "植物人财阀昏迷之际女主被迫冲喜嫁入豪门，却在某夜惊觉男人其实一直在默默醒来守护她。",
-    "us_adaptation": {
-      "us_title_idea": "My Coma Billionaire Husband Woke Up First（我的植物人亿万老公其实早就醒了）",
-      "identity_setting_swap": "洛杉矶顶豪庄园，家族逼女主嫁给车祸昏迷的大少爷，却不知他早已恢复意识并暗中记下所有真心。",
-      "opening_hook_15s": "贪婪亲戚当着病床嘲笑她守活寡，她关灯睡去后，病床上的男人缓缓睁开双眼，替她拉好被角。",
-      "horizontal_pacing_note": "经典的“信息差暗爽”：观众全程开上帝视角看着男主演戏护妻。"
-    }
-  },
-  {
-    "title": "仙尊下山，无人可挡",
-    "platform": "河马剧场",
-    "genres": ["玄幻", "神医", "逆袭"],
-    "heat_score": 87,
-    "heat_label": "DataEye热力榜破百万爽剧",
-    "plot_hook": "绝世强者携无敌实力与救命绝技下山入世，踩碎一切豪门规则。",
-    "us_adaptation": {
-      "us_title_idea": "The Mountain Recluse Shakes New York（隐世强者震动纽约顶豪）",
-      "identity_setting_swap": "阿拉斯加雪山隐居多年的前传奇军医兼格斗宗师重返纽约兑现旧诺。",
-      "opening_hook_15s": "破旧皮夹克青年站在顶级私密俱乐部门口被保安嘲笑，下一秒全美首富亲自赤脚冲下台阶相迎。",
-      "horizontal_pacing_note": "16:9雪山极景切纽约繁华霓虹，用空间巨大反差奠定大片开场。"
+      "us_title_idea": "Warlord Demoted Me, Then the King Kneeled（将军休妻当天国王为我下跪）",
+      "identity_setting_swap": "架空欧洲中世纪公爵领地，结果被降格的王妃实为王国唯一摄政女公爵。",
+      "opening_hook_15s": "将军踩碎降妾书瞬间，皇家骑兵破门齐呼：“恭迎摄政女公爵！”",
+      "horizontal_pacing_note": "欧式古堡与骑兵大场面横屏极度炸裂。"
     }
   },
   {
     "title": "五十岁隐藏身份，我遇见真爱",
     "platform": "抖音",
     "genres": ["年龄差", "马甲", "豪门"],
+    "tropes": ["隐形首富/装穷掉马", "恶毒继母/婆家打脸"],
     "heat_score": 96,
     "heat_label": "抖音银发甜宠黑马（热度8.5亿+）",
-    "plot_hook": "五十岁隐形首富装作普通蓝领相亲，遇到善良踏实的同龄女子，反杀势利儿女收获真爱。",
+    "plot_hook": "五十岁隐形首富装作蓝领相亲，遇到善良同龄女子，反杀势利儿女收获真爱。",
     "us_adaptation": {
-      "us_title_idea": "Undercover Billionaire Dad Finds Real Love at 55（五十五岁隐形首富装穷相亲遇真爱）",
-      "identity_setting_swap": "亚利桑那退休社区/咖啡馆，55岁装成修车工的科技富豪遇见真诚女烘焙师，携手打脸势利亲属。",
-      "opening_hook_15s": "相亲桌上女方亲戚笑他开二手卡车配不上任何人，善良店主默默把账单撕了：“我觉得你很踏实。”",
-      "horizontal_pacing_note": "银发情感赛道在YouTube中老年欧美受众中转化率奇高，温暖明亮调色极其吸粉。"
-    }
-  },
-  {
-    "title": "女儿在楼道里啃馒头，我不忍了",
-    "platform": "抖音",
-    "genres": ["亲情", "萌宝", "逆袭"],
-    "heat_score": 95,
-    "heat_label": "抖音亲情虐心爆款（热度5.6亿+）",
-    "plot_hook": "出差归来的家长惊见年幼女儿被恶毒亲属关在门外啃冷馒头，瞬间爆发雷霆反击。",
-    "us_adaptation": {
-      "us_title_idea": "Found My Daughter Eating Bread in the Cold Hallway（看见女儿蹲在冷楼道啃面包，我彻底不忍了）",
-      "identity_setting_swap": "芝加哥公寓楼道：刚从海外回来的母亲看见女儿被继母锁在门外吃冷硬面包，里面正开生日派对。",
-      "opening_hook_15s": "推开安全门她愣住——穿破薄衫的小女孩瑟瑟发抖抱着一块冷面包，一墙之隔却传来笑声与生日歌。",
-      "horizontal_pacing_note": "严格守住欧美红线（零直接暴力虐童，只用门内外冷暖对比与冷面包视觉冲击引爆愤怒）。"
-    }
-  },
-  {
-    "title": "庄园保姆，成了全家白月光！",
-    "platform": "抖音",
-    "genres": ["大女主", "豪门", "团宠"],
-    "heat_score": 93,
-    "heat_label": "抖音热播爆款（热度5亿+）",
-    "plot_hook": "年轻心理系保姆入职阴郁怪癖顶豪庄园，用真诚治愈创伤累累的一家人并逆袭成全家宠儿。",
-    "us_adaptation": {
-      "us_title_idea": "The Nanny Who Healed the Cursed Mansion（那个治愈了整座暗黑庄园的小保姆）",
-      "identity_setting_swap": "康涅狄格州哥特古宅，失语小少爷、冷漠父亲和暴躁老爷子全部被阳光心理学女保姆温柔救赎。",
-      "opening_hook_15s": "前十位保姆都在一小时内被吓哭逃跑，她却笑着坐到小少爷身边折了一架纸飞机飞过长桌。",
-      "horizontal_pacing_note": "极适合横屏长片温馨慢热转高甜团宠，治愈氛围媲美《音乐之声》现代版。"
+      "us_title_idea": "Undercover Billionaire Dad Finds Real Love at 55（五十五岁首富装穷相亲遇真爱）",
+      "identity_setting_swap": "亚利桑那咖啡馆：装成修车工的科技富豪遇见真诚女烘焙师，打脸势利亲属。",
+      "opening_hook_15s": "亲戚笑他开二手卡车，善良店主默默撕掉账单：“我觉得你很踏实。”",
+      "horizontal_pacing_note": "银发情感在YouTube欧美中老年受众转化极高。"
     }
   },
   {
     "title": "知道我身份后你哭什么",
     "platform": "抖音",
     "genres": ["马甲", "都市", "逆袭"],
+    "tropes": ["隐形首富/装穷掉马", "出轨背叛反杀"],
     "heat_score": 96,
     "heat_label": "DataEye抖音端原生月榜TOP1（月增2亿）",
-    "plot_hook": "主角甘愿隐身守护伴侣却惨遭嫌弃背叛，亮出顶级真实身份后对方痛哭悔恨为时已晚。",
+    "plot_hook": "主角隐身守护伴侣惨遭嫌弃背叛，亮出顶级真实身份后对方痛哭悔恨为时已晚。",
     "us_adaptation": {
-      "us_title_idea": "Too Late to Cry Once You Know Who I Am（知道我的真实身份后你哭什么）",
-      "identity_setting_swap": "硅谷科技创投圈：隐瞒匿名投资人身份的丈夫被前妻当成无能主夫踢出门，融资大会现场揭晓身份。",
-      "opening_hook_15s": "签完离婚书前妻把他的旧行李箱踹下台阶，十分钟后她排队恳求的神秘金主坐上了主评审椅。",
-      "horizontal_pacing_note": "直击“悔恨美学”，前10分钟积压势利打压，中段一次性揭晓全场石化。"
+      "us_title_idea": "Too Late to Cry Once You Know Who I Am（知道我的身份后你哭什么）",
+      "identity_setting_swap": "硅谷创投圈：隐形投资人丈夫被踢出门，十分钟后坐上融资大会主评审椅。",
+      "opening_hook_15s": "前妻把旧行李箱踹下台阶，下一秒她跪求的神秘金主摘下墨镜。",
+      "horizontal_pacing_note": "极致悔恨美学，中段一次性揭晓全场石化。"
     }
   },
   {
     "title": "你喜欢阔少，我暴露家产你哭什么",
     "platform": "抖音",
     "genres": ["扮猪吃虎", "都市", "逆袭"],
+    "tropes": ["隐形首富/装穷掉马", "出轨背叛反杀"],
     "heat_score": 95,
     "heat_label": "DataEye端原生月增2亿（累计2.9亿）",
-    "plot_hook": "前任嫌贫爱富攀附假阔少，主角不再隐藏顶级身家，当场让假阔少与前任双双破产崩溃。",
+    "plot_hook": "前任嫌贫爱富攀附假阔少，主角不再隐藏顶级身家当场让二人破产崩溃。",
     "us_adaptation": {
-      "us_title_idea": "She Chose the Fake Rich Guy Over the Owner（她甩了我选假富二代，结果我是庄园主人）",
-      "identity_setting_swap": "迈阿密游艇派对，前女友挽着炫富租车男羞辱低调男主，结果男主才是游艇俱乐部与车队幕后老板。",
-      "opening_hook_15s": "假阔少举着租来的劳斯莱斯钥匙大笑嘲讽，俱乐部总经理快步鞠躬：“先生，您刚批了那辆车的收回令。”",
-      "horizontal_pacing_note": "直爽打脸无尿点，节奏紧凑适配10–15分钟YouTube高留存合集。"
+      "us_title_idea": "She Chose the Fake Rich Guy Over the Owner（她甩我选假富二代，结果我是庄园主人）",
+      "identity_setting_swap": "迈阿密游艇派对，前女友挽炫富租车男羞辱低调男主，结果男主才是车队老板。",
+      "opening_hook_15s": "假阔少举租来的劳斯莱斯钥匙嘲讽，经理躬身：“先生，您刚批了收回令。”",
+      "horizontal_pacing_note": "直爽打脸无尿点，节奏紧凑适合10–15分钟爆款。"
+    }
+  },
+  {
+    "title": "女儿在楼道里啃馒头，我不忍了",
+    "platform": "抖音",
+    "genres": ["亲情", "萌宝", "逆袭"],
+    "tropes": ["萌宝/弃婴/带球跑", "恶毒继母/婆家打脸"],
+    "heat_score": 95,
+    "heat_label": "抖音亲情虐心爆款（热度5.6亿+）",
+    "plot_hook": "出差归来的家长惊见年幼女儿被恶毒亲属关在门外啃冷馒头，瞬间雷霆反击。",
+    "us_adaptation": {
+      "us_title_idea": "Found My Daughter Eating Bread in the Cold Hallway（看见女儿冷楼道啃面包我不忍了）",
+      "identity_setting_swap": "芝加哥公寓楼道：刚归国的母亲见女儿被继母锁门外，门内正开生日派对。",
+      "opening_hook_15s": "穿薄衫的小女孩抱冷面包发抖，一墙之隔却传来笑声与生日歌。",
+      "horizontal_pacing_note": "严守零直接暴力虐童红线，用冷暖门内外对比引爆愤怒。"
+    }
+  },
+  {
+    "title": "我在八零年代当后妈",
+    "platform": "抖音",
+    "genres": ["年代", "闪婚", "大女主"],
+    "tropes": ["恶毒继母/婆家打脸", "契约闪婚/替嫁"],
+    "heat_score": 95,
+    "heat_label": "抖音现象级年代大女主爆款（单日充值破2000万）",
+    "plot_hook": "现代女大学生穿回八零年代当后妈，嘴毒手稳手撕极品亲戚并征服帅气养猪场老板。",
+    "us_adaptation": {
+      "us_title_idea": "1985 Stepmom Rules the Ranch（穿越1985农场后妈整顿全家）",
+      "identity_setting_swap": "1985年美国蒙大拿州牧场，都市女孩嫁给憨厚帅气农场主，霸气护住继子继女。",
+      "opening_hook_15s": "贪婪亲戚上门抢地契，新后妈拎起铸铁锅挡门前一步不让。",
+      "horizontal_pacing_note": "明媚西部牧场风+爽快嘴替喜剧，欧美老少咸宜。"
     }
   },
   {
     "title": "闺蜜眼睁睁看我被京圈太子宠上天",
     "platform": "抖音",
     "genres": ["心动拉扯", "豪门", "逆袭"],
+    "tropes": ["冷面霸总破防", "恶毒继母/婆家打脸"],
     "heat_score": 94,
     "heat_label": "21次登顶DataEye日榜（热力3100W+）",
-    "plot_hook": "嫉妒心极强的假闺蜜处处抢风头踩女主，殊不知女主已被最顶格的冷面太子爷偏爱独宠。",
+    "plot_hook": "嫉妒心极强的假闺蜜处处踩女主，殊不知女主已被最顶格的冷面太子爷偏爱独宠。",
     "us_adaptation": {
-      "us_title_idea": "My Fake Bestie Watches the Heir Spoil Me（假闺蜜眼睁睁看我被纽约太子宠上天）",
-      "identity_setting_swap": "曼哈顿名媛派对圈，嫉妒闺蜜次次设计女主出丑，却总被低调到场的顶豪继承人当场反杀撑腰。",
-      "opening_hook_15s": "假闺蜜故意把红酒洒在女主礼服上冷笑她买不起，太子爷当场解下千万拍卖会胸针别在她肩头。",
-      "horizontal_pacing_note": "女频爽感密度极高，用横屏慢镜头突出珠宝/礼服与假闺蜜扭曲嫉妒表情的反差。"
+      "us_title_idea": "My Fake Bestie Watches the Heir Spoil Me（假闺蜜眼睁睁看我被太子宠上天）",
+      "identity_setting_swap": "曼哈顿名媛派对圈，嫉妒闺蜜设计女主出丑反被低调继承人当场反杀撑腰。",
+      "opening_hook_15s": "假闺蜜泼红酒冷笑她买不起，太子爷解下千万胸针别在她肩头。",
+      "horizontal_pacing_note": "横屏慢镜头突出珠宝/礼服与扭曲嫉妒表情反差。"
     }
   },
   {
     "title": "悍妻当家",
     "platform": "抖音",
     "genres": ["大女主", "都市", "逆袭"],
+    "tropes": ["恶毒继母/婆家打脸", "隐形首富/装穷掉马"],
     "heat_score": 94,
     "heat_label": "抖音热播单周增1.4亿（累计15.7亿+）",
-    "plot_hook": "性格泼辣果断的大女主整顿烂摊子家庭，把混账亲戚收拾得服服帖帖带着全家发家致富。",
+    "plot_hook": "性格果断的大女主整顿烂摊子家庭，把混账亲戚收拾得服服帖帖发家致富。",
     "us_adaptation": {
       "us_title_idea": "The Boss Wife Takes Over the Chaos（硬核主妇亲自接管一团糟的家）",
-      "identity_setting_swap": "美国中产郊区家庭，一直被吸血的家庭主妇觉醒接管丈夫濒危汽修连锁店，铁腕清退偷懒小叔子。",
-      "opening_hook_15s": "小叔子翘着腿伸手要零花钱，她直接把财务账本和一把铁扳手拍在桌上：“明天起干活领薪，不然滚。”",
-      "horizontal_pacing_note": "市井爽感极强、台词干脆利落，非常讨喜欧美大众家庭观众。"
+      "identity_setting_swap": "美国中产郊区主妇觉醒接管汽修连锁店，铁腕清退偷懒小叔子。",
+      "opening_hook_15s": "小叔子翘腿伸手要钱，她把账本和铁扳手拍在桌上：“干活领薪，不然滚。”",
+      "horizontal_pacing_note": "台词干脆利落，极具美式家庭喜剧爽感。"
     }
   },
   {
-    "title": "贺总，你家萌宝五行缺钱",
+    "title": "裴总每天都想父凭子贵",
     "platform": "抖音",
-    "genres": ["萌宝", "豪门", "都市"],
-    "heat_score": 92,
-    "heat_label": "WETRUE/抖音端原生多次TOP1",
-    "plot_hook": "小财迷萌宝古灵精怪靠“搞钱”天赋误打误撞牵线父母，笑料与甜宠双倍炸裂。",
+    "genres": ["萌宝", "总裁", "怀孕"],
+    "tropes": ["萌宝/弃婴/带球跑", "冷面霸总破防"],
+    "heat_score": 94,
+    "heat_label": "抖音破10亿现象级孕期甜宠",
+    "plot_hook": "独立飒爽女强人意外怀上龙凤胎，高冷顶豪总裁天天变着法求名分。",
     "us_adaptation": {
-      "us_title_idea": "My Tiny Daughter Charges the Billionaire Rent（我的小财迷女儿向亿万老爸收房租）",
-      "identity_setting_swap": "洛杉矶小鬼当家风：六岁萌娃拿着小算盘算账，向突然找上门的富豪亲爸按分钟收“父女见面费”。",
-      "opening_hook_15s": "高冷CEO刚蹲下想抱女儿，小姑娘啪地掏出POS机玩具：“抱一下五百刀，找妈妈聊天另算。”",
-      "horizontal_pacing_note": "喜剧节奏极其适合横屏全家欢观看，可爱爆点切片也便于二次分发。"
+      "us_title_idea": "The CEO Begs His Pregnant Ex for a Ring（顶豪总裁每天跪求孕妻复婚）",
+      "identity_setting_swap": "洛杉矶女高管意外怀上商业死对头双胞胎，冷面总裁化身全职护胎暖男。",
+      "opening_hook_15s": "她把孕检单锁进抽屉想瞒天过海，总裁却抱着两大箱婴儿鞋敲开办公室。",
+      "horizontal_pacing_note": "双强轻喜+反差黏人总裁，完播率极其出色。"
+    }
+  },
+  {
+    "title": "庄园保姆，成了全家白月光！",
+    "platform": "抖音",
+    "genres": ["大女主", "豪门", "团宠"],
+    "tropes": ["恶毒继母/婆家打脸", "冷面霸总破防"],
+    "heat_score": 93,
+    "heat_label": "抖音热播爆款（热度5亿+）",
+    "plot_hook": "心理系保姆入职阴郁怪癖顶豪庄园，用真诚治愈创伤一家人并逆袭成全家宠儿。",
+    "us_adaptation": {
+      "us_title_idea": "The Nanny Who Healed the Cursed Mansion（治愈整座暗黑庄园的小保姆）",
+      "identity_setting_swap": "康涅狄格州哥特古宅，失语小少爷与冷漠父亲被阳光心理学女保姆救赎。",
+      "opening_hook_15s": "前十位保姆一小时吓跑，她笑着折纸飞机飞过长桌逗笑了失语小少爷。",
+      "horizontal_pacing_note": "治愈氛围媲美现代版《音乐之声》。"
     }
   },
   {
     "title": "王妈在顾家当保姆后全家只会搞笑了",
     "platform": "抖音",
     "genres": ["豪门", "大女主", "都市"],
+    "tropes": ["恶毒继母/婆家打脸", "隐形首富/装穷掉马"],
     "heat_score": 93,
     "heat_label": "红果/抖音双榜TOP1（评分9.1）",
-    "plot_hook": "人间清醒嘴替保姆硬刚狗血豪门日常，用神级吐槽把虐恋霸总剧爆改成爆笑解压爽剧。",
+    "plot_hook": "人间清醒嘴替保姆硬刚狗血豪门，用神级吐槽把虐恋霸总爆改成爆笑解压爽剧。",
     "us_adaptation": {
       "us_title_idea": "The Sassy Maid Roasts the Billionaire Family（毒舌保姆把狗血豪门吐槽成喜剧）",
-      "identity_setting_swap": "比佛利山庄豪门，拉美裔或非裔幽默犀利女管家专治“矫情总裁和绿茶未婚妻”，全剧金句爆笑。",
-      "opening_hook_15s": "霸总深情壁咚说“女人你成功引起我注意”，门口保姆拎着拖把翻白眼：“老板，地板刚擦完，请挪到地毯上演。”",
-      "horizontal_pacing_note": "反套路喜剧在YouTube传播力远超普通狗血剧，横屏节奏轻快极易爆量。"
+      "identity_setting_swap": "比佛利山庄豪门，犀利幽默女管家专治矫情总裁与绿茶未婚妻。",
+      "opening_hook_15s": "霸总壁咚刚开口，门口保姆拎拖把翻白眼：“地板刚擦完，请挪去地毯上演。”",
+      "horizontal_pacing_note": "反套路喜剧在YouTube裂变极强。"
     }
   },
   {
-    "title": "骄阳似她总裁归来",
+    "title": "闪婚老伴是豪门",
     "platform": "抖音",
-    "genres": ["大女主", "总裁", "马甲"],
-    "heat_score": 90,
-    "heat_label": "抖音高热女总裁微服私访爆款",
-    "plot_hook": "女总裁隐瞒身份视察自家工地与分公司，亲手揭穿贪腐渣男绿茶并强势整顿。",
+    "genres": ["闪婚", "年龄差", "豪门"],
+    "tropes": ["契约闪婚/替嫁", "隐形首富/装穷掉马"],
+    "heat_score": 93,
+    "heat_label": "抖音银发闪婚破5亿现象级爆款",
+    "plot_hook": "卖盒饭的善良阿姨闪婚隐形千亿总裁，两人携手打脸白眼狼子女走向幸福。",
     "us_adaptation": {
-      "us_title_idea": "Undercover Female CEO Audits Her Own Site（女总裁隐身视察工地手撕渣主管）",
-      "identity_setting_swap": "西雅图建筑帝国女继承人戴安全帽化身实习监理，抓包未婚夫与情妇偷换建材吃回扣。",
-      "opening_hook_15s": "油腻经理嚣张把安全帽砸在她脚边：“这工地老子说了算！”她摘下口罩拨通法务部：“冻结全部账户。”",
-      "horizontal_pacing_note": "工业现场+现代办公楼双横屏场景交替，女强气场极其解气。"
+      "us_title_idea": "I Married a Homeless Diner Guy Who Owns the City（闪婚流浪汉大叔竟拥有整座城）",
+      "identity_setting_swap": "美国小镇餐馆女老板善心嫁给低调退休大叔，儿女逼迫离婚时曝光千亿信托。",
+      "opening_hook_15s": "势利女儿甩出十万叫大叔滚蛋，律师团推门鞠躬：“老爷，董事会等您开会。”",
+      "horizontal_pacing_note": "温暖+爽感兼备，极度抓欧美家庭频道流量。"
+    }
+  },
+  {
+    "title": "贺总，你家萌宝五行缺钱",
+    "platform": "抖音",
+    "genres": ["萌宝", "豪门", "都市"],
+    "tropes": ["萌宝/弃婴/带球跑", "隐形首富/装穷掉马"],
+    "heat_score": 92,
+    "heat_label": "WETRUE/抖音端原生多次TOP1",
+    "plot_hook": "小财迷萌宝靠搞钱天赋牵线父母，笑料与甜宠双倍炸裂。",
+    "us_adaptation": {
+      "us_title_idea": "My Tiny Daughter Charges the Billionaire Rent（小财迷女儿向亿万老爸收房租）",
+      "identity_setting_swap": "六岁萌娃拿着小算盘，向突然找上门的富豪亲爸按分钟收见面费。",
+      "opening_hook_15s": "高冷CEO蹲下想抱女儿，她掏出玩具POS机：“抱一下五百刀，聊天另算。”",
+      "horizontal_pacing_note": "全家欢喜剧节奏，切片传播力极佳。"
     }
   },
   {
     "title": "晚色上春枝",
     "platform": "抖音",
     "genres": ["大女主", "重逢复仇", "豪门"],
+    "tropes": ["出轨背叛反杀", "恶毒继母/婆家打脸"],
     "heat_score": 91,
-    "heat_label": "全网播放破10亿智谋爆款",
-    "plot_hook": "女主手握复仇名单联手落魄闺蜜，双强智谋攻略京圈首富，层层设局清算旧仇。",
+    "heat_label": "抖音全网播放破10亿智谋爆款",
+    "plot_hook": "女主手握复仇名单联手落魄闺蜜，双强智谋攻略首富层层设局清算旧仇。",
     "us_adaptation": {
       "us_title_idea": "A Checklist to Ruin the Manhattan Elite（手握复仇名单攻略曼哈顿首富）",
-      "identity_setting_swap": "纽约上东区名利场，女主与被家族除名的天才黑客闺蜜双剑合璧，逐一划掉复仇名单上的仇人。",
-      "opening_hook_15s": "壁炉火焰跳动，红笔划掉名单上第一个名字，她抬眼望向落地窗外亮着灯的帝国大厦顶层。",
-      "horizontal_pacing_note": "双女主群像+权谋博弈非常适合横屏双人构图，高级感媲美《绯闻女孩》暗黑版。"
+      "identity_setting_swap": "纽约上东区名利场，双女主联手天才黑客逐一划掉复仇名单。",
+      "opening_hook_15s": "红笔划掉第一个仇人名字，窗外正是帝国大厦亮灯顶层。",
+      "horizontal_pacing_note": "暗黑版《绯闻女孩》高级感横屏群像。"
     }
   },
   {
     "title": "闪婚后，亿万总裁把我宠上天",
     "platform": "抖音",
     "genres": ["闪婚", "总裁", "豪门"],
+    "tropes": ["契约闪婚/替嫁", "隐形首富/装穷掉马"],
     "heat_score": 91,
     "heat_label": "抖音播放破10亿经典甜宠",
-    "plot_hook": "为应付家里催婚随手抓来的陌生男人闪婚，婚后才发现低调老公竟是城中隐形亿万总裁。",
+    "plot_hook": "为应付催婚随手抓来的陌生男人闪婚，婚后才发现老公竟是隐形亿万总裁。",
     "us_adaptation": {
-      "us_title_idea": "Accidentally Married a Secret Billionaire（为了逃避催婚，我闪婚了隐形首富）",
-      "identity_setting_swap": "波士顿感恩节前夕，女编辑随便拉了咖啡馆西装帅哥假装闪婚回家交差，婚后处处惊现黑卡特权。",
-      "opening_hook_15s": "“嫁给我，每月房租我付一半。”结果第二天她上班发现公司大楼的产权证印着老公全名。",
-      "horizontal_pacing_note": "轻量高甜+渐进掉马甲爽感，稳定覆盖YouTube女性浪漫长片流量池。"
+      "us_title_idea": "Accidentally Married a Secret Billionaire（逃避催婚闪婚了隐形首富）",
+      "identity_setting_swap": "波士顿感恩节前夕，女编辑拉咖啡馆西装帅哥闪婚，婚后惊现黑卡特权。",
+      "opening_hook_15s": "“房租各付一半。”结果第二天上班发现大楼产权证印着老公全名。",
+      "horizontal_pacing_note": "渐进掉马甲爽感覆盖女性长片大盘。"
+    }
+  },
+  {
+    "title": "骄阳似她总裁归来",
+    "platform": "抖音",
+    "genres": ["大女主", "总裁", "马甲"],
+    "tropes": ["隐形首富/装穷掉马", "出轨背叛反杀"],
+    "heat_score": 90,
+    "heat_label": "抖音高热女总裁微服私访爆款",
+    "plot_hook": "女总裁隐瞒身份视察自家工地与分公司，亲手揭穿贪腐渣男并强势整顿。",
+    "us_adaptation": {
+      "us_title_idea": "Undercover Female CEO Audits Her Own Site（女总裁隐身视察工地手撕渣主管）",
+      "identity_setting_swap": "西雅图建筑帝国女继承人戴安全帽化身实习生抓包未婚夫回扣。",
+      "opening_hook_15s": "经理把安全帽砸她脚边咆哮，她摘下口罩拨通法务：“冻结全部账户。”",
+      "horizontal_pacing_note": "工业现场+摩天办公楼双横屏场景交替。"
+    }
+  },
+  {
+    "title": "离婚后前夫跪求复婚",
+    "platform": "抖音",
+    "genres": ["破镜重圆", "虐恋", "总裁"],
+    "tropes": ["绝症/虐心追悔", "破镜重圆/多年重逢"],
+    "heat_score": 90,
+    "heat_label": "抖音高频追妻火葬场爆款",
+    "plot_hook": "前妻彻底清醒带光芒回归行业巅峰，曾经高傲冷漠的前夫跪求复合。",
+    "us_adaptation": {
+      "us_title_idea": "He Begged on His Knees After the Divorce（离婚后高傲前夫彻底崩塌追悔）",
+      "identity_setting_swap": "严守欧美红线：渣前任不复合，让女主走向更尊重她的顶豪男主。",
+      "opening_hook_15s": "签完离婚书她脱下婚戒放进水杯，三个月后作为行业评审俯视前夫。",
+      "horizontal_pacing_note": "强情绪对照，精准打击欧美女性爽点。"
+    }
+  },
+  {
+    "title": "双面千金归来",
+    "platform": "抖音",
+    "genres": ["千金", "重逢复仇", "豪门"],
+    "tropes": ["真假千金/流落继承人", "隐形首富/装穷掉马"],
+    "heat_score": 90,
+    "heat_label": "抖音真假千金高热爆款",
+    "plot_hook": "曾被抛弃的真千金带着多重顶级马甲强势归来，把冒牌假千金彻底踩在脚下。",
+    "us_adaptation": {
+      "us_title_idea": "The Rejected Daughter Owns the Gala（被赶出家门的真千金掌控晚宴）",
+      "identity_setting_swap": "旧金山慈善晚宴，假千金当众羞辱，却被顶级拍卖师喊出女主才是幕后主人。",
+      "opening_hook_15s": "保安伸手赶人之际，拍卖台大屏突然亮起她的神秘家族徽章。",
+      "horizontal_pacing_note": "宴会大厅横屏群像戏最具戏剧张力。"
+    }
+  },
+  {
+    "title": "重生之我在豪门当团宠",
+    "platform": "抖音",
+    "genres": ["重生", "团宠", "豪门"],
+    "tropes": ["重生/二世改命", "真假千金/流落继承人"],
+    "heat_score": 89,
+    "heat_label": "抖音重生甜宠爆款",
+    "plot_hook": "前世被骗惨死的真千金重生后直接认祖归宗，被全家五个大佬哥哥宠上天。",
+    "us_adaptation": {
+      "us_title_idea": "Reborn Heiress Spoiled by Five Mafia Brothers（重生真千金被五个大佬哥哥宠翻）",
+      "identity_setting_swap": "芝加哥豪门家族五兄弟集体护短，谁敢欺负妹妹直接封杀。",
+      "opening_hook_15s": "重生回到孤儿院门口，五辆防弹豪车同时停下接她回家。",
+      "horizontal_pacing_note": "爽甜节奏明快，适合轻松连看。"
     }
   },
   {
     "title": "涅槃归国当总裁",
     "platform": "抖音",
     "genres": ["总裁", "重逢复仇", "豪门"],
+    "tropes": ["隐形首富/装穷掉马", "恶毒继母/婆家打脸"],
     "heat_score": 89,
     "heat_label": "抖音豪门复仇热播爆款",
-    "plot_hook": "曾被驱逐出国的落魄继承人五年后执掌海外巨头归来，对前家族展开降维打击。",
+    "plot_hook": "被驱逐出国的落魄继承人五年后执掌海外巨头归来，对前家族降维打击。",
     "us_adaptation": {
       "us_title_idea": "Exiled Heir Returns as the New Owner（被驱逐的继承人以新东家身份归来）",
-      "identity_setting_swap": "伦敦投行归来的前豪门弃子，低调收购当年赶走自己的家族集团，在周年庆现场宣布全员重洗。",
-      "opening_hook_15s": "豪门晚宴大屏正在炫耀新融资，红毯尽头推门走入五年前被除名的男人，身后律师宣布：“现在我控股51%。”",
-      "horizontal_pacing_note": "高燃西装登场慢镜头+全场安静落针可闻的横屏音画设计。"
+      "identity_setting_swap": "伦敦投行归来的豪门弃子收购旧家族集团，周年庆现场宣布控股51%。",
+      "opening_hook_15s": "晚宴红毯尽头推门走入五年前被除名的男人，身后律师团高举股权书。",
+      "horizontal_pacing_note": "高燃西装登场慢镜头+全场安静落针可闻。"
     }
   },
   {
     "title": "重生后我报复了渣男全家",
     "platform": "抖音",
     "genres": ["重生", "出轨", "重逢复仇"],
+    "tropes": ["重生/二世改命", "出轨背叛反杀"],
     "heat_score": 89,
     "heat_label": "抖音80集高热复仇大剧",
-    "plot_hook": "前世被渣男全家吸干榨净悲惨离世，重生回到婚前第一天果断断舍离并反手掀翻全家。",
+    "plot_hook": "前世被渣男全家吸干惨死，重生回婚前第一天果断断舍离反手掀翻全家。",
     "us_adaptation": {
-      "us_title_idea": "Reborn to Expose My Fiancé's Greedy Family（重生回订婚前，我曝光渣男贪婪全家）",
-      "identity_setting_swap": "芝加哥医院惊醒回到婚前一个月，女主收回房产首付与联合担保，冷眼看渣男全家狗咬狗崩盘。",
-      "opening_hook_15s": "她微笑把香槟倒进准婆婆手里，下一秒手机弹出“全部共同账户已冻结”提示音。",
-      "horizontal_pacing_note": "每10分钟完成一次“反派伸手→当场打断”的快节奏正反馈。"
+      "us_title_idea": "Reborn to Expose My Fiancé's Greedy Family（重生回订婚前曝光贪婪全家）",
+      "identity_setting_swap": "芝加哥重生回婚前一个月，收回首付与担保冷眼看渣男全家狗咬狗。",
+      "opening_hook_15s": "微笑递香槟给准婆婆瞬间，手机弹出“全部共同账户已冻结”。",
+      "horizontal_pacing_note": "每10分钟完成一次反派伸手→当场打断。"
     }
   },
   {
     "title": "期满之日，举世皆惊",
     "platform": "抖音",
     "genres": ["马甲", "重逢复仇", "都市"],
+    "tropes": ["隐形首富/装穷掉马", "恶毒继母/婆家打脸"],
     "heat_score": 88,
     "heat_label": "全网高热隐忍归来复仇",
-    "plot_hook": "为履行承诺隐姓埋名受屈三年，契约期满之日顶级权势集结降临震翻全城。",
+    "plot_hook": "隐姓埋名受屈三年，契约期满之日顶级权势集结降临震翻全城。",
     "us_adaptation": {
-      "us_title_idea": "When My Three-Year Vow Ends, They All Kneel（三年隐忍期满，全城权贵齐跪）",
-      "identity_setting_swap": "西雅图：退伍暗影顾问为报救命恩隐藏身份当三年普通女婿，离婚日也是保密协议解除日。",
-      "opening_hook_15s": "日历撕下最后一张“365天”，岳母刚把离婚纸拍脸上，天空中三架黑色直升机同时压低盘旋。",
-      "horizontal_pacing_note": "横屏极佳的倒计时悬念感与直升机/车队收场史诗感。"
+      "us_title_idea": "When My Three-Year Vow Ends, They All Kneel（三年隐忍期满全城权贵齐跪）",
+      "identity_setting_swap": "退伍暗影顾问保密协议解除日，岳母刚拍离婚纸，天空三架直升机盘旋。",
+      "opening_hook_15s": "日历撕下最后一张，窗外黑色直升机机队呼啸逼近。",
+      "horizontal_pacing_note": "倒计时悬念+史诗收场。"
     }
   },
   {
     "title": "纠正错位的命运",
     "platform": "抖音",
     "genres": ["亲情", "重生", "重逢复仇"],
+    "tropes": ["重生/二世改命", "萌宝/弃婴/带球跑"],
     "heat_score": 88,
     "heat_label": "抖音热播大女主亲子重生",
-    "plot_hook": "发现婴儿被调包错付半生心血后重生，女主提前守住亲生骨肉并让蓄意换娃者自食恶果。",
+    "plot_hook": "发现婴儿被调包错付半生心血后重生，提前守住亲生骨肉并让真凶自食恶果。",
     "us_adaptation": {
-      "us_title_idea": "Reborn to Stop the Switched-at-Birth Lie（重生回产房，阻止亲生骨肉被掉包）",
-      "identity_setting_swap": "波士顿私立妇产医院：重生醒来正好在产房走廊，女主当场拦住假护士保住亲生女儿并揭穿家族阴谋。",
-      "opening_hook_15s": "警报声骤响，刚生产的母亲咬牙拔掉输液针冲出病房，死死拽住那辆推错方向的新生儿推车。",
-      "horizontal_pacing_note": "母爱直觉+产房争分夺秒极度抓人，前15秒完成强情绪锁死。"
+      "us_title_idea": "Reborn to Stop the Switched-at-Birth Lie（重生回产房阻止亲生骨肉掉包）",
+      "identity_setting_swap": "波士顿私立妇产医院：重生醒来当场拦住假护士保住亲生女儿。",
+      "opening_hook_15s": "警报声骤响，刚生产的母亲拔掉输液针冲出病房拽住推车。",
+      "horizontal_pacing_note": "产房争分夺秒极度抓人，前15秒强情绪锁死。"
     }
   },
   {
     "title": "迎凤归",
     "platform": "抖音",
     "genres": ["大女主", "重生", "古风"],
+    "tropes": ["重生/二世改命", "出轨背叛反杀"],
     "heat_score": 88,
     "heat_label": "抖音热播大女主重生权谋",
-    "plot_hook": "前世倾尽家族之力托举负心人反遭赐死，重生后另择明主辅佐自己登顶权利巅峰。",
+    "plot_hook": "前世托举负心人反遭赐死，重生后另起炉灶亲手登顶权力巅峰。",
     "us_adaptation": {
-      "us_title_idea": "The Crown Maker Reborn to Rule（重生权谋女王：这次我自己戴上皇冠）",
-      "identity_setting_swap": "架空欧陆宫廷，被负心国王处决的摄政王后重生回到加冕前夜，转手联合叛军与商盟夺取王座。",
-      "opening_hook_15s": "断头台上王后被摘下金冠冷笑坠落，下一秒烛火摇曳，她重生在加冕大典化妆镜前亲手折断毒簪。",
-      "horizontal_pacing_note": "哥特欧陆宫廷权谋画风在海外横屏受众中颇具差异化竞争力。"
+      "us_title_idea": "The Crown Maker Reborn to Rule（重生权谋女王自己戴上皇冠）",
+      "identity_setting_swap": "架空欧陆宫廷：被处决的王后重生回加冕前夜联合商盟夺取王座。",
+      "opening_hook_15s": "断头台坠落瞬间回到加冕镜前，她亲手折断毒簪。",
+      "horizontal_pacing_note": "哥特宫廷权谋差异化竞争力强。"
     }
   },
   {
     "title": "好雨知时节",
     "platform": "抖音",
     "genres": ["出轨", "破镜重圆", "豪门"],
+    "tropes": ["出轨背叛反杀", "破镜重圆/多年重逢"],
     "heat_score": 87,
-    "heat_label": "2026抖音/平台双榜前列",
-    "plot_hook": "婚姻裂痕与现实考验撕开伪装，女主在风雨中彻底蜕变并重新找回属于自己的尊严与爱情。",
+    "heat_label": "2026抖音双榜前列爆款",
+    "plot_hook": "婚姻裂痕撕开伪装，女主在风雨中蜕变找回尊严与真正偏爱。",
     "us_adaptation": {
-      "us_title_idea": "After the Storm, I Found Real Devotion（风雨之后，我遇见了真正的偏爱）",
-      "identity_setting_swap": "西雅图细雨都市爱情剧，离开自私前任后与守护自己多年的建筑师同事走向平等新生。",
-      "opening_hook_15s": "窗外暴雨敲打，前夫却为情妇取消了结婚周年纪念，她在门廊灯下静静收起雨伞头也不回。",
-      "horizontal_pacing_note": "坚持“渣前任不洗白复合”，将破镜重圆情感能量转移给新男主温柔托底。"
+      "us_title_idea": "After the Storm, I Found Real Devotion（风雨之后遇见真正的偏爱）",
+      "identity_setting_swap": "西雅图都市剧：离开自私前夫走向守护多年的建筑师同事。",
+      "opening_hook_15s": "暴雨夜前夫为情妇取消纪念日，她静静收伞头也不回。",
+      "horizontal_pacing_note": "坚持渣前任不复合，温暖托底新生。"
     }
   },
   {
     "title": "阮小姐，进城复个婚",
     "platform": "抖音",
     "genres": ["破镜重圆", "豪门", "都市"],
+    "tropes": ["破镜重圆/多年重逢", "冷面霸总破防"],
     "heat_score": 87,
     "heat_label": "DataEye热力榜前列都市豪门",
-    "plot_hook": "分开多年的傲娇霸总终于放下身段千里追妻，两人解开旧年误会在城市霓虹中重续前缘。",
+    "plot_hook": "分开多年的傲娇霸总放下身段千里追妻，解开误会在霓虹中重续前缘。",
     "us_adaptation": {
       "us_title_idea": "Billionaire Ex Drove 500 Miles to Beg（傲娇亿万前夫驱车五百英里追妻）",
-      "identity_setting_swap": "纽约投行大亨驱车前往佛蒙特小镇，笨拙帮前妻经营小书店只为挽回当年错过的爱。",
-      "opening_hook_15s": "大雪封山小镇书店门铃叮当响起，浑身落满雪花的西装男人小心翼翼递上一杯热可可。",
-      "horizontal_pacing_note": "雪景暖屋+公路追妻画风极度治愈，适合欧美假日季长片消费。"
+      "identity_setting_swap": "纽约投行大亨驱车去佛蒙特小镇，笨拙帮前妻经营书店赎回真心。",
+      "opening_hook_15s": "大雪封山书店门铃响起，满身雪花的西装男人递上热可可。",
+      "horizontal_pacing_note": "雪景暖屋+公路治愈风。"
     }
   },
   {
     "title": "我本豪门",
     "platform": "抖音",
     "genres": ["千金", "豪门", "扮猪吃虎"],
+    "tropes": ["真假千金/流落继承人", "隐形首富/装穷掉马"],
     "heat_score": 88,
     "heat_label": "抖音热播榜高关注逆袭剧",
-    "plot_hook": "自幼被当作普通打工妹的真千金被假千金百般羞辱，真相曝光后全族鞠躬恭迎真正大小姐。",
+    "plot_hook": "普通打工妹实为流落真千金，遭假千金羞辱后真相曝光全族鞠躬恭迎。",
     "us_adaptation": {
-      "us_title_idea": "The Waitress They Mocked Was the Real Heiress（被全场嘲笑的服务生竟是真千金）",
-      "identity_setting_swap": "旧金山顶级庄园慈善晚宴，假千金故意泼红酒羞辱兼职服务生，却被DNA与家族信物当场锤爆。",
-      "opening_hook_15s": "假千金趾高气扬叫保安把“端盘子的”赶出大厅，老爷子颤抖着掏出怀表老泪纵横：“这是我失踪的孙女！”",
-      "horizontal_pacing_note": "真假千金在欧美百看不厌，宴会大厅横屏群像戏最具张力。"
+      "us_title_idea": "The Waitress They Mocked Was the Real Heiress（被嘲笑的服务生竟是真千金）",
+      "identity_setting_swap": "旧金山庄园晚宴，假千金泼红酒被DNA与家族信物锤爆。",
+      "opening_hook_15s": "假千金叫保安赶人，老爷子掏出怀表老泪纵横：“这是我孙女！”",
+      "horizontal_pacing_note": "宴会群像反差最抓欧美眼球。"
+    }
+  },
+  {
+    "title": "闪婚后被大佬宠上天",
+    "platform": "抖音",
+    "genres": ["闪婚", "总裁", "心动拉扯"],
+    "tropes": ["契约闪婚/替嫁", "冷面霸总破防"],
+    "heat_score": 88,
+    "heat_label": "抖音甜宠高频常青爆款",
+    "plot_hook": "普通女主与伪装低调的顶级大佬闪婚，婚后层层惊喜宠爱拉满。",
+    "us_adaptation": {
+      "us_title_idea": "My Quiet Husband Is a Secret Tycoon（我的安静闪婚老公竟是隐形巨富）",
+      "identity_setting_swap": "西雅图图书管理员与看似普通工程师闪婚，危机时刻男主亮出顶级财团权势。",
+      "opening_hook_15s": "她在雨夜街角递给陌生西装男一把伞，三天后竟拿着结婚证站在庄园前。",
+      "horizontal_pacing_note": "温馨高甜节奏适合长片陪伴观看。"
+    }
+  },
+  {
+    "title": "总裁的秘密小娇妻",
+    "platform": "抖音",
+    "genres": ["总裁", "豪门", "暗恋"],
+    "tropes": ["冷面霸总破防", "契约闪婚/替嫁"],
+    "heat_score": 87,
+    "heat_label": "抖音高播总裁甜宠",
+    "plot_hook": "地下隐婚职场女主处处低调，冷面总裁忍不住暗中护短吃醋终于官宣。",
+    "us_adaptation": {
+      "us_title_idea": "Secretly Married to My Cold CEO Boss（我和冷面总裁上司隐婚了）",
+      "identity_setting_swap": "纽约广告公司，实习设计师隐瞒已婚身份被上司暗中护航打脸抢功同事。",
+      "opening_hook_15s": "同事嘲笑她攀不上高冷上司，他却在茶水间顺手摘下她肩头线头低声喊老婆。",
+      "horizontal_pacing_note": "办公室暗糖+身份揭晓爽感。"
+    }
+  },
+  {
+    "title": "虐恋情深后她转身嫁了首富",
+    "platform": "抖音",
+    "genres": ["虐恋", "出轨", "豪门"],
+    "tropes": ["绝症/虐心追悔", "出轨背叛反杀"],
+    "heat_score": 88,
+    "heat_label": "抖音高热虐转爽逆袭剧",
+    "plot_hook": "多年深情换来背叛冷落，女主彻底死心转身嫁给更懂珍惜的首富。",
+    "us_adaptation": {
+      "us_title_idea": "He Broke My Heart, So I Married His Boss（他伤透我的心我转身嫁了他老板）",
+      "identity_setting_swap": "渣前任公司年会，女主挽着董事长惊艳登场，前任当场傻眼。",
+      "opening_hook_15s": "前任陪白月光领奖忽略她高烧昏厥，次日她以董事长夫人身份坐上主桌。",
+      "horizontal_pacing_note": "严守不洗白复合铁律，后半程全员爽翻。"
+    }
+  },
+  {
+    "title": "狼王的新娘",
+    "platform": "抖音",
+    "genres": ["阿尔法狼人", "Alpha", "玄幻"],
+    "tropes": ["狼人/阿尔法/奇幻", "契约闪婚/替嫁"],
+    "heat_score": 87,
+    "heat_label": "抖音奇幻出海母题高热剧",
+    "plot_hook": "被家族献祭的平凡女孩竟是被封印的月神命定伴侣，被冷峻狼王偏爱独宠。",
+    "us_adaptation": {
+      "us_title_idea": "The Alpha King's Rejected Human Bride（狼王冷面护妻：我的契约人类新娘）",
+      "identity_setting_swap": "北美森林古堡狼族部落，零改造门槛直接对标ReelShort顶流题材。",
+      "opening_hook_15s": "满月祭坛众狼咆哮逼近，银瞳狼王凌空落地单膝跪在她面前宣布她是Luna。",
+      "horizontal_pacing_note": "横屏森林月光+狼瞳特写极具爆款封面潜力。"
     }
   }
 ]
