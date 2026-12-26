@@ -1,149 +1,149 @@
-# YouTube 横屏短剧每日情报雷达 · 2026-12-26
+# YouTube 横屏短剧每日情报雷达 · 2026-12-27
 
-- 生成时间：2026-12-26 06:27:20（北京时间）
+- 生成时间：2026-12-27 06:20:06（北京时间）
 - 筛选口径：全频道公开搜索 + 频道池追踪 | 横屏 (`width > height`) | 时长 `>= 10 分钟` | 免 API 配额
 - 覆盖数量：近 3 天 **30** 部 / 近 7 天 **30** 部
 
 ## 一、近 3 天 vs 近 7 天爆火题材对比
 
-- **是否为同一批**：⚡ 否（已洗牌）
-- **结论**：不是同一批爆火题材！近7天前三为「总裁 / 豪门 / 亲情」，近3天前三洗牌为「豪门 / 总裁 / 逆袭」。后起之秀为「逆袭」，挤下了7天主榜中的「亲情」。建议重点抢抓新晋黑马题材窗口！
+- **是否为同一批**：✅ 是
+- **结论**：是同一批爆火题材，且前三顺位完全一致（总裁 → 豪门 → 亲情）。说明本周头部情绪需求极其稳固，建议优先围绕这三大题材加码欧美横屏长剧产能；同时重点盯防中腰部增速题材「虐恋」。
 
 ### 后起之秀（Rising Stars）
-- **逆袭**（新晋前三黑马）：近3天强势闯入 Top 3（占 20.0%），相比7天榜第 4 名飙升 1 位！
-- **豪门**（增速飙升题材）：近3天占比 50.0%（较7天提升 +16.7%），排名由第 2 跃升至第 1。
-- **闪婚**（增速飙升题材）：近3天占比 10.0%（较7天提升 +10.0%），排名由第 — 跃升至第 7。
+- **虐恋**（增速飙升题材）：近3天占比 16.7%（较7天提升 +13.4%），排名由第 20 跃升至第 7。
+- **闪婚**（增速飙升题材）：近3天占比 10.0%（较7天提升 +10.0%），排名由第 — 跃升至第 9。
+- **出轨**（增速飙升题材）：近3天占比 23.3%（较7天提升 +10.0%），排名由第 7 跃升至第 5。
 
 ## 二、题材分类与 Top 3 总结
 
-近7天 Top 30 榜单中「总裁」出现最多（13 部，占 43.3%，累计播放 547.7万）；近3天 Top 30 榜单中「豪门」居首（15 部，占 50.0%，累计播放 115.9万）。注意每部剧支持多标签（2–3 个题材），各题材渗透率总和可超过 100%。
+近7天 Top 30 榜单中「总裁」出现最多（16 部，占 53.3%，累计播放 1049.1万）；近3天 Top 30 榜单中「总裁」居首（12 部，占 40.0%，累计播放 143.0万）。注意每部剧支持多标签（2–3 个题材），各题材渗透率总和可超过 100%。
 
 ### 近 3 天最爆火 Top 3
-- **最爆火 Top 1：豪门** — 近3天共上榜 15 部（渗透率 50.0%），累计播放 115.9万，代表作：“Can You Make Me Happy for $100” / ¡UN MILLONARIO PERDIÓ LAS GANAS 。
-- **第二火 Top 2：总裁** — 近3天共上榜 10 部（渗透率 33.3%），累计播放 171.9万，代表作：The Cold CEO Everyone Fears Was  / “Can You Make Me Happy for $100”。
-- **第三火 Top 3：逆袭** — 近3天共上榜 6 部（渗透率 20.0%），累计播放 30.6万，代表作：¡UN MILLONARIO PERDIÓ LAS GANAS  / Un millonario humilló a una jove。
+- **最爆火 Top 1：总裁** — 近3天共上榜 12 部（渗透率 40.0%），累计播放 143.0万，代表作：“Can You Make Me Happy for $100” / The Cold CEO Just Wanted an Obed。
+- **第二火 Top 2：豪门** — 近3天共上榜 10 部（渗透率 33.3%），累计播放 98.6万，代表作：“Can You Make Me Happy for $100” / FULL MOVIE.17 Doctors Failed the。
+- **第三火 Top 3：亲情** — 近3天共上榜 9 部（渗透率 30.0%），累计播放 90.4万，代表作：“Can You Make Me Happy for $100” / FULL MOVIE.17 Doctors Failed the。
 
 ### 近 7 天最爆火 Top 3
-- **最爆火 Top 1：总裁** — 近7天共上榜 13 部（渗透率 43.3%），累计播放 547.7万，代表作：I Married a Cold CEO for a 3-Yea / She Died for Her Cheating Boyfri。
-- **第二火 Top 2：豪门** — 近7天共上榜 10 部（渗透率 33.3%），累计播放 557.8万，代表作：A Lonely Billionaire Finds Love  / Se Enamoró De Un Millonario Y Dí。
-- **第三火 Top 3：亲情** — 近7天共上榜 9 部（渗透率 30.0%），累计播放 747.7万，代表作：His Mom Kicked Him Out. Years La / A Lonely Billionaire Finds Love 。
+- **最爆火 Top 1：总裁** — 近7天共上榜 16 部（渗透率 53.3%），累计播放 1049.1万，代表作：Homeless Girl Shouts “Don’t Eat  / Little Girl Paid a Mafia Boss $5。
+- **第二火 Top 2：豪门** — 近7天共上榜 11 部（渗透率 36.7%），累计播放 485.9万，代表作：Se Enamoró De Un Millonario Y Dí / I Married a Cold CEO for a 3-Yea。
+- **第三火 Top 3：亲情** — 近7天共上榜 9 部（渗透率 30.0%），累计播放 799.1万，代表作：His Mom Kicked Him Out. Years La / Little Girl Paid a Mafia Boss $5。
 
 ## 三、近 3 天横屏短剧 Top 30
 
 | # | 剧名 | 频道 | 发布时间 | 语种 | 播放量 | 时长 | 题材 |
 |---|---|---|---|---|---|---|---|
-| 1 | [The Cold CEO Everyone Fears Was the Man She Slept With😱—Cold at Work, But Obsessed with Her at Home!](https://www.youtube.com/watch?v=lYdNtISYRew) | PeachShine Drama | 2026-12-23 19:18 | EN | 54.5万 | 1:48:21 | 总裁 / 心动拉扯 / 出轨 |
-| 2 | [“Can You Make Me Happy for $100” a Cold Billionaire CEO Asked—A Poor Man's Reply Made Her Cry](https://www.youtube.com/watch?v=8iLOFBNYqQk) | Beer cap story | 2026-12-24 23:00 | EN | 42.7万 | 24:45 | 总裁 / 豪门 / 亲情 |
-| 3 | [The Cold CEO Just Wanted an Obedient Wife—Until He Could Hear Her Naughty Thought and Fell Hard!](https://www.youtube.com/watch?v=EpuKYEI8KmY) | HerDramaVerse | 2026-12-25 12:46 | EN | 27.0万 | 2:13:02 | 总裁 / 一见钟情 |
-| 4 | [¡UN MILLONARIO PERDIÓ LAS GANAS DE VIVIR HASTA QUE CONOCIÓ A SU NUEVA SIRVIENTA! ｜ Pelicula Completa](https://www.youtube.com/watch?v=dAuFex_o_aQ) | Amor y Drama TV  -  Película Completa | 2026-12-24 03:00 | ES | 16.8万 | 2:08:41 | 豪门 / 逆袭 |
-| 5 | [FULL MOVIE.17 Doctors Failed the Paralyzed Billionaire CEO—Until a Single Dad Delivery Guy Walked In](https://www.youtube.com/watch?v=R0UfDqAiEPQ) | AI Mafia Cinema | 2026-12-24 21:09 | EN | 14.4万 | 39:32 | 亲情 / 总裁 / 豪门 |
-| 6 | [Rude BILLIONAIRE CEO🔥Flash Marriage with CRAZY Girl Spoil her like Treasure…Drama#lovelyexplain](https://www.youtube.com/watch?v=6xQra_vij3o) | Lovely Explain | 2026-12-23 20:17 | EN | 12.5万 | 50:01 | 总裁 / 豪门 / 闪婚 |
-| 7 | [He Pretended to Be Poor, and Only a Cleaning Lady Chose Him! ｜ The Mafia Boss’s Cleaner Bride](https://www.youtube.com/watch?v=Cse4XnJKigQ) | TwistHarbor Drama and 2 more | 2026-12-23 06:27 | EN | 6.8万 | 1:49:20 | 头目 / 总裁 / 扮猪吃虎 |
-| 8 | [【FULL Christmas Movie】Billionaire CEO Checked Cameras and Finds StepWife Harming His Daughter](https://www.youtube.com/watch?v=zybEGd_56es) | Axis Media | 2026-12-24 01:00 | EN | 6.3万 | 1:02:27 | 总裁 / 豪门 / 闪婚 |
-| 9 | [【FULL】Forced to Marry a Poor Fisherman, She Gets the Billionaire Her Family Begs to Impress!](https://www.youtube.com/watch?v=8n5BOg-aTaM) | Pineapple Drama🍍   and 2 more | 2026-12-24 06:27 | EN | 6.0万 | 1:02:33 | 亲情 / 虐恋 / 豪门 |
-| 10 | [Un millonario humilló a una joven humilde, pero ella le enseñó a respetar ｜ No eres de mi mundo](https://www.youtube.com/watch?v=ztlanBvNb50) | Amorvela Cine y Novelas | 2026-12-24 01:03 | ES | 4.8万 | 25:07 | 豪门 / 逆袭 |
-| 11 | [[ENG SUB] Divorced mom raises twins alone, ex‑husband CEO knows nothing about his kids. #minidrama](https://www.youtube.com/watch?v=D8Bc4X3I9h4) | Girl's Heart Short Drama Hall | 2026-12-25 17:41 | EN | 3.1万 | 3:08:01 | 亲情 / 总裁 / 萌宝 |
-| 12 | [I Only Loved Her After the Funeral#goodshort](https://www.youtube.com/watch?v=NOcKeDpcav8) | Golden Eye Drama | 2026-12-23 06:27 | EN | 3.0万 | 33:32 | 都市 / 逆袭 |
-| 13 | [Flash-Married a Cold CEO by Contract—He Vowed No Feelings, Yet Protects & Kisses Her!💍](https://www.youtube.com/watch?v=0T0zKPmubZg) | MoonHut Drama | 2026-12-23 22:00 | EN | 3.0万 | 2:09:04 | 总裁 / 商战 / 心动拉扯 |
-| 14 | [A Muddy 5yo Girl Claimed to Be the Heir's Daughter—Then Cured 3 Uncles & Was Spoiled With Gifts!](https://www.youtube.com/watch?v=lD6v9w6qOy0) | KikiDrama🌈 | 2026-12-25 10:15 | EN | 2.9万 | 1:24:03 | 团宠 / 禁忌恋 / 豪门 |
-| 15 | [I Only Loved Her After the Funeral#goodshort](https://www.youtube.com/watch?v=EoG9E7rrnz8) | Golden Eye Drama | 2026-12-23 12:46 | EN | 2.9万 | 32:58 | 亲情 / 逆袭 / 重逢复仇 |
-| 16 | [【ENG】My Husband Fell for Our Maid After 6 Years of Marriage, So I Walked Away for Good💔 #Drama](https://www.youtube.com/watch?v=suYfjUgKHZ4) | Dream Drama | 2026-12-24 06:30 | EN | 2.7万 | 2:04:52 | 重逢复仇 / 古风 / 后宫 |
-| 17 | [He Flaunted His Mistress at Our Anniversary Dinner—I Left Divorce Papers and Vanished!](https://www.youtube.com/watch?v=WDIDKW22jUk) | HeartBeat Dramas | 2026-12-24 22:00 | EN | 2.6万 | 1:18:10 | 出轨 / 虐恋 |
-| 18 | [The Gunmaker Prince Full Movie Drama 2026 ｜ New Drama Release All Episodes Review and Story Recap](https://www.youtube.com/watch?v=8Gl5rUeEDms) | Filmy Chashma  and Filmi Sensation | 2026-12-23 06:27 | EN | 2.5万 | 1:03:47 | 古风 / 豪门 |
-| 19 | [[ENG SUB] She Was Obsessed With His Voice — Never Realized It Was Her Fiancé's Uncle #minidrama](https://www.youtube.com/watch?v=nug9fhJ5alc) | Girl's Heart Short Drama Hall | 2026-12-23 06:27 | ES | 2.5万 | 2:21:42 | 心动拉扯 / 禁忌恋 |
-| 20 | [[ENG SUB] Car accident brings her face‑to‑face with the ex she left five years ago. #minidrama](https://www.youtube.com/watch?v=p3exEIDxNMY) | Girl's Heart Short Drama Hall | 2026-12-23 06:27 | EN | 2.2万 | 2:00:45 | 都市 / 逆袭 |
-| 21 | [They Laughed at the Cute Little Girl, Until One Finger Commanded Snakes & Beasts!](https://www.youtube.com/watch?v=kQB2tJTUMG0) | KikiDrama🌈 | 2026-12-25 21:00 | EN | 1.8万 | 59:31 | 扮猪吃虎 / 玄幻 / 出轨 |
-| 22 | [I Came Home to Find My Husband Cheating With His Sister-in-Law—I Packed Up and Vanished!](https://www.youtube.com/watch?v=k3MvivI6wNg) | PinkPetal Drama | 2026-12-24 23:00 | EN | 1.5万 | 2:13:20 | 出轨 / 伦理 / 头目 |
-| 23 | [[ENG SUB] One in 7.3 Million — She Never Thought She'd See the Man She Deleted Again #minidrama](https://www.youtube.com/watch?v=Tq240nLozcg) | Girl's Heart Short Drama Hall | 2026-12-25 13:19 | EN | 1.5万 | 4:45:54 | 青春 / 豪门 |
-| 24 | [She Confessed Her BIGGEST Secret… But Her Billionaire Husband Loved Her Even MORE! 😱❤️#season3](https://www.youtube.com/watch?v=4FVl91eoKV0) | VelvetTales | 2026-12-25 11:30 | EN | 1.4万 | 2:09:45 | 悬疑穿越 / 豪门 / 总裁 |
-| 25 | [ENG SUB｜She Boldly Kissed the Billionaire First… Now He's Completely Obsessed with Her!#drama #full](https://www.youtube.com/watch?v=1cN_J149kwA) | HoneyVow | 2026-12-25 19:15 | EN | 1.1万 | 5:04:37 | 心动拉扯 / 豪门 / 悬疑穿越 |
-| 26 | [The Billionaire's 20 Year Christmas Debt Full Movie Drama](https://www.youtube.com/watch?v=brrZauFtpWw) | GR CG 10 | 2026-12-25 08:45 | EN | 1.0万 | 2:48:58 | 豪门 / 逆袭 |
-| 27 | [The Billionaire's 20-Year Christmas Debt! ｜ Full Movie ｜Drama Story Explained in English](https://www.youtube.com/watch?v=SGyws9HUclE) | Cinema Galaxy | 2026-12-25 14:01 | EN | 1.0万 | 1:02:00 | 豪门 / 商战 / 虐恋 |
-| 28 | [💕 A contract flash marriage turned into endless devotion as he spoiled her rotten 🔥 #cdrama #love](https://www.youtube.com/watch?v=kcV6KJmV_sM) | HeartBloom Drama | 2026-12-24 19:00 | EN | 1.0万 | 1:11:52 | 闪婚 / 商战 / 团宠 |
-| 29 | [His Mistress Put Her in Hospital. He Held His Lover—Now His Wife Is in Another's Arms!](https://www.youtube.com/watch?v=Gc_YrMIPN0g) | PinkPetal Drama | 2026-12-25 11:00 | EN | 1.0万 | 1:44:27 | 出轨 / 神医 / 头目 |
-| 30 | [💍 She Secretly Married a Billionaire Heir After One Snowy Night, and Their Love Became Real! 💖✨](https://www.youtube.com/watch?v=Mxd9zlq5DZw) | ReelNova Stories and Sweet Vow Drama | 2026-12-24 06:27 | EN | 9,530 | 1:43:18 | 豪门 / 悬疑穿越 / 马甲 |
+| 1 | [“Can You Make Me Happy for $100” a Cold Billionaire CEO Asked—A Poor Man's Reply Made Her Cry](https://www.youtube.com/watch?v=8iLOFBNYqQk) | Beer cap story | 2026-12-24 23:00 | EN | 50.9万 | 24:45 | 总裁 / 豪门 / 亲情 |
+| 2 | [The Cold CEO Just Wanted an Obedient Wife—Until He Could Hear Her Naughty Thought and Fell Hard!](https://www.youtube.com/watch?v=EpuKYEI8KmY) | HerDramaVerse | 2026-12-25 12:46 | EN | 43.0万 | 2:13:02 | 总裁 / 一见钟情 |
+| 3 | [FULL MOVIE.17 Doctors Failed the Paralyzed Billionaire CEO—Until a Single Dad Delivery Guy Walked In](https://www.youtube.com/watch?v=R0UfDqAiEPQ) | AI Mafia Cinema | 2026-12-24 21:09 | EN | 22.1万 | 39:32 | 亲情 / 总裁 / 豪门 |
+| 4 | [【FULL】Forced to Marry a Poor Fisherman, She Gets the Billionaire Her Family Begs to Impress!](https://www.youtube.com/watch?v=8n5BOg-aTaM) | Pineapple Drama🍍   and 2 more | 2026-12-24 06:20 | EN | 6.1万 | 1:02:33 | 亲情 / 虐恋 / 豪门 |
+| 5 | [She Thought Their Night Was a Mistake—But Her Best Friend's Brother had Pursued Her for 5 Years!](https://www.youtube.com/watch?v=6C0KL_eIVKM) | HerDramaVerse | 2026-12-26 20:21 | EN | 5.9万 | 2:36:51 | 三角恋 / 出轨 / 总裁 |
+| 6 | [The Billionaire's 20-Year Christmas Debt! ｜ Full Movie ｜Drama Story Explained in English](https://www.youtube.com/watch?v=SGyws9HUclE) | Cinema Galaxy | 2026-12-25 14:01 | EN | 5.0万 | 1:02:00 | 豪门 / 商战 / 虐恋 |
+| 7 | [Un mendigo recién bajado de la montaña recibe la virginidad de la CEO drogada: ¡qué suerte tiene!](https://www.youtube.com/watch?v=bG5GKylUrj8) | Ojo Divino TV | 2026-12-26 03:00 | ES | 4.1万 | 2:17:12 | 总裁 / 豪门 |
+| 8 | [He Flaunted His Mistress at Our Anniversary Dinner—I Left Divorce Papers and Vanished!](https://www.youtube.com/watch?v=WDIDKW22jUk) | HeartBeat Dramas | 2026-12-24 22:00 | EN | 4.1万 | 1:18:10 | 出轨 / 虐恋 |
+| 9 | [【FULL】Her Husband Cheated, So She Fell for Her New CEO—Her Secret Was Exposed!](https://www.youtube.com/watch?v=eObjp_eT5xg) | AI Drama Pop | 2026-12-26 10:30 | EN | 3.4万 | 1:57:14 | 出轨 / 总裁 / 悬疑穿越 |
+| 10 | [Miss Trouble ｜ Full Movie ｜ Pakistani Romantic Comedy Drama ｜ Rooh Tales](https://www.youtube.com/watch?v=Ozheh8w1Sn0) | Rooh Tales | 2026-12-26 20:00 | EN | 3.4万 | 55:57 | 头目 / 豪门 |
+| 11 | [The Cold CEO Rejected Every Blind Date—But Moved Next Door to Spoil His Secret Crush of 10 Years!](https://www.youtube.com/watch?v=h23ZpBW1zro) | HerDramaVerse | 2026-12-26 12:00 | EN | 3.3万 | 2:15:16 | 总裁 / 悬疑穿越 / 扮猪吃虎 |
+| 12 | [✨My Fiancé Gave Our Wedding to His “Girl Bro”… So I Married the Most Feared Mafia Don Instead！🔥](https://www.youtube.com/watch?v=lyLHlbriAyk) | Sweet Stories | 2026-12-26 07:00 | ES | 3.0万 | 26:17 | 头目 / 闪婚 / 出轨 |
+| 13 | [【ENG】My Husband Fell for Our Maid After 6 Years of Marriage, So I Walked Away for Good💔 #Drama](https://www.youtube.com/watch?v=suYfjUgKHZ4) | Dream Drama | 2026-12-24 06:30 | EN | 2.9万 | 2:04:52 | 重逢复仇 / 古风 / 后宫 |
+| 14 | [Pushed by Mom, She Flash-Married a CEO! Thought It Was a Contract—He's Loved Her for 10 Yrs!](https://www.youtube.com/watch?v=LsXt09YApG0) | Cream Drama | 2026-12-25 18:00 | EN | 2.8万 | 2:01:55 | 亲情 / 商战 / 总裁 |
+| 15 | [ENG SUB｜The Powerful CEO Finally Lost Control and Begged His Wife Not to Leave!#drama #full](https://www.youtube.com/watch?v=LF0mTHBJTRQ) | HoneyVow | 2026-12-26 19:15 | EN | 2.7万 | 3:46:32 | 总裁 / 虐恋 |
+| 16 | [Spy Stepmom Takes Over the Mafia Full Movie ｜ New Short Drama All Episodes Review & Story Explain](https://www.youtube.com/watch?v=ZQnqzu90kSw) | filmyupdatefilmyupdate | 2026-12-26 22:22 | EN | 2.7万 | 1:09:06 | 亲情 / 头目 |
+| 17 | [[ENG SUB] Arranged‑marriage wife loses all memory after car crash. #minidrama](https://www.youtube.com/watch?v=VfF44jpAWPI) | Girl's Heart Short Drama Hall | 2026-12-26 15:45 | EN | 2.6万 | 1:46:44 | 青春 / 豪门 |
+| 18 | [[ENG SUB] She Was the Villainess— Reborn, She Had to Win One of the Four Heirs to Survive #minidrama](https://www.youtube.com/watch?v=Z1INra0mrGs) | Girl's Heart Short Drama Hall | 2026-12-26 14:06 | EN | 2.3万 | 2:51:48 | 重生 / 青春 |
+| 19 | [She Confessed Her BIGGEST Secret… But Her Billionaire Husband Loved Her Even MORE! 😱❤️#season3](https://www.youtube.com/watch?v=4FVl91eoKV0) | VelvetTales | 2026-12-25 11:30 | EN | 1.9万 | 2:09:45 | 悬疑穿越 / 豪门 / 总裁 |
+| 20 | [I Came Home to Find My Husband Cheating With His Sister-in-Law—I Packed Up and Vanished!](https://www.youtube.com/watch?v=k3MvivI6wNg) | PinkPetal Drama | 2026-12-24 23:00 | EN | 1.9万 | 2:13:20 | 出轨 / 伦理 / 头目 |
+| 21 | [Spy Stepmom Takes Over the Mafia Full Movie ｜ New Short Drama All Episodes Review & Story Explain](https://www.youtube.com/watch?v=1hyhUETz7pw) | cinematic universe movie | 2026-12-26 19:27 | EN | 1.9万 | 1:03:24 | 亲情 / 头目 |
+| 22 | [【FULL】Mafia Boss Stole His Nephew’s Bride, 5 Years Later She Returned with His Secret Son!](https://www.youtube.com/watch?v=_7PUW5Gh07E) | BoyaDrama | 2026-12-26 06:00 | EN | 1.6万 | 52:16 | 头目 / 总裁 / 悬疑穿越 |
+| 23 | [💕 A contract flash marriage turned into endless devotion as he spoiled her rotten 🔥 #cdrama #love](https://www.youtube.com/watch?v=kcV6KJmV_sM) | HeartBloom Drama | 2026-12-24 19:00 | EN | 1.6万 | 1:11:52 | 闪婚 / 商战 / 团宠 |
+| 24 | [She Saved an Old Lady, Then Found Out Her Son and the Single Dad’s Daughter Are Twins](https://www.youtube.com/watch?v=JL3gNPtVBG8) | KikiDrama🌈 | 2026-12-26 10:00 | EN | 1.4万 | 1:30:12 | 亲情 / 萌宝 / 玄幻 |
+| 25 | [【FULL】She Divorced Her Poor Husband… Then Discovered He Was a Secret Billionaire](https://www.youtube.com/watch?v=OA-hk-_NfRI) | Drama Luxe | 2026-12-24 14:52 | EN | 1.3万 | 40:28 | 豪门 / 悬疑穿越 / 虐恋 |
+| 26 | [He Ignored His Contract Wife for 3 Years—When He Begged Her Back, She Was Already Gone](https://www.youtube.com/watch?v=yKjHvkbwtkQ) | KikiDrama🌈 | 2026-12-26 21:00 | EN | 1.3万 | 1:53:13 | 商战 / 玄幻 / 出轨 |
+| 27 | [The Mafia Boss Found His Mom Bleeding, Then Took Back Everything He Gave His Bride](https://www.youtube.com/watch?v=jpqL_fTtlIE) | Chamber Drama | 2026-12-26 21:00 | EN | 1.3万 | 1:09:24 | 头目 / 亲情 / 闪婚 |
+| 28 | [[Full Movie] Married to Ruthless Billionaire CEO Behind His Cold Heart Was a Secret Love #drama](https://www.youtube.com/watch?v=a93KFsLKsII) | Romantic Drama Stories | 2026-12-26 18:30 | EN | 1.2万 | 33:27 | 总裁 / 悬疑穿越 / 豪门 |
+| 29 | [Spy Stepmom Takes Over the Mafia Full Movie ｜ New Short Drama All Episodes Review & Story Explain](https://www.youtube.com/watch?v=vpJIPD7ybcA) | Change Chung song | 2026-12-26 20:28 | EN | 1.2万 | 2:28:40 | 亲情 / 头目 |
+| 30 | [[ENG SUB]✨Sweet Childhood Romance: She's Been His Star Since They Were Kids#drama](https://www.youtube.com/watch?v=Rbi0OqueLsE) | Twilight Drama Dreams💫 | 2026-12-26 08:30 | EN | 1.2万 | 1:53:39 | 重生 / 出轨 |
 
 ## 四、近 7 天横屏短剧 Top 30
 
 | # | 剧名 | 频道 | 发布时间 | 语种 | 播放量 | 时长 | 题材 |
 |---|---|---|---|---|---|---|---|
-| 1 | [His Mom Kicked Him Out. Years Later, He Bought His Stepmom a House ｜ Full Movie](https://www.youtube.com/watch?v=TjV-mWTHFZY) | Spectacular Drama | 2026-12-20 20:30 | EN | 246.5万 | 1:15:24 | 亲情 / 重逢复仇 / 逆袭 |
-| 2 | [A Lonely Billionaire Finds Love on Christmas Eve ｜ Full Movie](https://www.youtube.com/watch?v=opP9WOizQ58) | ReelFate | 2026-12-20 01:30 | EN | 158.2万 | 1:27:32 | 豪门 / 亲情 |
-| 3 | [[FULL] She Stole My Beauty—So I Let Her Keep Stealing… From a Monkey!](https://www.youtube.com/watch?v=LWuQVYjbe5o) | Queen's Reel | 2026-12-19 20:48 | EN | 100.9万 | 1:01:47 | 亲情 / 大女主 / 将军 |
-| 4 | [Se Enamoró De Un Millonario Y Días Después Descubrió Quién Era Él Realmente.](https://www.youtube.com/watch?v=4eN5ToDTfJE) | Corazon Tv | 2026-12-20 10:07 | ES | 91.6万 | 29:54 | 豪门 / 逆袭 |
-| 5 | [I Married a Cold CEO for a 3-Year Deal—But He Won't Set Me Free When the Contract Is Over! #cdrama](https://www.youtube.com/watch?v=33xXxvsbUeo) | BlushBinge | 2026-12-22 07:00 | EN | 73.4万 | 2:09:13 | 总裁 / 商战 / 豪门 |
-| 6 | [Dukhang Maid Hinila Pababa ng Private Jet ang Bilyunaryo pero Gulat sila... FULL MOVIE](https://www.youtube.com/watch?v=_sHhBK5taS8) | GingerGeorgeProduction | 2026-12-21 14:39 | EN | 70.8万 | 2:01:38 | 都市 / 逆袭 |
-| 7 | [She Died for Her Cheating Boyfriend—Now She's Reborn to Ruin Him and Claim Her True Love!](https://www.youtube.com/watch?v=A-wTbU512LM) | Lyra Drama | 2026-12-19 18:00 | EN | 61.9万 | 1:26:48 | 出轨 / 重生 / 总裁 |
-| 8 | [【FULL】A Poor Genius Girl Won the Hearts of 4 Rich Heirs—Now She's the School's Favorite!](https://www.youtube.com/watch?v=XZTfabLUCbI) | Pineapple Drama🍍   and 2 more | 2026-12-20 06:27 | EN | 58.6万 | 1:13:42 | 团宠 / 逆袭 / 青春 |
-| 9 | [The Cold CEO Everyone Fears Was the Man She Slept With😱—Cold at Work, But Obsessed with Her at Home!](https://www.youtube.com/watch?v=lYdNtISYRew) | PeachShine Drama | 2026-12-23 19:18 | EN | 54.5万 | 1:48:21 | 总裁 / 心动拉扯 / 出轨 |
-| 10 | [“Why Do You Have the Other Half of My Heart?” A Little Boy Asked a CEO—Then She Was Shocked](https://www.youtube.com/watch?v=LvwKuuW526s) | Rosmerel Films | 2026-12-20 19:30 | EN | 53.8万 | 17:04 | 总裁 / 亲情 |
-| 11 | [De compras con mis suegros, vi a mi esposo ser infiel; temí rechazo, ¡pero me acogieron como hija!](https://www.youtube.com/watch?v=_hqqgBYJGh0) | Rincón del Cine | 2026-12-20 20:00 | ES | 45.7万 | 1:29:32 | 出轨 / 悬疑穿越 |
-| 12 | [My mom barred my wife & daughter from the table, threw red wine on my wife. I flipped it & we left!](https://www.youtube.com/watch?v=k2GsX_lDVcs) | Movies & Dramas | 2026-12-21 15:00 | EN | 43.7万 | 2:06:34 | 亲情 / 异能 / 豪门 |
-| 13 | [“Can You Make Me Happy for $100” a Cold Billionaire CEO Asked—A Poor Man's Reply Made Her Cry](https://www.youtube.com/watch?v=8iLOFBNYqQk) | Beer cap story | 2026-12-24 23:00 | EN | 42.7万 | 24:45 | 总裁 / 豪门 / 亲情 |
-| 14 | [【FULL】His 3 Kids Hated Their New Stepmom—Until She Changed Everything!](https://www.youtube.com/watch?v=WoGIVkA9cJs) | Velvet Contract TV | 2026-12-21 06:27 | EN | 39.4万 | 1:01:16 | 亲情 / 商战 / 职场 |
-| 15 | [His Family Made Him Marry a Sick CEO💥He Used His Alchemy Skills to Heal Her! #drama](https://www.youtube.com/watch?v=McYoSmr2_es) | EveryDrama4U | 2026-12-19 06:27 | EN | 37.6万 | 1:12:04 | 亲情 / 总裁 / 虐恋 |
-| 16 | [🍎She Became His Wife By Contract, But The Cold CEO Could No Longer Hide His True Feelings!](https://www.youtube.com/watch?v=d6Mj45hhERA) | Dear Drama | 2026-12-21 17:55 | EN | 37.3万 | 2:49:42 | 总裁 / 商战 / 出轨 |
-| 17 | [CEO's Crying Son Rejects All Nannies—But Climbs On A Girl Fresh Out Of Prison & Sleep! Who's She?!](https://www.youtube.com/watch?v=hdWwcLmvUqY) | Ivy Glow | 2026-12-19 17:00 | EN | 37.0万 | 1:43:06 | 总裁 / 豪门 |
-| 18 | [💓Ella quiso escapar del CEO más poderoso, ¡pero él perdió el control y la retuvo a su lado!💕#cdrama](https://www.youtube.com/watch?v=lrn2MVKL5rE) | Rayo Dulces | 2026-12-20 02:00 | ES | 34.9万 | 3:12:16 | 总裁 / 豪门 |
-| 19 | [🍼💋She Saved a Dying Mafia Boss… Then Discovered She Was Carrying His Baby! 😱❤️](https://www.youtube.com/watch?v=kGq2-p1Jk7M) | Her Revenge Era | 2026-12-19 06:27 | EN | 33.8万 | 1:31:35 | 头目 / 总裁 / 萌宝 |
-| 20 | [The Mafia Don Thought His Wife and Twins Were Dead… Until They Suddenly Came Back!#drama](https://www.youtube.com/watch?v=NmX3nlgBKRA) | Love After All | 2026-12-22 23:58 | EN | 32.1万 | 1:40:35 | 头目 / 萌宝 / 重逢复仇 |
-| 21 | [【FULL】Her Husband Left Her with His Mafia Rival for 30 Days—But She Found True Love!](https://www.youtube.com/watch?v=CoMSUP_OSPI) | Stolen Heart Stories | 2026-12-20 01:15 | EN | 29.8万 | 1:13:38 | 头目 / 虐恋 |
-| 22 | [Forzada A Casarse Con CEO De 50 En Vez De Su Hermana, Temía Sufrir; Él Se Prendó Al Verla Y La Mimó!](https://www.youtube.com/watch?v=8tONNk7tfLc) | Pulpo Cine | 2026-12-21 03:00 | ES | 28.7万 | 3:01:03 | 总裁 / 豪门 |
-| 23 | [The Cold CEO Just Wanted an Obedient Wife—Until He Could Hear Her Naughty Thought and Fell Hard!](https://www.youtube.com/watch?v=EpuKYEI8KmY) | HerDramaVerse | 2026-12-25 12:46 | EN | 27.0万 | 2:13:02 | 总裁 / 一见钟情 |
-| 24 | [Rogue Hero: Drunk by Day, Savior by Night Full Movie ｜ Rogue Hero: Drunk by Day, Savior Full Series](https://www.youtube.com/watch?v=4KV_sZ-lIw8) | AJ FACT 1M | 2026-12-21 06:27 | EN | 26.9万 | 2:52:22 | 都市 / 逆袭 |
-| 25 | [💓Creyó que el CEO Amaba a Otra—¡Hasta que Él la Proclamó Su Única Esposa Ante Todos!💕](https://www.youtube.com/watch?v=J9JSIpC-5kU) | Aurora Drama Club | 2026-12-19 19:00 | ES | 25.1万 | 3:12:04 | 总裁 / 悬疑穿越 / 逆袭 |
-| 26 | [[FULL] The Psycho Heiress Is Back—Her Inner Thoughts Scare Everyone!🔥](https://www.youtube.com/watch?v=7KE3sfRDoAI) | Queen's Reel | 2026-12-21 19:08 | EN | 24.9万 | 1:13:39 | 千金 / 亲情 / 大女主 |
-| 27 | [EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 ｜ Cap. 2](https://www.youtube.com/watch?v=N7u4ENuDoHo) | Historias que Mamá Calló | 2026-12-22 03:26 | ES | 24.5万 | 48:24 | 悬疑穿越 / 豪门 / 虐恋 |
-| 28 | [UN MILLONARIO LA ABANDONÓ EMBARAZADA Y AHORA BUSCA UN HEREDERO PARA SU RIQUEZA ｜ Película completa](https://www.youtube.com/watch?v=_1oEwoDnyVk) | Pelis para ti | 2026-12-19 20:00 | ES | 23.1万 | 2:58:47 | 怀孕 / 豪门 |
-| 29 | [I flew home early to surprise my fiancée… but her lover and unborn baby were the real surprise!](https://www.youtube.com/watch?v=d_R0q8wgKkg) | Movies & Dramas | 2026-12-19 06:27 | ES | 22.5万 | 1:24:17 | 出轨 / 怀孕 / 萌宝 |
-| 30 | [【FULL】The Cold Mafia Boss Fell in Love With His Contract Wife!](https://www.youtube.com/watch?v=xzjUpf2c1FE) | Sophie Lane Drama | 2026-12-21 06:27 | EN | 22.5万 | 1:01:16 | 商战 / 头目 / 心动拉扯 |
+| 1 | [His Mom Kicked Him Out. Years Later, He Bought His Stepmom a House ｜ Full Movie](https://www.youtube.com/watch?v=TjV-mWTHFZY) | Spectacular Drama | 2026-12-20 20:30 | EN | 273.6万 | 1:15:24 | 亲情 / 重逢复仇 / 逆袭 |
+| 2 | [Homeless Girl Shouts “Don’t Eat That!” Mafia Boss Freezes When He Finds Out Why](https://www.youtube.com/watch?v=tbV38XNKK5A) | Velvet Lantern Pictures | 2026-12-24 00:00 | EN | 264.6万 | 18:58 | 头目 / 总裁 / 扮猪吃虎 |
+| 3 | [Little Girl Paid a Mafia Boss $5 to Save Her Mom — What She Said Made Him Freeze](https://www.youtube.com/watch?v=NDMch5y-w-U) | Velvet Lantern Pictures | 2026-12-23 01:00 | EN | 252.1万 | 21:30 | 亲情 / 头目 / 总裁 |
+| 4 | [Se Enamoró De Un Millonario Y Días Después Descubrió Quién Era Él Realmente.](https://www.youtube.com/watch?v=4eN5ToDTfJE) | Corazon Tv | 2026-12-20 10:07 | ES | 100.9万 | 29:54 | 豪门 / 逆袭 |
+| 5 | [The Cold CEO Everyone Fears Was the Man She Slept With😱—Cold at Work, But Obsessed with Her at Home!](https://www.youtube.com/watch?v=lYdNtISYRew) | PeachShine Drama | 2026-12-23 19:18 | EN | 79.1万 | 1:48:21 | 总裁 / 心动拉扯 / 出轨 |
+| 6 | [I Married a Cold CEO for a 3-Year Deal—But He Won't Set Me Free When the Contract Is Over! #cdrama](https://www.youtube.com/watch?v=33xXxvsbUeo) | BlushBinge | 2026-12-22 07:00 | EN | 79.0万 | 2:09:13 | 总裁 / 商战 / 豪门 |
+| 7 | [Dukhang Maid Hinila Pababa ng Private Jet ang Bilyunaryo pero Gulat sila... FULL MOVIE](https://www.youtube.com/watch?v=_sHhBK5taS8) | GingerGeorgeProduction | 2026-12-21 14:39 | EN | 77.4万 | 2:01:38 | 都市 / 逆袭 |
+| 8 | [【FULL】A Poor Genius Girl Won the Hearts of 4 Rich Heirs—Now She's the School's Favorite!](https://www.youtube.com/watch?v=XZTfabLUCbI) | Pineapple Drama🍍   and 2 more | 2026-12-20 06:20 | EN | 65.6万 | 1:13:42 | 团宠 / 逆袭 / 青春 |
+| 9 | [A 4-Year-Old Asked the Billionaire for Work - She Was His Own Daughter ｜ African drama full movie](https://www.youtube.com/watch?v=qzoCaZ3MHHA) | Dusklight Cinema | 2026-12-23 19:00 | EN | 63.4万 | 2:09:29 | 豪门 / 亲情 / 萌宝 |
+| 10 | [“Can You Make Me Happy for $100” a Cold Billionaire CEO Asked—A Poor Man's Reply Made Her Cry](https://www.youtube.com/watch?v=8iLOFBNYqQk) | Beer cap story | 2026-12-24 23:00 | EN | 50.9万 | 24:45 | 总裁 / 豪门 / 亲情 |
+| 11 | [De compras con mis suegros, vi a mi esposo ser infiel; temí rechazo, ¡pero me acogieron como hija!](https://www.youtube.com/watch?v=_hqqgBYJGh0) | Rincón del Cine | 2026-12-20 20:00 | ES | 48.5万 | 1:29:32 | 出轨 / 悬疑穿越 |
+| 12 | [My mom barred my wife & daughter from the table, threw red wine on my wife. I flipped it & we left!](https://www.youtube.com/watch?v=k2GsX_lDVcs) | Movies & Dramas | 2026-12-21 15:00 | EN | 44.9万 | 2:06:34 | 亲情 / 异能 / 豪门 |
+| 13 | [✨Su madre la echó, ¡pero su madrastra embarazada la amó y ella la recompensó 10 años después!💕](https://www.youtube.com/watch?v=PETfoAO2vu0) | RománLuna Dramas | 2026-12-22 01:00 | ES | 44.5万 | 1:41:37 | 怀孕 / 总裁 / 悬疑穿越 |
+| 14 | [【FULL】His 3 Kids Hated Their New Stepmom—Until She Changed Everything!](https://www.youtube.com/watch?v=WoGIVkA9cJs) | Velvet Contract TV | 2026-12-21 06:20 | EN | 43.5万 | 1:01:16 | 亲情 / 商战 / 职场 |
+| 15 | [The Cold CEO Just Wanted an Obedient Wife—Until He Could Hear Her Naughty Thought and Fell Hard!](https://www.youtube.com/watch?v=EpuKYEI8KmY) | HerDramaVerse | 2026-12-25 12:46 | EN | 43.0万 | 2:13:02 | 总裁 / 一见钟情 |
+| 16 | [🍎She Became His Wife By Contract, But The Cold CEO Could No Longer Hide His True Feelings!](https://www.youtube.com/watch?v=d6Mj45hhERA) | Dear Drama | 2026-12-21 17:55 | EN | 39.1万 | 2:49:42 | 总裁 / 商战 / 出轨 |
+| 17 | [The Mafia Don Thought His Wife and Twins Were Dead… Until They Suddenly Came Back!#drama](https://www.youtube.com/watch?v=NmX3nlgBKRA) | Love After All | 2026-12-22 23:58 | EN | 38.3万 | 1:40:35 | 头目 / 萌宝 / 重逢复仇 |
+| 18 | [Forzada A Casarse Con CEO De 50 En Vez De Su Hermana, Temía Sufrir; Él Se Prendó Al Verla Y La Mimó!](https://www.youtube.com/watch?v=8tONNk7tfLc) | Pulpo Cine | 2026-12-21 03:00 | ES | 32.3万 | 3:01:03 | 总裁 / 豪门 |
+| 19 | [EL CHOFER guardó un secreto… pero el millonario descubrió cómo lo mira su hija 😳 ｜ Cap. 2](https://www.youtube.com/watch?v=N7u4ENuDoHo) | Historias que Mamá Calló | 2026-12-22 03:26 | ES | 27.1万 | 48:24 | 悬疑穿越 / 豪门 / 虐恋 |
+| 20 | [[FULL] The Psycho Heiress Is Back—Her Inner Thoughts Scare Everyone!🔥](https://www.youtube.com/watch?v=7KE3sfRDoAI) | Queen's Reel | 2026-12-21 19:08 | EN | 27.0万 | 1:13:39 | 千金 / 亲情 / 大女主 |
+| 21 | [Everyone Chased the CEO—But He Called the Only Girl Who Ignored Him "Baby"! 😍❤️](https://www.youtube.com/watch?v=4MAk-iPoRZ8) | PeachShine Drama | 2026-12-22 18:18 | EN | 25.6万 | 1:04:55 | 总裁 / 萌宝 / 出轨 |
+| 22 | [A Surprise Video Call From His Wife Exposes the Cold CEO's Secret Obsession in Front of His Staff!](https://www.youtube.com/watch?v=Qi427dftyqU) | Roselia Drama | 2026-12-21 11:03 | EN | 25.4万 | 3:36:38 | 总裁 / 悬疑穿越 / 商战 |
+| 23 | [【FULL】The Cold Mafia Boss Fell in Love With His Contract Wife!](https://www.youtube.com/watch?v=xzjUpf2c1FE) | Sophie Lane Drama | 2026-12-21 06:20 | EN | 24.4万 | 1:01:16 | 商战 / 头目 / 心动拉扯 |
+| 24 | [Everyone Feared the Cold CEO—But He Fell for a Country Girl and Made Her His Beloved Wife!](https://www.youtube.com/watch?v=oSgajrVCx8k) | HerDramaVerse | 2026-12-22 12:00 | EN | 24.1万 | 2:12:35 | 总裁 / 都市 |
+| 25 | [👠De ama de casa ignorada a reina de los negocios: ¡el CEO se arrepiente y le ruega que vuelva!](https://www.youtube.com/watch?v=FOrMI26ldu4) | Tops de Series Cortas | 2026-12-20 06:20 | ES | 23.4万 | 3:54:32 | 总裁 / 豪门 |
+| 26 | [Declararon muerto al CEO, pero una chica del campo irrumpió en el funeral. ¡Ocurrió un milagro!](https://www.youtube.com/watch?v=-qTKNLeyboQ) | AmaraLuz Drama | 2026-12-23 00:00 | ES | 22.2万 | 1:20:49 | 总裁 / 豪门 |
+| 27 | [FULL MOVIE.17 Doctors Failed the Paralyzed Billionaire CEO—Until a Single Dad Delivery Guy Walked In](https://www.youtube.com/watch?v=R0UfDqAiEPQ) | AI Mafia Cinema | 2026-12-24 21:09 | EN | 22.1万 | 39:32 | 亲情 / 总裁 / 豪门 |
+| 28 | [My Ex Ghosted Me, Now I'm Married to His Mafia Uncle!#flickreels](https://www.youtube.com/watch?v=LT5vEfQjsn0) | Drama Root | 2026-12-20 06:20 | EN | 21.8万 | 20:37 | 头目 / 禁忌恋 |
+| 29 | [Her Father Sold Her for $200,000 — She Escaped Into the Arms of the Most Feared Mafia Boss ｜ Movie](https://www.youtube.com/watch?v=mwjCF1RMsXI) | Axis Studio | 2026-12-21 23:00 | EN | 21.7万 | 1:27:04 | 亲情 / 头目 / 总裁 |
+| 30 | [She Betrayed Him the Night Before Their 7Year Engagement—He Left Her Humiliated at the Banquet Alone](https://www.youtube.com/watch?v=_QtZKw2uQOY) | Urban King Stories | 2026-12-23 23:30 | EN | 19.8万 | 51:09 | 逆袭 / 重逢复仇 / 豪门 |
 
 ## 五、黑马剧剧情母题反查：最相似红果 / 抖音最火爆剧
 
-### 黑马 #1 [EN] “Can You Make Me Happy for $100” a Cold Billionaire CEO Asked—A Poor Man's Reply Made Her Cry（1.8万/h）
+### 黑马 #1 [EN] The Cold CEO Just Wanted an Obedient Wife—Until He Could Hear Her Naughty Thought and Fell Hard!（1.0万/h）
 - 母题指纹：冷面霸总破防
-- **[红果短剧 · 实时抓取 · 相似98%] 《一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫》**（实时热播 150.0万（3 weeks ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜》**（实时热播 122.4万（11 days ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《一次意外她救下高冷總裁，沒想到被他一見鐘情追著寵！他竟純》**（实时热播 66.0万（2 weeks ago））
-- **[抖音 · 实时抓取 · 相似98%] 《💕鎮國長公主穿越現代，竟成了人人嫌棄的豪門兒媳！她不爭不》**（实时热播 16.4万（3 weeks ago））
-- **[抖音 · 实时抓取 · 相似98%] 《[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過》**（实时热播 18.0万（4 weeks ago））
-- **[抖音 · 热榜底库 · 相似86%] 《总裁的秘密小娇妻》**（抖音高播总裁甜宠）
-
-### 黑马 #2 [EN] The Cold CEO Just Wanted an Obedient Wife—Until He Could Hear Her Naughty Thought and Fell Hard!（1.5万/h）
-- 母题指纹：冷面霸总破防
-- **[红果短剧 · 实时抓取 · 相似98%] 《一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫》**（实时热播 150.0万（3 weeks ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜》**（实时热播 122.4万（11 days ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《一次意外她救下高冷總裁，沒想到被他一見鐘情追著寵！他竟純》**（实时热播 66.0万（2 weeks ago））
-- **[抖音 · 实时抓取 · 相似98%] 《💕鎮國長公主穿越現代，竟成了人人嫌棄的豪門兒媳！她不爭不》**（实时热播 16.4万（3 weeks ago））
-- **[抖音 · 实时抓取 · 相似98%] 《[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過》**（实时热播 18.0万（4 weeks ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫》**（实时热播 151.0万（3 weeks ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜》**（实时热播 124.8万（12 days ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《新劇首播💓她偏偏跟每天冷着脸的男人闪婚，自尊心让她数着日》**（实时热播 72.2万（9 days ago））
+- **[抖音 · 实时抓取 · 相似98%] 《💕鎮國長公主穿越現代，竟成了人人嫌棄的豪門兒媳！她不爭不》**（实时热播 16.5万（3 weeks ago））
+- **[抖音 · 实时抓取 · 相似98%] 《[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過》**（实时热播 18.1万（4 weeks ago））
 - **[抖音 · 热榜底库 · 相似82%] 《裴总每天都想父凭子贵》**（抖音破10亿现象级孕期甜宠）
 
-### 黑马 #3 [EN] The Cold CEO Everyone Fears Was the Man She Slept With😱—Cold at Work, But Obsessed with Her at Home!（9,214/h）
-- 母题指纹：冷面霸总破防 / 出轨背叛反杀
-- **[红果短剧 · 实时抓取 · 相似98%] 《一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫》**（实时热播 150.0万（3 weeks ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《沉思❤️霸總本對相親煩得要命，卻偏偏看了她一眼就淪陷！失》**（实时热播 122.4万（11 days ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《一次意外她救下高冷總裁，沒想到被他一見鐘情追著寵！他竟純》**（实时热播 66.0万（2 weeks ago））
-- **[抖音 · 实时抓取 · 相似98%] 《💕鎮國長公主穿越現代，竟成了人人嫌棄的豪門兒媳！她不爭不》**（实时热播 16.4万（3 weeks ago））
-- **[抖音 · 实时抓取 · 相似98%] 《[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過》**（实时热播 18.0万（4 weeks ago））
-- **[抖音 · 热榜底库 · 相似62%] 《闪婚后被大佬宠上天》**（抖音甜宠高频常青爆款）
+### 黑马 #2 [EN] “Can You Make Me Happy for $100” a Cold Billionaire CEO Asked—A Poor Man's Reply Made Her Cry（9,199/h）
+- 母题指纹：冷面霸总破防
+- **[红果短剧 · 实时抓取 · 相似98%] 《一夜意外後冷面上司竟纏上我！對外嚴苛無情的男人唯獨對我溫》**（实时热播 151.0万（3 weeks ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《沉思❤️我暗戀十年的高冷總裁，竟成了我的閃婚老公！被他夜》**（实时热播 124.8万（12 days ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《新劇首播💓她偏偏跟每天冷着脸的男人闪婚，自尊心让她数着日》**（实时热播 72.2万（9 days ago））
+- **[抖音 · 实时抓取 · 相似98%] 《[热剧🔥]❤️高冷總裁隱藏身份娶了王牌女醫師，本想低調過》**（实时热播 18.1万（4 weeks ago））
+- **[抖音 · 热榜底库 · 相似86%] 《总裁的秘密小娇妻》**（抖音高播总裁甜宠）
+- **[抖音 · 热榜底库 · 相似76%] 《闺蜜眼睁睁看我被京圈太子宠上天》**（21次登顶DataEye日榜（热力3100W+））
 
-### 黑马 #4 [EN] FULL MOVIE.17 Doctors Failed the Paralyzed Billionaire CEO—Until a Single Dad Delivery Guy Walked In（5,857/h）
+### 黑马 #3 [EN] She Thought Their Night Was a Mistake—But Her Best Friend's Brother had Pursued Her for 5 Years!（8,009/h）
+- 母题指纹：出轨背叛反杀
+- **[红果短剧 · 实时抓取 · 相似98%] 《他是乔小姐的顶级白月光第二季》**（实时热播 4.6万（10 days ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《领证当天撞破未婚夫出轨，她转身在路边“捡”个俊美男人闪婚》**（实时热播 1.5万（4 days ago））
+- **[红果短剧 · 热榜底库 · 相似75%] 《引她入室》**（红果现象级女性反杀复仇爆款）
+- **[抖音 · 热榜底库 · 相似75%] 《骄阳似她总裁归来》**（抖音高热女总裁微服私访爆款）
+- **[抖音 · 热榜底库 · 相似75%] 《重生后我报复了渣男全家》**（抖音80集高热复仇大剧）
+- **[抖音 · 热榜底库 · 相似75%] 《虐恋情深后她转身嫁了首富》**（抖音高热虐转爽逆袭剧）
+
+### 黑马 #4 [EN] FULL MOVIE.17 Doctors Failed the Paralyzed Billionaire CEO—Until a Single Dad Delivery Guy Walked In（3,859/h）
 - 母题指纹：隐形首富/装穷掉马
-- **[红果短剧 · 实时抓取 · 相似98%] 《🔥🔥身價千億卻裝窮回家，未婚妻不嫌棄他窮，反而拒絕百萬富》**（实时热播 4.0万（3 weeks ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《真千金归来第一天，未婚夫出轨还嘲她土包子，她反手路边捡个》**（实时热播 1.5万（4 days ago））
+- **[红果短剧 · 实时抓取 · 相似98%] 《🔥🔥身價千億卻裝窮回家，未婚妻不嫌棄他窮，反而拒絕百萬富》**（实时热播 4.0万（4 weeks ago））
 - **[抖音 · 热榜底库 · 相似87%] 《闪婚后，亿万总裁把我宠上天》**（抖音播放破10亿经典甜宠）
 - **[抖音 · 热榜底库 · 相似87%] 《涅槃归国当总裁》**（抖音豪门复仇热播爆款）
 - **[抖音 · 热榜底库 · 相似76%] 《五十岁隐藏身份，我遇见真爱》**（抖音银发甜宠黑马（热度8.5亿+））
 - **[红果短剧 · 热榜底库 · 相似75%] 《五年后带崽归来闯豪门》**（红果带娃归来高频爆款）
-- **[红果短剧 · 热榜底库 · 相似75%] 《替嫁医妻》**（红果神医+闪婚高频爆款）
 
-### 黑马 #5 [ES] ¡UN MILLONARIO PERDIÓ LAS GANAS DE VIVIR HASTA QUE CONOCIÓ A SU NUEVA SIRVIENTA! | Pelicula Completa（4,393/h）
-- 母题指纹：绝症/虐心追悔
-- **[红果短剧 · 实时抓取 · 相似98%] 《💗「妳是我的！」墜崖失憶後，我被糙漢獵戶花十兩銀子救回家》**（实时热播 58.5万（3 weeks ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《新剧首播丨京城第一纨绔世子出了名的浪蕩不羈，背地裡卻愛他》**（实时热播 55.5万（4 weeks ago））
-- **[红果短剧 · 实时抓取 · 相似98%] 《❤️‍🔥 相親坐錯桌，我竟當天嫁給了最難搞的甲方總裁！說》**（实时热播 46.1万（4 weeks ago））
-- **[抖音 · 热榜底库 · 相似81%] 《虐恋情深后她转身嫁了首富》**（抖音高热虐转爽逆袭剧）
-- **[抖音 · 热榜底库 · 相似64%] 《离婚后前夫跪求复婚》**（抖音高频追妻火葬场爆款）
-- **[抖音 · 热榜底库 · 相似52%] 《闺蜜眼睁睁看我被京圈太子宠上天》**（21次登顶DataEye日榜（热力3100W+））
+### 黑马 #5 [EN] Spy Stepmom Takes Over the Mafia Full Movie | New Short Drama All Episodes Review & Story Explain（3,401/h）
+- 母题指纹：恶毒继母/婆家打脸 / 黑帮教父/禁忌恋
+- **[红果短剧 · 热榜底库 · 相似64%] 《娇莺》**（红果高热强拉扯复古爽剧）
+- **[红果短剧 · 热榜底库 · 相似57%] 《家里家外》**（红果年度口碑亲情天花板（播放破10亿））
+- **[抖音 · 热榜底库 · 相似57%] 《女儿在楼道里啃馒头，我不忍了》**（抖音亲情虐心爆款（热度5.6亿+））
+- **[红果短剧 · 热榜底库 · 相似56%] 《一路砍到裂土封王》**（红果热播榜热度6210万（TOP9））
+- **[抖音 · 热榜底库 · 相似52%] 《五十岁隐藏身份，我遇见真爱》**（抖音银发甜宠黑马（热度8.5亿+））
+- **[抖音 · 热榜底库 · 相似52%] 《我在八零年代当后妈》**（抖音现象级年代大女主爆款（单日充值破2000万））
 
 ## 六、国内同题材 45 部爆剧（红果 8 + 抖音 7 / 题材）及欧美改造规划
 
