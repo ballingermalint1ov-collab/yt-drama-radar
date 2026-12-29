@@ -1,37 +1,45 @@
 {
-  "updated_at": "2026-12-29T06:28:00.025746+08:00",
+  "updated_at": "2026-12-30T06:23:22.441374+08:00",
   "channels": [
     {
       "channel_id": "UC5iWrl8QCeyi3912UTNq8HA",
       "channel_name": "Girl's Heart Short Drama Hall",
       "language": "EN",
       "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 37
+      "last_seen": "2026-12-30",
+      "hits": 38
     },
     {
       "channel_id": "UCrU81V_CDkNjklKuOkLrwZg",
       "channel_name": "PinkPetal Drama",
       "language": "EN",
       "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 30
-    },
-    {
-      "channel_id": "UC0_wi1ES6Z7d6DQZzmjAj3g",
-      "channel_name": "PeachShine Drama",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 28
+      "last_seen": "2026-12-30",
+      "hits": 36
     },
     {
       "channel_id": "UCOeh6aHqAM94YybH58qfytw",
       "channel_name": "HerDramaVerse",
       "language": "EN",
       "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 28
+      "last_seen": "2026-12-30",
+      "hits": 32
+    },
+    {
+      "channel_id": "UC0_wi1ES6Z7d6DQZzmjAj3g",
+      "channel_name": "PeachShine Drama",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 31
+    },
+    {
+      "channel_id": "UCymSgemTjY0LHy1HlXzHFkQ",
+      "channel_name": "HappyShortTvNO1",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 21
     },
     {
       "channel_id": "UCGvvVw0iJzqvgPE4iiQyxDg",
@@ -46,24 +54,16 @@
       "channel_name": "Tops de Series Cortas",
       "language": "ES",
       "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "hits": 18
-    },
-    {
-      "channel_id": "UCymSgemTjY0LHy1HlXzHFkQ",
-      "channel_name": "HappyShortTvNO1",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 17
+      "last_seen": "2026-12-30",
+      "hits": 19
     },
     {
       "channel_id": "UCRlZ3pLvpD1xj2xE2uFalBw",
       "channel_name": "KikiDrama🌈",
       "language": "EN",
       "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 16
+      "last_seen": "2026-12-30",
+      "hits": 18
     },
     {
       "channel_id": "UCLX0tgOwL-TsHCBk0g-VBIQ",
@@ -82,6 +82,22 @@
       "hits": 14
     },
     {
+      "channel_id": "UCypb46Ei2HR9hIA7dpvL6ZQ",
+      "channel_name": "Lovely Explain",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 13
+    },
+    {
+      "channel_id": "UCLT-BWHzTFqQxRjS0BtRhrg",
+      "channel_name": "Beer cap story",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 13
+    },
+    {
       "channel_id": "UCt32Xk67e4xTbpBU7eAcBxg",
       "channel_name": "DramaSnack ละครพากย์ไทย",
       "language": "TH",
@@ -90,19 +106,11 @@
       "hits": 12
     },
     {
-      "channel_id": "UCypb46Ei2HR9hIA7dpvL6ZQ",
-      "channel_name": "Lovely Explain",
+      "channel_id": "UCpSFqFS29bKG5qbFeM9SKOA",
+      "channel_name": "PrettyfellyluvTv",
       "language": "EN",
       "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 12
-    },
-    {
-      "channel_id": "UCLT-BWHzTFqQxRjS0BtRhrg",
-      "channel_name": "Beer cap story",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "hits": 12
     },
     {
@@ -114,19 +122,27 @@
       "hits": 11
     },
     {
-      "channel_id": "UCpSFqFS29bKG5qbFeM9SKOA",
-      "channel_name": "PrettyfellyluvTv",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 11
-    },
-    {
       "channel_id": "UCtKZSqQMrT3gXdioPqDNTYg",
       "channel_name": "GingerGeorgeProduction",
       "language": "TL",
       "discovered_at": "2026-12-23",
       "last_seen": "2026-12-28",
+      "hits": 10
+    },
+    {
+      "channel_id": "UCipYh4dE_4Tc6aSnvwuZDbw",
+      "channel_name": "Golden Eye Drama",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 10
+    },
+    {
+      "channel_id": "UC7WKRb99XbdOXF3yU9D3ofA",
+      "channel_name": "Amor y Drama TV  -  Película Completa",
+      "language": "ES",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
       "hits": 10
     },
     {
@@ -138,19 +154,11 @@
       "hits": 9
     },
     {
-      "channel_id": "UCipYh4dE_4Tc6aSnvwuZDbw",
-      "channel_name": "Golden Eye Drama",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 9
-    },
-    {
-      "channel_id": "UC7WKRb99XbdOXF3yU9D3ofA",
-      "channel_name": "Amor y Drama TV  -  Película Completa",
+      "channel_id": "UCGF-6oCpXmrMdkQcBBIJdBw",
+      "channel_name": "Pececito Dramas",
       "language": "ES",
       "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "hits": 9
     },
     {
@@ -226,6 +234,14 @@
       "hits": 8
     },
     {
+      "channel_id": "UChxv_85pqV63eLx63MaP9Zw",
+      "channel_name": "Lumina Romance Drama",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 8
+    },
+    {
       "channel_id": "UCixjLki-rGrBz1U8OQ5CSDw",
       "channel_name": "宇宙剧场",
       "language": "ZH",
@@ -266,14 +282,6 @@
       "hits": 7
     },
     {
-      "channel_id": "UChxv_85pqV63eLx63MaP9Zw",
-      "channel_name": "Lumina Romance Drama",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 7
-    },
-    {
       "channel_id": "UCgDIurBj3bBcMLKPdMbTKpQ",
       "channel_name": "Between Dream Drama",
       "language": "EN",
@@ -282,11 +290,11 @@
       "hits": 7
     },
     {
-      "channel_id": "UCGF-6oCpXmrMdkQcBBIJdBw",
-      "channel_name": "Pececito Dramas",
-      "language": "ES",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
+      "channel_id": "UCkz3wQ9-q5nqxwTym_JID7w",
+      "channel_name": "Movies & Dramas",
+      "language": "EN",
+      "discovered_at": "2026-12-26",
+      "last_seen": "2026-12-30",
       "hits": 7
     },
     {
@@ -354,11 +362,67 @@
       "hits": 6
     },
     {
-      "channel_id": "UCkz3wQ9-q5nqxwTym_JID7w",
-      "channel_name": "Movies & Dramas",
+      "channel_id": "UCdtOFTQ1GVPKzvOYsi1ApIw",
+      "channel_name": "Pocket Movie",
       "language": "EN",
-      "discovered_at": "2026-12-26",
-      "last_seen": "2026-12-29",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 6
+    },
+    {
+      "channel_id": "UCWx81n-zBptsrwm0fnVNJYg",
+      "channel_name": "Emotional Story Theater",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 6
+    },
+    {
+      "channel_id": "UCE1WvcKf45UIqthGWhy4hsQ",
+      "channel_name": "Eve DramaTV",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 6
+    },
+    {
+      "channel_id": "UCivasC6PNdAuwoU1gnRoUZw",
+      "channel_name": "C-Drama Dub Hub",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 6
+    },
+    {
+      "channel_id": "UCZ3KaHET9jc7HCUBdReNmTA",
+      "channel_name": "Caramelo Dulce Drama",
+      "language": "ES",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 6
+    },
+    {
+      "channel_id": "UCF8xr5b5dkKxxUN9qyWzaxw",
+      "channel_name": "Moonlight Drama",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 6
+    },
+    {
+      "channel_id": "UC_MysRX9kUKVA4ioFtBNSLw",
+      "channel_name": "Helado de Drama",
+      "language": "ES",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 6
+    },
+    {
+      "channel_id": "UCBzSUsrvqP7O1HoNu78DM3w",
+      "channel_name": "Plotlix TV",
+      "language": "EN",
+      "discovered_at": "2026-12-27",
+      "last_seen": "2026-12-30",
       "hits": 6
     },
     {
@@ -396,22 +460,6 @@
     {
       "channel_id": "UCz4-orY-g4U6gn9KMlB8bcw",
       "channel_name": "Fated Queen Drama",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "hits": 5
-    },
-    {
-      "channel_id": "UCdtOFTQ1GVPKzvOYsi1ApIw",
-      "channel_name": "Pocket Movie",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "hits": 5
-    },
-    {
-      "channel_id": "UCWx81n-zBptsrwm0fnVNJYg",
-      "channel_name": "Emotional Story Theater",
       "language": "EN",
       "discovered_at": "2026-12-23",
       "last_seen": "2026-12-24",
@@ -482,27 +530,11 @@
       "hits": 5
     },
     {
-      "channel_id": "UCE1WvcKf45UIqthGWhy4hsQ",
-      "channel_name": "Eve DramaTV",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "hits": 5
-    },
-    {
       "channel_id": "UCNn8kLvfyYFeBgi7bnIcZmA",
       "channel_name": "Endless Heartbeat",
       "language": "EN",
       "discovered_at": "2026-12-23",
       "last_seen": "2026-12-24",
-      "hits": 5
-    },
-    {
-      "channel_id": "UCivasC6PNdAuwoU1gnRoUZw",
-      "channel_name": "C-Drama Dub Hub",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-26",
       "hits": 5
     },
     {
@@ -546,30 +578,6 @@
       "hits": 5
     },
     {
-      "channel_id": "UCZ3KaHET9jc7HCUBdReNmTA",
-      "channel_name": "Caramelo Dulce Drama",
-      "language": "ES",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-27",
-      "hits": 5
-    },
-    {
-      "channel_id": "UCF8xr5b5dkKxxUN9qyWzaxw",
-      "channel_name": "Moonlight Drama",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-27",
-      "hits": 5
-    },
-    {
-      "channel_id": "UC_MysRX9kUKVA4ioFtBNSLw",
-      "channel_name": "Helado de Drama",
-      "language": "ES",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "hits": 5
-    },
-    {
       "channel_id": "UCKxJGxLZmr-JREW3r8TOIVw",
       "channel_name": "KIKI SHORTDRAMA",
       "language": "EN",
@@ -578,11 +586,27 @@
       "hits": 5
     },
     {
-      "channel_id": "UCBzSUsrvqP7O1HoNu78DM3w",
-      "channel_name": "Plotlix TV",
+      "channel_id": "UCzINAtQQppxMA5O5Mm0-p7Q",
+      "channel_name": "Underdog Empire",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 5
+    },
+    {
+      "channel_id": "UCjztgQCvqyxQLpeA32n24Lw",
+      "channel_name": "Heartthrob Dramas",
+      "language": "EN",
+      "discovered_at": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "hits": 5
+    },
+    {
+      "channel_id": "UCOmYa5zf2aFhoBX553VVAZw",
+      "channel_name": "PlotLab",
       "language": "EN",
       "discovered_at": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "hits": 5
     },
     {
@@ -623,14 +647,6 @@
       "language": "ZH",
       "discovered_at": "2026-12-23",
       "last_seen": "2026-12-23",
-      "hits": 4
-    },
-    {
-      "channel_id": "UCzINAtQQppxMA5O5Mm0-p7Q",
-      "channel_name": "Underdog Empire",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-24",
       "hits": 4
     },
     {
@@ -714,19 +730,35 @@
       "hits": 4
     },
     {
-      "channel_id": "UCjztgQCvqyxQLpeA32n24Lw",
-      "channel_name": "Heartthrob Dramas",
+      "channel_id": "UCjuXwufuKFcbUkZE5b9hFRA",
+      "channel_name": "Ivy Glow",
       "language": "EN",
-      "discovered_at": "2026-12-24",
-      "last_seen": "2026-12-29",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
       "hits": 4
     },
     {
-      "channel_id": "UCOmYa5zf2aFhoBX553VVAZw",
-      "channel_name": "PlotLab",
+      "channel_id": "UCZmIdcVoqMHLqjZpaNAWzsg",
+      "channel_name": "PureLove Drama",
       "language": "EN",
-      "discovered_at": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "discovered_at": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "hits": 4
+    },
+    {
+      "channel_id": "UCjeHAo1VKPLf2XvrK4oRAWA",
+      "channel_name": "CCAP Películas",
+      "language": "ES",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 4
+    },
+    {
+      "channel_id": "UCdn6A9MoP-7Q-9xevXDtq0g",
+      "channel_name": "Star Journey",
+      "language": "EN",
+      "discovered_at": "2026-12-29",
+      "last_seen": "2026-12-30",
       "hits": 4
     },
     {
@@ -906,35 +938,11 @@
       "hits": 3
     },
     {
-      "channel_id": "UCjuXwufuKFcbUkZE5b9hFRA",
-      "channel_name": "Ivy Glow",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-26",
-      "hits": 3
-    },
-    {
-      "channel_id": "UCZmIdcVoqMHLqjZpaNAWzsg",
-      "channel_name": "PureLove Drama",
-      "language": "EN",
-      "discovered_at": "2026-12-24",
-      "last_seen": "2026-12-26",
-      "hits": 3
-    },
-    {
       "channel_id": "UCC9oOhPBiMmAVH6al4PziZw",
       "channel_name": "Blossom Drama Club",
       "language": "EN",
       "discovered_at": "2026-12-27",
       "last_seen": "2026-12-28",
-      "hits": 3
-    },
-    {
-      "channel_id": "UCjeHAo1VKPLf2XvrK4oRAWA",
-      "channel_name": "CCAP Películas",
-      "language": "ES",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-29",
       "hits": 3
     },
     {
@@ -951,6 +959,22 @@
       "language": "EN",
       "discovered_at": "2026-12-28",
       "last_seen": "2026-12-29",
+      "hits": 3
+    },
+    {
+      "channel_id": "UCwV8cCjK3Z1Yv3QbIpdvNRg",
+      "channel_name": "Sick 4 Drama",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "hits": 3
+    },
+    {
+      "channel_id": "UCvs5myN0Lr48m-dW_u1Vlug",
+      "channel_name": "Lumina DramaBite",
+      "language": "EN",
+      "discovered_at": "2026-12-23",
+      "last_seen": "2026-12-30",
       "hits": 3
     },
     {
@@ -1149,14 +1173,6 @@
       "channel_id": "UCZ76D6faDfrn8FBDHlVpOaA",
       "channel_name": "Mary's Tale",
       "language": "ES",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "hits": 2
-    },
-    {
-      "channel_id": "UCwV8cCjK3Z1Yv3QbIpdvNRg",
-      "channel_name": "Sick 4 Drama",
-      "language": "EN",
       "discovered_at": "2026-12-23",
       "last_seen": "2026-12-23",
       "hits": 2
@@ -1402,19 +1418,27 @@
       "hits": 2
     },
     {
-      "channel_id": "UCvs5myN0Lr48m-dW_u1Vlug",
-      "channel_name": "Lumina DramaBite",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-28",
+      "channel_id": "UC-6JThHBZ8_9wekjP5aiThw",
+      "channel_name": "MiniDrama Latino",
+      "language": "ES",
+      "discovered_at": "2026-12-30",
+      "last_seen": "2026-12-30",
       "hits": 2
     },
     {
-      "channel_id": "UCdn6A9MoP-7Q-9xevXDtq0g",
-      "channel_name": "Star Journey",
+      "channel_id": "UCdkAD3iy6PikR8DbPNcQKmg",
+      "channel_name": "Trigo Dramas",
+      "language": "ES",
+      "discovered_at": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "hits": 2
+    },
+    {
+      "channel_id": "UCh8Qf5okQJIV-RBKyoLA4fQ",
+      "channel_name": "Moonlit Melodramas",
       "language": "EN",
-      "discovered_at": "2026-12-29",
-      "last_seen": "2026-12-29",
+      "discovered_at": "2026-12-30",
+      "last_seen": "2026-12-30",
       "hits": 2
     },
     {
@@ -1972,30 +1996,6 @@
     {
       "channel_id": "UCEcOsNaGgkYBCacANSfzM0w",
       "channel_name": "Movie With Me",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "hits": 1
-    },
-    {
-      "channel_id": "UCUzS6FOdxOp7UOYBfixAhbA",
-      "channel_name": "TinDrama",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "hits": 1
-    },
-    {
-      "channel_id": "UC0cUaaMRfAW78zAmTDf6vKw",
-      "channel_name": "QuickTale Studio",
-      "language": "EN",
-      "discovered_at": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "hits": 1
-    },
-    {
-      "channel_id": "UCBlF4AEKj3kCR1619eZYvow",
-      "channel_name": "fk movie review",
       "language": "EN",
       "discovered_at": "2026-12-23",
       "last_seen": "2026-12-23",
